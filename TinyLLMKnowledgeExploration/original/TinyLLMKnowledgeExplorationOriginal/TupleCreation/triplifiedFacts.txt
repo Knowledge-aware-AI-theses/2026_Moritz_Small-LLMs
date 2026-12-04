@@ -1,0 +1,1161 @@
+[['Hanging Gardens of Babylon', 'DESCRIPTION', 'The Hanging Gardens were not actually hanging but were a series of terraced gardens.']]
+[['Neo-Babylonian Empire', 'ALTERNATIVE_NAME', 'Chaldean Empire'], ['Neo-Babylonian Empire', 'SUCCESSOR', 'Achaemenid Empire']]
+(Hanging Gardens of Babylon, rediscoveredBy, British archaeologists) (Hanging Gardens of Babylon, dateOfDiscovery, 19th century)
+(Babylonians, characteristic, "advanced architecture and engineering")
+[['Hanging Gardens of Babylon', 'CATEGORY', 'Seven Wonders of the Ancient World']]
+[['Neo-Babylonian Empire', 'ALTERNATIVE_NAME', 'Chaldean Empire'], ['Neo-Babylonian Empire', 'FATE', 'Conquered by the Persians']]
+[['Babylon', 'REBUILT_BY', 'Nebuchadnezzar II'], ['Nebuchadnezzar II', 'TITLE', 'Babylonian king'], ['[TABLECONTEXT]', '[TITLE]', 'Babylon'], ['[TABLECONTEXT]', 'NAME', 'Babylon']]
+[['Babylon', 'CONQUERED_BY', 'Persians'], ['Babylon', 'DATE_OF_CONQUEST', '539 BC']]
+[['Babylon', 'SIGNIFICANT_PERIOD', 'Old Babylonian period'], ['Old Babylonian period', 'NOTABLE_FOR', 'Trade and culture']]
+(Hanging Gardens of Babylon, location, "Babylon") (Hanging Gardens of Babylon, type, "steppe") (Hanging Gardens of Babylon, builder, "Unique system of ramps and pulleys")
+(Babylon, LOCATION, Iraq)
+Entities: (The moon, type, celestial body)
+Entities: (Water, Phase, Liquid)
+('The Earth', 'IS_A', 'Planet')
+('the sun', 'IS_A', 'star')
+Entities: Earth's atmosphere. Description: Composition.
+('The Earth', 'ORBITS', 'The Sun')
+('Fire', 'CATEGORY', 'Physical phenomenon')
+(Entities: Time, is, a dimension)
+Entities: Earth. Life. exists. on.
+(Entities: Air, Type, Gas)
+['Entities:', 'ARE_THE_SUBJECT_OF', 'Our knowledge'] ['Entities:', 'ARE_THINGS_THAT_EXIST_INDEPENDENTLY_OF_OUR_THOUGHTS_OR_PERCEPTIONS'] ['Entities:', 'ARE_FACTS_IN_THE_FORM_OF_SUBJECT,_PREDICATE,_OBJECT_BULLET_POINTS'] ['Entities:', 'THE_PREDICATE_OF_A_FACT_IS_THE_PART_OF_THE_FACT_THAT_TELLS_US_SOMETHING_ABOUT_
+(Hanging Gardens of Babylon, condition, "Ruins")
+(Hanging Gardens of Babylon, attribute, "known for their beauty and grandeur")
+(Hanging Gardens of Babylon, material, "stone, clay, and plant material")
+(Hanging Gardens of Babylon, period, Hellenistic period) (Hanging Gardens of Babylon, attraction, Greek travelers)
+(Hanging Gardens of Babylon, builder, "Not the Babylonians")
+(Hanging Gardens of Babylon, location, "top of a large rock formation")
+(Hanging Gardens of Babylon, symbol, "wealth and power of the Babylonian Empire")
+(Hanging Gardens of Babylon, period, Hellenistic period) (Hanging Gardens of Babylon, status, "popular tourist attraction")
+(Hanging Gardens of Babylon, YEAR_DESTROYED, "6th century BC")
+(Hanging Gardens of Babylon, LOCATION, "Iraq")
+Persians FIELD science, politics, and the arts
+[['Persians', 'SPEAKS', 'Persian (Farsi)']]
+Persians HOLIDAY Nowruz
+Persians HOLIDAY Shivaratri
+Persians HOLIDAY Shahrbanu
+[['Persians', 'CULTURAL_HERITAGE', 'Literature, music, architecture']]
+[['Persians', 'HISTORICAL_SIGNIFICANCE', 'Rich history and cultural legacy that continues to influence the modern world']]
+[['Persians', 'LANGUAGE', 'Persian language'], ['Persian language', 'FAMILY', 'Iranian languages']]
+Persians ETHNIC_GROUP Iranian people
+[['Persians', 'HISTORICAL_PEOPLE', 'Achaemenid Empire'], ['Persians', 'HISTORICAL_PEOPLE', 'Pahlavi dynasty']]
+Persians ETHNICITY Persian people Hospitality WELCOMING warm-heartedness
+[['Persians', 'ETHNIC_GROUP', 'Iran']]
+(Nebuchadnezzar II, known for, "grandiose building projects")
+(Nebuchadnezzar II, REIGN, "605 BC – 562 BC")
+(Nebuchadnezzar II, TITLE, King of Babylon) (Nebuchadnezzar II, REGION_RULED, Babylonian Empire)
+(Nebuchadnezzar II, NOTABLE_FOR, "wild and erratic behavior during his later years")
+(Nebuchadnezzar II, FAMOUS_FOR, "Hanging Gardens of Babylon")
+(Nebuchadnezzar II, considered, great king)
+(Nebuchadnezzar II, TITLE, King of Babylon) (Nebuchadnezzar II, CONQUEST, Egypt)
+(Nebuchadnezzar II, SUCCEEDING_RULER, Belshazzar)
+[['Neo-Babylonian Empire', 'ESTABLISHED', '8th century BCE']]
+[['Neo-Babylonian Empire', 'LOCATION', 'Iraq']]
+[['Neo-Babylonian Empire', 'CONQUERED_BY', 'Persian Empire'], ['Persian Empire', 'FOUNDING_DATE', '6th century BCE']]
+(Neo-Babylonian Empire, INFLUENCE, Major center of trade and commerce)
+(Neo-Babylonian Empire, NOTABLE_ARCHITECTURE, Hanging Gardens of Babylon)
+[['Chaldean Empire', 'FOUNDING_DATE', '9th century BCE']]
+[['Chaldean Empire', 'NOTABLE_FOR', 'Rich literature and philosophy']]
+[['Chaldean Empire', 'ETHNIC_GROUP', 'Chaldeans'], ['Chaldeans', 'LANGUAGE', 'Chaldean language']]
+[['Chaldean Empire', 'NOTABLE_FOR', 'Skilled artisans and architects']]
+[['Chaldean Empire', 'RELIGION', 'Monotheism']]
+[['Chaldean Empire', 'RELIGION', 'Zoroastrianism']]
+[['Chaldean Empire', 'CONQUERED_BY', 'Persians'], ['Chaldean Empire', 'TIME_PERIOD', '6th century BCE']]
+[['Chaldean Empire', 'PERIOD', 'Ancient Mesopotamian kingdom']]
+[['Chaldean Empire', 'LOCATION', 'Mesopotamia']]
+[['Chaldean Empire', 'SIGNIFICANT_CULTURAL_ACHIEVEMENTS', 'Development of Mesopotamian culture']]
+(gases, carbon dioxide, colorless) (gases, carbon dioxide, odorless) (gases, carbon dioxide, tasteless)
+(gases, nitrogen) (nitrogen, color) (colorless, color) (nitrogen, odor) (odorless, odor) (nitrogen, taste) (tasteless, taste)
+(water vapor, color, colorless) (water vapor, taste, tasteless) (water vapor, odor, odorless)
+(gases, ammonia) (ammonia, color, colorless) (ammonia, odor, odorless) (ammonia, taste, tasteless)
+(gases, color, colorless) (gases, taste, tasteless) (gases, odor, odorless)
+(gases, hydrogen) (hydrogen, color, colorless) (hydrogen, odor, odorless) (hydrogen, taste, tasteless)
+(gases, methane) (gases, color, colorless) (gases, odor, odorless) (gases, taste, tasteless)
+(gases, carbon monoxide, colorless) (gases, carbon monoxide, odorless) (gases, carbon monoxide, tasteless)
+(gases, oxygen) (oxygen, color, colorless) (oxygen, taste, tasteless) (oxygen, odor, odorless)
+("2003 invasion of Iraq", "PARTICIPANTS", "United States")
+("Reconstruction of Iraq", "COUNTRY", "Iraq")
+("Iraq", "WAR_END", "Removal of Saddam Hussein")
+[['[TABLECONTEXT]', '[TITLE]', 'Iraq'], ['[TABLECONTEXT]', 'YEAR', '2014'], ['2014', 'EVENT', 'ISIS declares a caliphate in Iraq and Syria']]
+(Iraq, conflict, Islamic State of Iraq and Syria) (Islamic State of Iraq and Syria, year, 2011) (Islamic State of Iraq and Syria, alternative name, "ISIS")
+("Occupation of Iraq", "DATE_START", "2003-03-20")
+[['United States', 'END_DATE_OF_MILITARY_OCCUPATION', '2004'], ['United States', 'START_DATE_OF_MILITARY_OCCUPATION', '2003'], ['United States', 'COUNTRY', 'Iraq']]
+("Fall of Mosul to ISIL", "DATE", "June 2014"), ("Fall of Mosul to ISIL", "RESULT", "Fall of ISIS")
+("Rise of ISIS", YEAR_RELEASED, 2015) ("Rise of ISIS", COUNTRY, Iraq)
+(Iraq, governmentType, Interim Governing Council)
+(Iraq, conflict, ISIS conflict in Iraq) (ISIS conflict in Iraq, end, 2017) (ISIS conflict in Iraq, combatant, Iraqi forces) (ISIS conflict in Iraq, combatant, allied forces)
+(Iraq, situation, "The current situation in Iraq remains complex and multifaceted, with ongoing challenges related to security, governance, and development. The country continues to work towards stability and progress, though the path forward remains uncertain.")
+[['Operation Inherent Resolve', 'PARTICIPANTS', 'United States and its allies'], ['Operation Inherent Resolve', 'START', '2015'], ['Operation Inherent Resolve', 'TARGET', 'Islamic State of Iraq and the Levant']]
+(Iraq, election, 2005) (Iraq, governmentType, "Sectarian violence and political instability") (Iraq, conflict, Iraq War) (Iraq War, side, United States and its allies) (Iraq War, result, "Formation of new government")
+[['2003 invasion of Iraq', 'RESULT', 'Overthrow of Saddam Hussein's government'], ['2003 invasion of Iraq', 'PARTIES', 'United States, United Kingdom, and allies'], ['2003 invasion of Iraq', 'CONTEXT', 'War on Terror following the September 11, 2001 attacks']]
+Iraq LEADER_NAME Haider al-Abadi
+(Granite, COLOR, "A variety of colors") (Granite, USE, "Home and office decor")
+(Granite, DURABILITY, Durable) (Granite, USES, "Can withstand heavy traffic and wear")
+(stone, composition, "5% iron oxide,")
+(stone, used for, "countertops, floors, and other decorative purposes") (stone, type, granite)
+(granite, mineral_composition, "45% silica, 15% alumina, 7% magnesium oxide,")
+(stone, composition, "5% calcium oxide, 1% potassium oxide, 1% sodium oxide, and trace amounts of other elements.")
+(Granite, ORIGIN, Crystallization) (Granite, TECTONIC_SETTING, Mantle (geology))
+(granite, hardness, 6 to 7 on the Mohs scale of mineral hardness)
+(granite, use, construction) (construction, time, ancient) (Great Pyramid of Giza, material, granite)
+(Granite, COMMON_IN, "Many different rock formations") (Granite, CLASS, "Felsic intrusive igneous rock")
+(granite, origin, magma) (granite, formation, "cooling and solidification of magma deep within the Earth's crust")
+(granite, composition, variable) (granite, origin, geological processes)
+[['Clay', 'REGION', 'United States'], ['Clay', 'CLASS', 'Mineral']]
+(clay, subclass, silicate mineral) (clay, found, earth's crust)
+(clay, use, bricks) (clay, use, pottery) (clay, use, other objects)
+(clay, GRAIN_SIZE, Fine) (clay, ORIGIN, "The remains of plants and animals") (clay, CATEGORY, Sedimentary rock)
+(clay, porosity, porous) (clay, water, water passes through)
+(clay, subclass, sedimentary_rock) (clay, renewable, yes)
+(clay, subclass, mineral) (clay, origin, weathering of rocks)
+(clay, SHAPED, firing processes)
+Farsi LANGUAGE_FAMILY Indo-European languages
+Farsi BORROWING_LANGUAGE Arabic
+Farsi BORROWING_LANGUAGE Turkish
+[['Farsi', 'FAMILY', 'Indo-European']]
+[['Farsi', 'LITERARY_TRADITION', 'Rich']]
+[['Farsi', 'FIELD_OF_INFLUENCE', 'Science and technology']]
+[['Farsi', 'SCRIPT', 'Perso-Arabic']]
+[['Farsi', 'ALPHABET', 'Perso-Arabic']]
+('Farsi', 'GRAMMAR', 'complex')
+[['Farsi', 'FEATURE', 'Rich vocabulary']]
+[['Farsi', 'COMMUNITY', 'Growing']]
+[['Farsi', 'SPOKEN_IN', 'Iran']]
+[['Iran', 'CAPITAL', 'Tehran']]
+[['Iran', 'LANGUAGE', 'Persian']]
+[['Iran', 'REGION', 'Western Asia']]
+[['Iran', 'CURRENCY', 'Iranian rial (IRR)']]
+(Iran, governmentType, Unitary state) (Iran, system, Parliamentary system)
+(Iran, bordering_country, Armenia) (Iran, bordering_country, Azerbaijan) (Iran, bordering_country, Iraq) (Iran, bordering_country, Turkey) (Iran, bordering_country, Pakistan) (Iran, bordering_country, Afghanistan)
+[['Iran', 'RELIGION', 'Islam']]
+[['Iran', 'POPULATION', '80,000,000']]
+[['Iran', 'LARGEST_ETHNIC_GROUP', 'Persian'], ['Shah of Iran', 'LOCATION', 'Persian Gulf'], ['Iran', 'LEADER_TITLE', 'Shah of Iran']]
+[['Iran', 'WATERBODIES', 'Persian Gulf, Gulf of Oman']]
+(literature, genre, novel) (novel, protagonist, winston smith) (novel, ending, execution by the party)
+[['literature', 'INFLUENCED_WORKS', 'many subsequent works of fiction'], ['literature', 'WORK', '1984 (novel)'], ['1984 (novel)', 'GENRE', 'dystopian novel'], ['1984 (novel)', 'CLASSIFICATION', 'classic']]
+(novel, narrative_style, first-person narrative) (novel, narrator, winston smith)
+[['1984', 'TYPE', 'novel'], ['1984', 'PUBLICATION_YEAR', '1949']]
+[['1984', 'THE_PARTY', 'A totalitarian regime that controls every aspect of life']]
+(literature, protagonist, winston smith) (winston smith, member of, the party)
+(literature, theme, surveillance) (literature, theme, censorship) (literature, theme, loss of individuality)
+(literature, author, george orwell) (literature, title, 1984)
+[['1984', 'AUTHOR', 'George Orwell'], ['George Orwell', 'NATIONALITY', 'British'], ['George Orwell', 'NOTABLEWORK', 'Animal Farm'], ['George Orwell', 'GENRE', 'Social commentary'], ['George Orwell', 'NOTABLEWORK', 'Nineteen Eighty-Four']]
+[['1984', 'SETTING', 'Dystopian future']]
+(music, instance of, art form) (music, aspect, creation) (music, aspect, appreciation)
+(music, TYPE_OF_THING_OR_CONCEPT, "Universal language")
+(music, has been a part of, human culture) (music, time, thousands of years)
+(music, use, film score) (music, use, television show) (music, use, advertisement)
+(music, MEANING, "Music can be a form of self-expression and can convey emotions and stories.")
+(music, instrument, guitar) (music, instrument, drum) (music, instrument, keyboard)
+(music, form, classical) (music, form, jazz) (music, form, rock) (music, form, hip hop)
+(music, format, audio) (music, method, listening) (listening, device, speakers) (listening, device, headphones)
+(music, attribute, source of inspiration) (music, attribute, source of motivation)
+(music, performance_venue, concert hall) (music, distribution, digital distribution)
+[['Eiffel Tower', 'ARCHITECT', 'Gustave Eiffel'], ['Eiffel Tower', 'LOCATION', 'Paris'], ['Eiffel Tower', 'HEIGHT', '324.0'], ['Eiffel Tower', 'COMPLETION_DATE', '1889'], ['Eiffel Tower', 'USE', 'Observatory']]
+[['Eiffel Tower', 'OPENING_DATE', '31 March 1889']]
+[['Eiffel Tower', 'FLOOR_COUNT', '17']]
+[['Eiffel Tower', 'ARCHITECT', 'Gustave Eiffel']]
+[['Eiffel Tower', 'HEIGHT', '324.00']]
+[['Eiffel Tower', 'APPEARANCES_IN_FILM_AND_TELEVISION', 'Many movies and television shows']]
+[['Eiffel Tower', 'COUNTRY', 'France'], ['Eiffel Tower', 'LOCATION', 'Paris'], ['Eiffel Tower', 'ENGINEER', 'Gustave Eiffel']]
+[['Eiffel Tower', 'RESTAURANT', 'Le Relais Chaud']]
+[['Eiffel Tower', 'LOCATION', 'Paris'], ['Paris', 'COUNTRY', 'France'], ['Eiffel Tower', 'LOCATION', 'France'], ['Paris', 'IS_PART_OF', 'Île-de-France']]
+[['Eiffel Tower', 'CONSTRUCTION_COMPLETION_DATE', '1889'], ['Eiffel Tower', 'HEIGHT', '324.00'], ['Eiffel Tower', 'LOCATION', 'Paris'], ['Eiffel Tower', 'MATERIAL', 'Iron'], ['Eiffel Tower', 'DESIGNER', 'Gustave Eiffel'], ['Eiffel Tower', 'NUM_OF_IRON_PIECES', '18,038']]
+[['Achaemenid Empire', 'ETHNIC_GROUP', 'Persian'], ['Achaemenid Empire', 'ETHNIC_GROUP', 'Median'], ['Achaemenid Empire', 'ETHNIC_GROUP', 'Babylonian']]
+[['Achaemenid Empire', 'EXTENT', 'From the Balkans to the Indus Valley']]
+(Achaemenid Empire, characteristic, "Centralized administration and strong military")
+(Achaemenid Empire, SIGNIFICANT_FACT, "A major source of wealth for the time, with significant resources extracted from its territories.")
+[['Achaemenid Empire', 'CONQUERED', '330 BCE'], ['[TABLECONTEXT]', 'EMPIRE', 'Achaemenid Empire'], ['[TABLECONTEXT]', '[TITLE]', 'List of wars involving Iran']]
+[['Achaemenid Empire', 'SIGNIFICANT_PERIOD', 'Classical antiquity']]
+[['Achaemenid Empire', 'FOUNDING_DATE', '550 BCE'], ['Achaemenid Empire', 'FOUNDER', 'Cyrus the Great']]
+[['Achaemenid Empire', 'TRADE', 'Road networks']]
+[['Pahlavi dynasty', 'FOUNDING_FATHER', 'Reza Shah'], ['Pahlavi dynasty', 'FOUNDING_YEAR', '1925'], ['Reza Shah', 'SUCCEEDED_BY', 'Mohammad Reza Pahlavi'], ['Pahlavi dynasty', 'FOUNDING_FATHER', 'Fath-Ali Shah']]
+[['Pahlavi dynasty', 'LAST_MONARCH', 'Mohammad Reza Pahlavi'], ['Mohammad Reza Pahlavi', 'REIGNED_UNTIL', '1979']]
+(Pahlavi dynasty, END_DATE, 1925)
+[['Pahlavi dynasty', 'EMBLEM', 'Lion']]
+[['Pahlavi dynasty', 'DURATION', '52 years']]
+[['Pahlavi dynasty', 'OFFICIAL_LANGUAGE', 'Persian']]
+[['Pahlavi dynasty', 'NOTABLE_FOR', 'Opulence']]
+[['Pahlavi dynasty', 'SIGNIFICANT_EVENT', 'Iranian Revolution'], ['Pahlavi dynasty', 'COUNTRY', 'Iran']]
+[['Pahlavi dynasty', 'CAPITAL', 'Tehran']]
+[['Pahlavi dynasty', 'RELIGION', 'Sunni Islam']]
+(Shahrbanu, STATUS, respected woman in the Muslim community)
+(Shahrbanu, spouse, Prophet Muhammad)
+(Shahrbanu, characteristic, generous)
+(Shahrbanu, attribute, "pious woman")
+(Shahrbanu, PARENT, Zayid ibn Abi Xayadh)
+(Shahrbanu, member, Women Companions of the Prophet)
+(Shahrbanu, BIRTH_PLACE, Makkah)
+(Shahrbanu, child, Zayd)
+(Shahrbanu, SIBLING, Zayd ibn Harithah)
+(Shahrbanu, battle, Battle of Badr) (Shahrbanu, relationship with Muhammad, companion)
+[['Iranian languages', 'NOTABLE_LANGUAGES', 'Pashto, Kurdish, Balochi, Persian']]
+[['Iranian languages', 'FAMILY', 'Indo-European languages']]
+[['Iranian languages', 'FAMILY', 'Indo-European languages'], ['Iranian languages', 'BRANCH', 'Persianic languages'], ['Persian language', 'SPOKEN_IN', 'Iran'], ['Persianic languages', 'MEMBERS', 'Persian language']]
+[['Kurdish language', 'FAMILY', 'Iranian languages']]
+[['Balochi language', 'FAMILY', 'Iranian languages']]
+[['Iranian languages', 'MAIN_BRANCH', 'Persianic languages']]
+[['Iranian languages', 'FAMILY', 'Indo-European languages']]
+[['Babylonian Empire', 'CONQUERED_BY', 'Persian Empire'], ['Babylonian Empire', 'END_DATE', '539 BC']]
+[['Babylonian Empire', 'NOTABLE_FOR', 'Advanced architecture']]
+[['Babylonian Empire', 'ALPHABET', 'Alphabet']]
+[['Babylonian Empire', 'NOTABLE_FOR', 'Military conquests and control over vast territories']]
+[['Babylonian Empire', 'SIGNIFICANCE', 'one of the world's first major empires']]
+[['Babylonian Empire', 'SIGNIFICANT_IMPACT', 'Development of Western civilization']]
+[['Babylonian Empire', 'DATE_OF_ESTABLISHMENT', 'c. 2000 BC']]
+[['Babylonian Empire', 'NOTABLE_FOR', 'Writing and literature']]
+[['Babylonian Empire', 'SIGNIFICANT_CULTURAL_CENTER', 'Religious and cultural activities']]
+(Babylonian Empire, lawSystem, complex)
+Egypt MEMBER_ORGANIZATION United Nations; Egypt LEADER_NAME Abdel Fattah el-Sisi; Egypt CURRENCY Egyptian pound; Egypt LANGUAGE Egyptian Arabic; Egypt LEADER_TITLE President of Egypt; Egypt RELIGION Islam
+[['Egypt', 'LANGUAGE', 'Arabic']]
+(Egypt, landmark, Egyptian pyramids)
+(Egypt, bordering_country, Libya) (Egypt, bordering_country, Sudan) (Egypt, bordering_the_bodies_of_water, Mediterranean Sea) (Egypt, bordering_the_bodies_of_water, Red Sea)
+[['Egypt', 'LOCATION', 'North Africa']]
+[['Egypt', 'HISTORICAL_TIME_PERIOD', 'Ancient history']]
+[['Egypt', 'CURRENCY', 'Egyptian pound']]
+[['Egypt', 'POPULATION', '90,000,000'], ['Egypt', 'ETHNIC_GROUP', 'Egyptians']]
+[['Egypt', 'LARGEST_CITY', 'Cairo'], ['Egypt', 'CAPITAL', 'Cairo']]
+[['Egypt', 'NAME', 'Thebes'], ['Egypt', 'CAPITAL', 'Cairo'], ['Luxor', 'ALTERNATIVE_NAME', 'Thebes']]
+(Belshazzar, emotion, fear) (Belshazzar, action, pray)
+[['Belshazzar', 'FATHER', 'Nabonidus'], ['Belshazzar', 'TITLE', 'King of Babylon']]
+[['Belshazzar', 'REIGN', 'Mysterious writing on his gold cup']]
+(Belshazzar, language, Chaldeans)
+[['Belshazzar', 'EVENT', 'Writing on the Wall'], ['Writing on the Wall', 'INTERPRETATION', 'Message from God']]
+[['Belshazzar', 'EVENT', 'Message from God read aloud to Belshazzar and his courtiers']]
+(Belshazzar, message, warning) (warning, about, impending destruction of Babylon)
+[['Belshazzar', 'LENGTH_OF_REIGN', '1 night']]
+[['Belshazzar', 'FATHER', 'Nabonidus']]
+[['Belshazzar', 'NOTABLE_FOR', 'Revelries and drinking parties']]
+(Cyrus the Great, title, "a liberator and a reformer of the Persian Empire")
+(Cyrus the Great, RESULT, "expanded his empire to include the Persian provinces of Babylon, Lydia, and Egypt")
+[['Cyrus the Great', 'DATE_OF_DEATH', '530 BCE']]
+[['Cyrus the Great', 'DATE_OF_ASSUMPTION_OF_REIGN', '559 BCE'], ['Cyrus the Great', 'TITLE', 'King of the Median Empire']]
+(Cyrus the Great, FATHER, Astyages) (Cyrus the Great, ORIGIN, Medes)
+(Cyrus the Great, RELIGION, Zoroastrianism) (Cyrus the Great, TITLE, King of Kings) (Cyrus the Great, TITLE, King of Persia) (Cyrus the Great, RELATIONSHIP_WITH_SUBJECT, Established the practice of allowing conquered peoples to keep their own religion and language.)
+(Cyrus the Great, action, allowed Jews to return to Jerusalem and rebuild the First Temple)
+[['Cyrus the Great', 'BIRTH_PLACE', 'Anshan']]
+[['Cyrus the Great', 'REIGN', 'Construction of the Royal Road'], ['Royal Road', 'PURPOSE', 'Connect the East and West']]
+[['Jerusalem', 'LOCATION', 'Middle East'], ['Jerusalem', 'STATUS', 'City of peace and stability']]
+[['Israel', 'CAPITAL', 'Jerusalem']]
+[['Jerusalem', 'VISITATION', 'millions of visitors each year']]
+[['Jerusalem', 'SIGNIFICANCE', 'Unity and shared heritage among its inhabitants']]
+[['Jerusalem', 'HAS_PART', 'Temple Mount'], ['Jerusalem', 'HAS_PART', 'Old City'], ['Old City', 'HAS_PART', 'Western Wall']]
+[['Jerusalem', 'SIGNIFICANCE', 'Biblical']]
+[['Jerusalem', 'SURROUNDED_BY', 'West Bank'], ['Jerusalem', 'SURROUNDED_BY', 'Golan Heights'], ['Jerusalem', 'SURROUNDED_BY', 'Dead Sea']]
+[['Jerusalem', 'LOCATION', 'Holy Land']]
+[['Jerusalem', 'CATEGORY', 'City'], ['Jerusalem', 'DESCRIPTION', 'Diverse cultures and religions']]
+[['Jerusalem', 'RELIGION', 'Judaism'], ['Jerusalem', 'RELIGION', 'Islam'], ['Jerusalem', 'RELIGION', 'Christianity']]
+(Mesopotamia, first people, Sumerians) (Mesopotamia, writing, first people to develop writing)
+(Mesopotamia, known as, "cradle of civilization")
+(Mesopotamia, RESULT, Ottoman Empire)
+(Mesopotamia, LOCATION, Iraq) (Mesopotamia, TIME_PERIOD, Ancient history)
+(Assyrians, NOTABLE_FOR, "military conquests and the creation of the first empire")
+(Mesopotamia, homeToCivilizations, "Sumerians and Akkadians") (Mesopotamia, significantFeature, "World's first cities")
+Mesopotamia ENEMY Babylonians Mesopotamia FEATURE Hanging Gardens of Babylon Mesopotamia KING Powerful kings
+(Mesopotamia, FOLLOWED_BY, Akkadians)
+(Mesopotamia, VISITED_BY, Greeks) (Mesopotamia, VISITED_BY, Romans)
+(Mesopotamia, culturalAndReligiousInfluence, Persians)
+[['Chaldean language', 'FAMILY', 'Indo-European languages']]
+(Chaldean language, hasPart, Aramaic alphabet) (Chaldean language, family, Aramaic languages) (Chaldean language, type, "Classical language") (Chaldean language, influences, Akkadian language) (Chaldean language, influenced, Turoyo language) (Chaldean language, influenced, Mandaic language) (Chaldean language, grammar, "Quite complex")
+('Chaldean language', 'LITERARY_HISTORY', 'Rich')
+('Chaldean language', 'CLOSELY RELATED TO', 'Assyrian language')
+('Chaldean language', 'SPOKEN_IN', 'Chaldean Catholic Church')
+(Chaldean language, writingSystem, Syriac alphabet)
+(Chaldean language, SCRIPT_FAMILY, Aramaic script) (Chaldean language, STATUS, "Vulnerable (according to the UNESCO Red Book of Endangered Languages)") (Chaldean language, LANGUAGE_FAMILY, Semitic languages) (Chaldean language, ETHNICITY, Chaldeans) (Chaldean language, SPOKEN_IN, Iraq) (Chaldean language, NOTES, "It has borrowed extensively from other languages.")
+(Chaldean language, family, Neo-Aramaic languages)
+(Chaldean language, SPEAKERS, 1,000,000)
+(Chaldean language, status, Endangered)
+[['Saddam Hussein', 'BIRTH_PLACE', 'Al-Qurna'], ['Saddam Hussein', 'DATE_OF_BIRTH', '1937-04-28']]
+(Saddam Hussein, deathPlace, "Baghdad, Iraq") (Saddam Hussein, deathDate, "30 June 2006") (Saddam Hussein, causeOfDeath, "Execution by hanging")
+Saddam Hussein REGIME Brutal regime Saddam Hussein ACTION use of chemical weapons against his enemies
+("Saddam Hussein", "TITLE", "President of Iraq") ("Saddam Hussein", "DATE_LEFT_OFFICE", "2003")
+Saddam Hussein, arrestDate, "2003-12-13" Saddam Hussein, convictedOf, "Crimes against humanity"
+(Saddam Hussein, spouse, Sajida Talfah) (Saddam Hussein, child, Qusay Hussein) (Saddam Hussein, child, Uday Hussein) (Saddam Hussein, child, Raghad Hussein) (Saddam Hussein, child, Rana Hussein) (Saddam Hussein, child, Hala Hussein)
+[['Saddam Hussein', 'MEMBERSHIP', 'Ba'ath Party']]
+(Clay, occupation, motivational speaker)
+(Clay, passion, helping others)
+("Clay", "BIRTH_PLACE", "Memphis, Tennessee")
+(Clay, has a history of overcoming personal challenges)
+('Clay', 'NOTABLE_FOR', 'warm smile and friendly personality')
+('clay aiken', 'MARRIAGE_STATUS', 'married') ('clay aiken', 'OCCUPATION', 'singer')
+(Clay Aiken, award, Grammy Award) (Clay Aiken, genre, Music) (Clay Aiken, occupation, Actor)
+('Clay', 'OCCUPATION', 'Musician')
+('Clay', 'CHILDREN', '2')
+('Clay', 'ACTING_CAREER', 'successful')
+("shapes", "NAME", "Hexagon")
+("shapes", "NAME", "Octagon")
+("shapes", "NAME", "Sphere")
+("shapes", "NAME", "Circle")
+("shapes", "CYLINDER", "cylinder")
+("shapes", "PENTAGON", "5")
+("shapes", "TRAPPEZOID", "trapezoid")
+("shapes", "NAME", "Triangle")
+(cone, shape, shapes)
+(shapes, example, circle) (shapes, example, square) (shapes, description, "Each shape has its own unique properties and characteristics. For example, a circle is a closed curve that is radially symmetric and has constant length, while a square has four equal sides and four right angles.")
+("shapes", "NAME", "Square")
+("shapes", "KITE", "kite")
+("shapes", "NAME", "Rectangle")
+("shapes", "NAME", "Pyramid")
+("shapes", "PARALLELOGRAM", "Parallelogram")
+(The mouse, chased by, the cat)
+('are playing', 'FORMS', 'are playing')
+(complement, the cat is sleeping)
+(The cat and mouse, adjective, playful)
+(adjective, class, word) (adjective, definition, "a word that describes or modifies a noun or pronoun")
+(The mouse, is chased by, the cat)
+(sentence, subject, the subject of a sentence is the person, place, thing, or idea that does the action of the verb)
+('is sleeping', 'FORMS', 'Verb')
+('the cat', 'FORMS', 'pronoun')
+(complement, DEFINITION, "a word or phrase that completes the meaning of a noun, pronoun, or verb")
+(The cat, fed by, the dog)
+Adverb very slowly
+(The cat and mouse, play, very quickly)
+('the cat', 'is playing with', 'the mouse')
+(object, definition, "the person, place, thing, or idea that is directly affected by the action of the verb")
+(indirect object, definition, "the indirect object of a sentence is the person, place, thing, or idea that is indirectly affected by the action of the verb.")
+('the cat', 'is sleeping', 'subject')
+('the cat', 'SLEEP', 'sleeps on the bed')
+(The cat and the mouse, playing, are)
+('the cat', 'sleeps', 'predicate')
+(complement, the mouse is a small animal)
+(The cat, is being fed, Direct Object)
+(The mouse, is being chased, Direct Object)
+(Adverb, definition, "A word that modifies a verb, an adjective, or another adverb.")
+(direct object, definition, "the person, place, thing, or idea that is directly affected by the action of the verb")
+(The cat, adjective, sleeping)
+(Verb, PART_OF_SPEECH, Word) (Verb, DEFINITION, "A verb is a word that expresses an action or a state of being.")
+(pronoun, is a, word) (pronoun, takes the place of, noun)
+(predicate, forms, "The predicate of a sentence is everything else in the sentence that is not the subject.")
+("solar energy", "RENEWABLE_OR_NON-RENEWABLE", "renewable resource")
+("biomass energy", "RENEWABLE_RESOURCE", "renewable resource")
+(renewable resource, effect, does not contribute to global warming) (renewable resource, description, clean energy source)
+(renewable resource, definition, "It is a renewable resource that can be replenished naturally.")
+("renewable resource", "EXAMPLES", "Geothermal energy")
+("wind energy", "RENEWABLE_OR_NON-RENEWABLE", "renewable resource")
+("hydro energy", "RENEWABLE_OR_NON-RENEWABLE", "renewable resource")
+(renewable resource, type, finite resource) (renewable resource, status, "will eventually run out")
+(renewable resource, description, "It is a renewable resource that can be used indefinitely without depleting the supply.")
+(renewable resource, TYPE_OF_RESOURCE, Renewable resource) (renewable resource, USE, Generate electricity)
+(nuclear energy, type, non-renewable resource) (renewable resource, definition, "A renewable resource is a natural resource which can replenish with the passage of time.")
+renewable resource USE generate electricity"
+(geological processes, process, erosion and sedimentation) (erosion and sedimentation, effect, shape of the Earth's surface) (shape of the Earth's surface, time, over time)
+(geological processes, description, "The Earth's crust is constantly changing due to tectonic activity.")
+(earthquakes, cause, movement of tectonic plates) (volcanic eruptions, cause, movement of tectonic plates) (movement of tectonic plates, cause, mountain building)
+(geological processes, has effect, Earth's climate and weather patterns)
+(geological processes, influence, shape and position of its continents) (geological processes, influenced by, Earth's rotation) (geological processes, influenced by, gravity)
+(Earth's core, material, iron and nickel) (Earth's core, state, solid)
+(geological processes, description, "The Earth's mantle is a thick layer of hot, semi-fluid rock that underlies the crust.")
+(geological processes, significance, significant role in shaping the planet's surface) (geological processes, description, "The Earth's interior processes, such as plate tectonics, play a significant role in shaping the planet's surface.")
+(Earth's magnetic field, CAUSE, Earth's liquid outer core)
+(geological processes, description, "The Earth's crust is broken up into tectonic plates that move relative to each other.")
+(cosmetics, use, "Applied to the human body to enhance and improve natural beauty") (cosmetics, product_usage, "Applied to the human body")
+(cosmetics, regulation, "Government agencies regulate the production and sale of cosmetics.") (cosmetics, regulation, Food and Drug Administration) (Food and Drug Administration, country, United States)
+(cosmetics, category, makeup) (cosmetics, category, skincare) (cosmetics, category, haircare) (cosmetics, category, personal care products)
+(cosmetics, industry, multi-billion dollar global business) (cosmetics, focus, sustainability) (cosmetics, focus, ethical sourcing of ingredients)
+(cosmetics, primary_ingredient, water) (cosmetics, primary_ingredient, oil) (cosmetics, primary_ingredient, other substances)
+skincare products form cream, skincare products form serum, skincare products form gel
+('skincare products', 'FUNCTION', 'protect and nourish the skin')
+('skincare products', 'TESTED_FOR', 'safety and efficacy')
+(skincare products, regulated by, government agencies)
+skincare products has_active_ingredients active ingredients
+[['white', 'CAN_BE_PRODUCED_BY_MIXING', 'other colors']]
+('white', 'COLOR', 'natural')
+('white', 'COLOR', 'rainbow')
+('white', 'SPECTRUM', 'electromagnetic spectrum')
+('white', 'COLOR', 'color')
+[['White', 'TINT', 'Tints of white']]
+('white', 'USE', 'writing and printing')
+('white', 'HUMAN_VISIBILITY', 'Yes')
+('white', 'COLOR', 'visible spectrum')
+('white', 'CAN_BE_FOUND_IN_NATURE', 'yes')
+('red', 'MEANING', 'color of stop signs and traffic lights')
+('red', 'COLOR', 'stopwatches and timers')
+[['Red', 'USE', 'Warning signals on trains and airplanes']]
+('red', 'USE', 'stop sign in international traffic signs')
+[['Red', 'USE', 'Fashion, art, and design']]
+('red', 'SPECTRUM', 'visible light')
+[['Red', 'MEANING', 'The color of stoplights in many cities']]
+('red', 'COLOR', 'the color of the flag of the United States of America')
+('red', 'CATEGORY', 'additive color model'), ('additive color model', 'COLOR', 'primary colors')
+[['Red', 'MEANING', 'Color of blood and some fruits and vegetables']]
+[['Brown', 'HISTORICAL_EVENTS', 'Various']]
+[['brown', 'TYPICAL_USE_IN_FOLKLORE', 'various folklore stories']]
+[['brown', 'TYPICAL_USE', 'children\'s artwork']]
+[['brown', 'TYPICAL_USE', 'children's literature']]
+[['brown', 'TYPICAL_USER_AGE_RANGE', 'Children'], ['brown', 'TYPICAL_USE_CASE', 'Various games']]
+[['brown', 'COMMON_IN_NATURE', 'yes']]
+[['brown', 'TYPICAL_USE', 'architectural structures']]
+[['brown', 'TYPICAL_USE', 'color in various children\'s magazines']]
+[['Brown', 'TINT', 'Various scientific instruments']]
+[['brown', 'COMMON_IN_HUMAN_MADE_OBJECTS', 'yes']]
+[['Brown', 'CATEGORY', 'color'], ['Brown', 'USAGES', 'various myths']]
+[['Brown', 'INSTANCE_OF', 'Color'], ['Brown', 'ARTWORKS_WITH_THIS_COLOR', 'Various artworks']]
+[['Brown', 'CATEGORY', 'Color'], ['Brown', 'APPEARS_IN', 'Various fairy tales']]
+[['Brown', 'TYPICAL_US_TEMPERATURE_RANGE_(°F)', '30 to 75'], ['Brown', 'COLOR_CODE', '#A52A2A'], ['Brown', 'USE', 'Children\'s music']]
+[['brown', 'TINT', 'various sports teams']]
+[['brown', 'TYPICAL_USES', 'various plants']]
+[['brown', 'CAN_BE_FOUND_IN_VARIETY_OF_ANIMALS', 'various animals']]
+[['Brown', 'TYPICAL_USE', 'Sculpture']]
+[['Brown', 'CATEGORY', 'Color'], ['Brown', 'USE', 'Children's celebrations']]
+[['brown', 'TYPICAL_USE', 'Folklore']]
+[['brown', 'TINT', 'various shades'], ['brown', 'USE', 'children's sports teams']]
+[['brown', 'TYPICAL_USES', 'clothing']]
+[['Brown', 'CATEGORY', 'Color'], ['Brown', 'CULTURAL_USAGES', 'Various cultural practices']]
+[['brown', 'USE', 'Children\'s cartoons']]
+[['Brown', 'INSTANCES', 'Color'], ['Brown', 'FIND_IN_OBJECTS', 'Musical instruments']]
+[['brown', 'VARIETIES', 'various sports uniforms']]
+[['brown', 'TYPICAL_USES', 'children\'s toys']]
+[['brown', 'TYPICAL_USES', 'children\'s clothing']]
+[['Brown', 'TINT', 'Various legends']]
+[['brown', 'CATEGORY', 'color'], ['color', 'FILMS', 'various children's movies']]
+[['Brown', 'STYLE', 'Various']]
+[['brown', 'TYPICAL_US__VIEWERS_(MILLIONS)', '2.7'], ['brown', 'COLOR', 'brown'], ['brown', 'NOTES', 'various children's television shows']]
+[['brown', 'TINT', 'Various shades of brown'], ['brown', 'MEDIA', 'Children's media']]
+[['brown', 'TYPICAL_USE', 'coloring of various children's books']]
+[['Brown', 'TINT', 'Various shades of brown'], ['Brown', 'RELIGIOUS_TEXTS', 'Various religious texts']]
+[['brown', 'TONE', 'earth tone']]
+[['brown', 'FOLKLORE', 'various folklore characters']]
+[['brown', 'VARIETAL_USE', 'children\'s festivals']]
+[['brown', 'TYPICAL_USE', 'color of various books']]
+[['brown', 'TYPICAL_USER_AGE_RANGE', 'children'], ['brown', 'TYPICAL_USE_CASE', 'sports']]
+[['Brown', 'COLOR', 'Brown'], ['Brown', 'MYTHOLOGY', 'Various mythologies']]
+[['Brown', 'IS_A', 'Color']]
+[['Brown', 'TINT', 'Various shades'], ['Brown', 'IS_A', 'Color']]
+[['brown', 'FOOD', 'various foods']]
+[['Iran', 'CAPITAL', 'Tehran']]
+[['Iran', 'LANGUAGE', 'Persian']]
+[['Iran', 'REGION', 'Western Asia']]
+Iran MEMBER_ORGANIZATION Organization of Islamic Cooperation, United Nations, Non-Aligned Movement
+[['Iran', 'CURRENCY', 'Iranian rial (IRR)']]
+Iran COUNTRY_NAME Islamic Republic of Iran Iran LEADER_NAME Hassan Rouhani Iran OFFICIAL_LANGUAGE Persian Iran LEADER_NAME Ali Khamenei Iran ETHNIC_GROUP Persian people Iran HISTORY Persian Empire Iran HISTORY Islamic Revolution
+[['Iran', 'POPULATION', '80,000,000']]
+(Iran, BORDERING_COUNTRY, Armenia) (Iran, BORDERING_COUNTRY, Azerbaijan) (Iran, BORDERING_COUNTRY, Iraq) (Iran, BORDERING_COUNTRY, Turkey) (Iran, BORDERING_COUNTRY, Pakistan)
+Iran GEOGRAPHY "diverse, with mountains, deserts, and coastlines along the Caspian Sea and the Persian Gulf"
+Iran GOVERNMENT_TYPE Theocratic republic
+Iran RELIGION Shia Islam
+('Arabic', 'SPEAKERS', '295 million')
+('Arabic alphabet', 'NUMBER_OF_LETTERS', '28')
+(Arabic, RANK, 14)
+('Arabic', 'FAMILY', 'Semitic languages')
+('Arabic', 'WRITTEN_FROM_RIGHT_TO_LEFT', 'yes')
+('Arabic', 'ALPHABET', 'Arabic alphabet')
+('Arabic', 'LITERARY_HISTORY', 'Rich')
+('Arabic', 'GRAMMAR', 'complex')
+[['Arabic', 'SPOKEN_IN', 'Countries where it is an official language: Algeria, Bahrain, Chad, Comoros, Djibouti, Egypt, Iraq, Israel, Jordan, Kuwait, Lebanon, Libya, Mauritania, Morocco, Oman, Palestine, Qatar, Saudi Arabia, Somalia, Sudan, Syria, Tunisia, United Arab Emirates, Yemen']]
+('Arabic', 'TRADITION', 'Oral')
+(Türkiye'nin 2023 toplulukturumuzda, SANAYİ, 3 miljoner)
+(Turkish, FOUNDING_DATE, "pili birlikte başlayan") (Turkish, NAME, "Türk Ekonomik Bireyler Birliği (TEB)")
+(Türkiye'nin 2023 toplulukturumuzda, kurşunsu, 11 miljoner)
+(Türkiye'nin 2023 toplulukturumuzda, EKONOMIK_BASKI, 1,5 miljoner)
+(Türkiye'nin 2023 toplulukturumuzda, EKONOMIK_AktiviteLER, 5 miljoner)
+(Türkiye'nin 2023 toplulukturumuzda, POPULATION, 2 miljoner) (Türkiye'nin 2023 toplulukturumuzda, GLOBAL_POLICIES, yapıyor)
+('2019', 'TURKEY', 'Türkiye'nin')
+(Türkiye, toplulukturumuzda, 55 miljoonu)
+(Türkiye'nin 2023 toplulukturumuzda, VALUE, 2,5 milyon euroa)
+(Türkiye'nin 2023 toplulukturumuzda, MILLET, 40 miljoonunun)
+(Türkiye, population, 15 miljoner)
+[['Zoroastrianism', 'INFLUENCED_BY', 'Persian Empire'], ['Zoroastrianism', 'FOUNDED_BY', 'Zoroaster'], ['Zoroastrianism', 'ORIGIN', 'Greater Iran'], ['Zoroastrianism', 'DENOMINATION', 'Zoroastrianism']]
+[['Persian Empire', 'GOVERNMENT_TYPE', 'Theocratic state']]
+[['Persian language', 'NATIVE_NAME', 'پارسی'], ['Persian language', 'SPEAKERS', '110 million'], ['[TABLECONTEXT]', 'NAME', 'Persian language'], ['[TABLECONTEXT]', '[TITLE]', 'List of languages by number of native speakers']]
+(Persian, REGION, Iran) (Persian, STATUS, "Ancient empire")
+Persian Empire CULTURAL_HERITAGE Literature, Art, Architecture
+Persian Empire ADMINISTRATIVE_UNIT province
+[['Persian Empire', 'CAPITAL', 'Ctesiphon'], ['Ctesiphon', 'LOCATION', 'Iraq']]
+Persian Empire FALL_OF_EMPIRE Downfall of the Persian Empire
+Persian Empire SIGNIFICANT_ESTIMATE 5.5 million km2 Persian Empire AREA 5,500,000 km² Persian Empire TIME_PERIOD 550–330 BC Persian Empire REGION Eastern Europe, Central Asia
+Persian Empire PERIOD 224–651 Persian Empire NOTABLE_FOR contributions to mathematics, astronomy, and medicine
+[['Iranian Rial', 'SUBDIVISION', '100 Rials']]
+[['Iranian Rial', 'YEAR_INTRODUCED', '1946']]
+('Iranian Rial', 'ISO_4217_CODE', 'IRR')
+[['Iranian Rial', 'COUNTRY', 'Iran']]
+('99863 USD', 'YEAR', '2008') ('2008', 'RATE', '10,349.00')
+[['Iranian Rial', 'COUNTRY', 'Islamic Republic of Iran']]
+[['Iranian Rial', 'SUBDIVISION', '100 Rials']]
+[['Iranian Rial', 'EXCHANGE_RATE', '1 IRI = 0.00036 USD']]
+[['Tehran Province', 'CURRENCY', 'Iranian rial']]
+('Iranian rial', 'CENTRAL_BANK', 'Central Bank of Iran')
+('Iranian Rial', 'CURRENCY_CODE', 'IRR')
+[['Armenia', 'LARGEST_CITY', 'Yerevan'], ['Armenia', 'CAPITAL', 'Yerevan']]
+Armenia CULTURAL_AND_RELIGIOUS_DIVERSITY crossroads of civilizations
+Armenia CULTURAL_HERITAGE rich cultural heritage
+(Armenia, POPULATION_2011, 3,060,631) (Armenia, DIASPORA, 8,000,000)
+[['Armenia', 'OFFICIAL_LANGUAGE', 'Armenian language'], ['Armenian language', 'FAMILY', 'Indo-European']]
+(Armenia, landscape, "Highlands, mountainous terrain, fast flowing rivers, and strong seismic activity") (Armenia, landscape, "Fertile valleys, plains, and desert")
+[['Armenia', 'POPULATION_(MILLIONS)', '2.98']]
+(Armenia, GOVERNING_SYSTEM, "Presidential system") (Armenia, LEGISLATURE, National Assembly (Armenia)) (Armenia, LEADER_TITLE, President of Armenia)
+[['Armenia', 'REGION', 'South Caucasus'], ['Armenia', 'STATUS', 'Landlocked country'], ['Armenia', 'LOCATION', 'Eurasia']]
+[['Armenia', 'CURRENCY', 'Armenian dram (AMD)']]
+(Armenia, BORDERING_COUNTRY, Azerbaijan) (Armenia, BORDERING_COUNTRY, Georgia (country)) (Armenia, BORDERING_COUNTRY, Turkey) (Armenia, BORDERING_COUNTRY, Iran) (Armenia, BORDERING_COUNTRY, "Nagorno-Karabakh")
+(Azerbaijan, location, Eurasia)
+(Azerbaijan, bordering_country, Caspian Sea) (Azerbaijan, bordering_country, Black Sea)
+[['Azerbaijan', 'LANGUAGE', 'Azerbaijani language'], ['Azerbaijani language', 'SPEAKERS', '9,231,000']]
+[['Azerbaijan', 'LARGEST_CITY', 'Baku'], ['Azerbaijan', 'CAPITAL', 'Baku']]
+(Azerbaijan, has part, Cultural heritage of Azerbaijan) (Azerbaijan, history, "The history of Azerbaijan")
+(Azerbaijan, BORDERING_COUNTRY, Armenia) (Azerbaijan, BORDERING_COUNTRY, Georgia (country)) (Azerbaijan, BORDERING_COUNTRY, Iran) (Azerbaijan, BORDERING_COUNTRY, Turkey) (Azerbaijan, BORDERING_THE_SEA, Caspian Sea)
+Azerbaijan EXPORTS Oil, gas
+(Azerbaijan, organisation, United Nations) (Azerbaijan, organisation, Council of Europe) (Azerbaijan, organisation, Organization of Islamic Cooperation)
+(Azerbaijan, DEMONYM, "Azerbaijanis, Armenians, Russians") (Azerbaijan, ETHNIC_GROUP, Azerbaijanis) (Azerbaijan, LEADER_NAME, Artur Rasizade) (Azerbaijan, DEMONYM, Azerbaijanis)
+(Azerbaijan, governmentType, Unitary state) (Azerbaijan, system, Presidential system)
+[['Persian Gulf', 'SIGNIFICANT_IMPACT', 'major source of carbon dioxide emissions'], ['[TABLECONTEXT]', '[TITLE]', 'Persian Gulf'], ['[TABLECONTEXT]', 'NAME', 'Persian Gulf']]
+[['Persian Gulf', 'ISLAND_NATIONS', 'United Arab Emirates'], ['Persian Gulf', 'ISLAND_NATIONS', 'Bahrain']]
+[['Persian Gulf', 'COUNTRY', 'Iran'], ['Persian Gulf', 'OIL_RESERVES', '627 billion barrels'], ['Persian Gulf', 'COUNTRY', 'Qatar'], ['Persian Gulf', 'COUNTRY', 'United Arab Emirates'], ['Persian Gulf', 'COUNTRY', 'Saudi Arabia']]
+[['Persian Gulf', 'SIGNIFICANCE', 'Strategic location for international diplomacy and military operations']]
+(Persian Gulf, naturalResource, "oil, gas, fish")
+[['Persian Gulf', 'SIGNIFICANCE', 'crucial waterway for global trade']]
+[['Persian Gulf', 'POPULARITY', 'Millions of visitors each year']]
+[['Persian Gulf', 'COUNTRIES_AND_TERRITORIES', 'Iran, Iraq, Kuwait, Qatar, Bahrain, Oman, and the United Arab Emirates']]
+[['Persian Gulf', 'FEATURE_TYPE', 'Gulf'], ['Persian Gulf', 'NOTABLE_FEATURES', 'Frequent storms and high waves, which can impact shipping and oil tankers']]
+George Orwell WORKS_NOTABLE Nineteen Eighty-Four Animal Farm
+[['George Orwell', 'STYLE', 'Clear, concise language and a keen eye for detail']]
+[['George Orwell', 'BIRTH_PLACE', 'London'], ['George Orwell', 'DATE_OF_BIRTH', '"25 June 1903"'], ['George Orwell', 'BIRTH_PLACE', 'England']]
+[['George Orwell', 'PROFESSION', 'Journalist'], ['George Orwell', 'WORKED_FOR', 'Tribune'], ['George Orwell', 'WORKED_FOR', 'Daily Chronicle']]
+[['1984', 'AUTHOR', 'George Orwell'], ['1984', 'PUBLICATION_DATE', '1949'], ['1984', 'GENRE', 'dystopian novel'], ['1984', 'OCCUPATION', 'Novelist']]
+[['George Orwell', 'CAUSE_OF_DEATH', 'Tuberculosis'], ['George Orwell', 'DATE_OF_DEATH', '21 January 1950'], ['George Orwell', 'PLACE_OF_DEATH', 'London'], ['George Orwell', 'NATIONALITY', 'English'], ['London', 'COUNTRY', 'England']]
+[['Animal Farm', 'AUTHOR', 'George Orwell'], ['Animal Farm', 'PUBLICATION_DATE', '1745']]
+[['George Orwell', 'WORLD_WAR', 'World War I'], ['George Orwell', 'ORGANIZATION', 'British Army']]
+George Orwell INFLUENCE "Orwell's influence includes his advocacy for political and social reform and his influence on modern literature."
+(Winston Smith, occupation, Propaganda)
+(Winston Smith, member of, Thought Police)
+(Winston Smith, member of political party, Outer Party)
+(Winston Smith, spouse, Julia)
+(Winston Smith, member of, Young Socialist Alliance)
+(Winston Smith, member of, Prole Class)
+(Winston Smith, member of, Working Class)
+(Winston Smith, employer, Ministry of Truth)
+(Winston Smith, member of, Newspeak Bureau)
+(Winston Smith, member of political party, Inner Party)
+(The Party, leader, Big Brother) (Big Brother, role, watching and controlling the citizens)
+(The Party, use of surveillance and control, total) (The Party, privacy or freedom from control, no)
+(The Party, slogan, "War is Peace, Freedom is Slavery, Ignorance is Knowledge.")
+(The Party, ideology, Marxism–Leninism)
+(The Party, leader, always present and omnipresent)
+(The Party, TYPE, Totalitarian)
+(The Party, symbol, telescreen) (telescreen, description, "two-way television that monitors citizens' activities")
+(The Party, method, Propaganda)
+(The Party, goal, "to maintain power and control over the population at all costs")
+(The Party, TYPE, Political party) (The Party, NOVEL, Nineteen Eighty-Four) (Nineteen Eighty-Four, AUTHOR, George Orwell)
+(Music, genre, Classical music) (Music, genre, Rock music) (Music, genre, Jazz) (Music, genre, Hip hop music)
+(Music, TYPE_OF_THING, "Universal language")
+(Music, MAIN_SUBJECT, Human life) (Music, MAIN_SUBJECT, Society)
+(Music, IMPACT, "Emotions and mental health")
+(Music, USE, "Music therapy")
+(Music, USE, "Social change and advocacy") (Music, USE, "Civil rights movement") (Music, USE, "Fight against climate change")
+(Music, YEAR_OF_ORIGIN, Thousands of years ago)
+(Music, MUSICAL_FORM, Singing) (Music, MUSICAL_FORM, Performing) (Music, MUSICAL_FORM, Composing) (Music, MUSICAL_FORM, Playing a musical instrument)
+(Music, TYPE_OF_THING, "Source of inspiration and motivation for individuals and communities")
+(Music, ART_FORM_CATEGORY, "Art form") (Music, MEDIUM, "Sound and silence")
+[['Greeks', 'BELIEF', 'Knowledge is a product of the mind and can be developed through study and practice']]
+(classical, belief, knowledge is universal and can be discovered through reason and observation)
+[['classical', 'BELIEFS', 'Knowledge is a continuous process, not a static collection of facts']]
+[['classical', 'BELIEFS', 'Knowledge was not just about accumulating facts, but also about using that knowledge to improve society and individual lives.']]
+(classical, origin, greeks) (classical, subject, reason) (classical, subject, knowledge)
+[['Greeks', 'BELIEF', 'Knowledge gained through reason and observation']]
+[['classical', 'INFLUENCE', 'Greek']]
+[['classical', 'BELIEFS', 'Knowledge is not only about facts, but also about understanding the nature of things.']]
+(classical, belief, knowledge was a universal human pursuit, not limited to a specific culture or group)
+(classical, belief, knowledge is derived from experience and observation)
+('jazz', 'ORIGIN', 'African American communities in the United States')
+(jazz, characteristic, syncopated rhythms) (jazz, characteristic, blue notes) (jazz, characteristic, improvisation)
+(jazz, derivative, blues) (jazz, derivative, ragtime) (jazz, period, harlem renaissance)
+[['jazz', 'ORIGIN', 'New Orleans'], ['New Orleans', 'STATE', 'Louisiana'], ['New Orleans', 'BLUES_SCENE', 'Major']]
+[['jazz', 'ORIGIN', 'African American blues'], ['jazz', 'ORIGIN', 'Early 20th century']]
+(jazz, film, A Night at the Opera) (jazz, film, The Blues Brothers) (jazz, film, Blues Brothers)
+(jazz, competition, jazz festivals and competitions)
+(jazz, DERIVED_FROM, jazz musician) (jazz, ATTRIBUTE, jazz music)
+[['(song)', 'YEAR', '1917'], ['(song)', 'TITLE', 'Sing, Sing, Sing']]
+(jazz, DERIVES_FROM, blues) (jazz, INFLUENCED_BY, rock) (jazz, INFLUENCED_BY, hip hop music)
+(hip hop music, artist, sugarhill gang) (sugarhill gang, single, rapper's delight) (rapper's delight, year, 1979)
+(hip-hop, medium, spoken word)
+(hip-hop, CREATOR, African American and Latino youths) (hip-hop, ORIGIN, "poverty, racism, and urban life")
+(hip-hop, USE, social commentary) (hip-hop, USE, political protest)
+(hip-hop, RESULT, "numerous hip-hop awards and accolades, such as the Grammy Award for Best Rap Album")
+(hip-hop, derivative, disco) (hip-hop, stylisticOrigin, funk) (Rapper's Delight, artist, The Sugarhill Gang) (Rapper's Delight, recordLabel, Warner Bros. Records) (Rapper's Delight, year, 1982)
+(hip-hop, INFLUENCE, "influence on fashion, language, and culture is significant and continues to evolve")
+(hip-hop, STATUS, global cultural phenomenon) (hip-hop, GENRE, subgenres)
+(hip hop, stylisticOrigin, disco) (hip hop, stylisticOrigin, funk) (hip hop, year, 1977) (hip hop, region, "The Bronx, New York City")
+(hip-hop, INFLUENCE, rock) (hip-hop, INFLUENCE, pop) (hip-hop, INFLUENCE, jazz)
+(guitars, string, nylon or steel)
+(guitars, type, string instruments) (guitars, genre, "multiple")
+(guitars, subclass, string instruments)
+(guitars, use, many different musical genres)
+(guitars, played, seated or standing)
+(guitars, has part, tuning pegs) (guitars, has part, headstock)
+(guitars, has part, neck) (neck, material, wood) (neck, material, bone)
+(guitars, played with, pick or fingers)
+(guitars, body, wood)
+('guitars', 'NUMBER_OF_STRINGS', '6')
+(drums, played by, striking the head of the drum with a stick)
+(drums, subclass, percussion instrument)
+(drums, subclass, drum kit) (drum kit, subclass, percussion instrument)
+(drums, USE, "Various musical genres and cultures around the world")
+(drums, USE, "Various forms of entertainment, such as rock and roll and jazz.")
+(drums, use, religious ceremonies and rituals)
+(drums, MATERIAL, animal skin) (drums, DESCRIPTION, "hollowed-out")
+(drums, has part, drum head) (drum head, material, skin) (drums, has part, drum shell) (drum shell, material, wood)
+('speakers', 'Demeanor', 'professional')
+(speakers, delivery, confident and authoritative)
+('speakers', 'QUALITY', 'articulate and well-spoken')
+('speakers', 'AUDIENCE_INTERACTION', 'active')
+(speakers, delivery, clear and concise)
+(speakers, uses, examples and analogies)
+('speakers', 'PASSIONATE_ABOUT', 'the topic')
+('speakers', 'PROFESSION', 'professor') ('speakers', 'AFFILIATION', 'university')
+('speakers', 'KNOWLEDGE', 'topic')
+(speakers, has, strong command of the subject matter)
+(self-expression, type, photography)
+(self-expression, type, sculpture)
+(self-expression, medium, film)
+(self-expression, type, writing) (self-expression, subcat, poetry)
+(self-expression, type, singing)
+(self-expression, type, painting)
+(self-expression, type, acting)
+(self-expression, type, music)
+(self-expression, type, dance)
+(self-expression, type, creative) (self-expression, description, "I love to create.")
+(feelings, are, subjective experiences)
+(emotions, type, combination of physiological and psychological factors)
+(emotions, type, response to specific stimuli)
+(emotions, type, response to specific situations)
+(emotions, function, cope with stress and difficult situations)
+(emotions, purpose, understand oneself better)
+(emotions, TYPE_OF_THING, feelings) (emotions, MANNER_OF_EXPRESSION, words or actions)
+('emotions', 'ARE_UNIVERSAL', 'experiences')
+(emotions, function, communicate feelings to others)
+(emotions, TYPE_OF_THING_OR_PHENOMENON, Love) (emotions, FUNCTION, Expressing love and affection)
+(Cinderella's stepmother and stepsisters, role, antagonist) (Cinderella's stepmother and stepsisters, fate, punished for their cruelty and mistreatment of Cinderella)
+(stories, main_characters, cinderella) (stories, ending, "lives happily ever after") (stories, main_characters, prince charming)
+(stories, location, ball) (stories, character, prince charming) (stories, character, cinderella)
+(stories, character, cinderella's fairy godmother) (stories, item, glass slipper) (stories, item, beautiful ball gown)
+(stories, character, cinderella) (cinderella, personality, kind and gentle) (cinderella, goal, find true love and escape her cruel life)
+(stories, title, cinderella) (cinderella, plot, "cinderella's true identity is revealed when the glass slipper fits her perfectly, and she is recognized by the prince.")
+(Cinderella, about, "a young woman who lives with her cruel stepmother and stepsisters, who mistreat her and force her to work in the palace as a servant.")
+[['Slumdog Millionaire', 'DIRECTED_BY', 'Danny Boyle'], ['Slumdog Millionaire', 'STARRING', 'Dev Patel, Freida Pinto, Anupam Kher'], ['Slumdog Millionaire', 'YEAR', '2008'], ['Slumdog Millionaire', 'PLOT', 'A young man from a slum in Mumbai becomes a contestant on the Indian version of "Who Wants to Be a Millionaire?"']]
+[['The Great Gatsby', 'DIRECTED_BY', 'Baz Luhrmann'], ['The Great Gatsby', 'YEAR', '2013'], ['The Great Gatsby', 'STARRING', 'Leonardo DiCaprio, Tobey Maguire, Carey Mulligan'], ['The Great Gatsby', 'BASED_ON', 'The Great Gatsby'], ['The Great Gatsby', 'GENRE', 'Drama/Romance'], ['The Great Gatsby', 'NOTES', 'The story of the Jazz Age in 1920s America']]
+[['Inception', 'DIRECTED_BY', 'Christopher Nolan'], ['Inception', 'STARRING', 'Leonardo DiCaprio, Tom Hardy, Joseph Gordon-Levitt'], ['Inception', 'GENRE', 'Science fiction'], ['Inception', 'YEAR', '2010']]
+[['The Shawshank Redemption', 'DIRECTED_BY', 'Frank Darabont'], ['The Shawshank Redemption', 'STARRING', 'Tim Robbins, Tim Blake Nelson'], ['The Shawshank Redemption', 'YEAR', '1994'], ['The Shawshank Redemption', 'PLOT', 'Andy Dufresne, a man wrongfully convicted of a crime, befriends a fellow prisoner while serving his sentence.']]
+[['The Matrix', 'DIRECTED_BY', 'The Wachowskis'], ['The Matrix', 'STARRING', 'Keanu Reeves, Carrie-Anne Moss, Laurence Fishburne'], ['The Matrix', 'GENRE', 'Science fiction'], ['The Matrix', 'YEAR', '2001']]
+[['I Love Lucy', 'FIRST_AIRED', '1951']]
+[['television shows', 'DECADE', '2010s'], ['television shows', 'INFLUENCE', 'social media-driven content']]
+[['television shows', 'COLOR', 'black and white'], ['television shows', 'DECADE', '1950s']]
+[['2000s', 'TELEVISION_SHOWS_STREAMED', 'Streaming services']]
+[['The Wizard of Oz (1939)', 'FIRST_AIR_DATE', 'first television show']]
+[['The Golden Age of Television', 'START_DATE', '1940s']]
+[['1970s', 'GENRE', 'prime time soap opera']]
+[['1990s', 'TELEVISION_SHOW', 'Reality TV']]
+[['Our Gang', 'FIRST_AIR_DATE', '1935']]
+[['1980s', 'GENRE', 'Action and adventure']]
+(advertisements, type, persuasive language)
+(advertisements, characteristic, bright colors) (advertisements, characteristic, appealing images)
+(advertisements, often use, catchy jingles or slogans) (advertisements, purpose, make the message memorable)
+(advertisements, purpose, make the product seem more interesting or desirable) (advertisements, method, humor) (advertisements, method, exaggeration)
+(advertisements, feature, models) (advertisements, feature, celebrities)
+(Statue of Liberty, country, "United States") (Statue of Liberty, dedicated, "October 28, 1886") (Statue of Liberty, designer, "Gustave Eiffel, Frédéric Auguste Bartholdi") (Statue of Liberty, material, "Copper" ) (Statue of Liberty, gift, "from France to the United States")
+(inspiration, origin, france)
+('inspiration', 'DATE_OF_DEDICATION', 'october 28,')
+(inspiration, location, new york harbor) (inspiration, location, liberty island)
+(inspiration, torch) (inspiration, beacon of light)
+(inspiration, designer, frédéric auguste bartholdi)
+(inspiration, gift, from france to the united states)
+(inspiration, material, copper)
+(inspiration, symbol, freedom and democracy)
+(inspiration, material, granite)
+(motivation, influenced by, environment) (motivation, influenced by, personality) (motivation, influenced by, past experiences)
+('motivation', 'TYPE', 'intrinsic or extrinsic')
+(motivation, measurement, surveys) (motivation, measurement, interviews) (motivation, measurement, experiments)
+(motivation, importance, essential for effective leadership and personal development)
+('motivation', 'TYPE', 'Internal and external')
+('motivation', 'CAN_BE', 'goal-oriented or task-oriented')
+('motivation', 'IS_THE_DRIVING_FORCE_BEHIND', 'all human behavior')
+(motivation, has cause, individual characteristics and life circumstances)
+(motivation, definition, "the internal drive that pushes people to achieve their goals")
+(motivation, reason, why people do what they do)
+[['Eiffel Tower', 'LOCATION', 'Paris'], ['Eiffel Tower', 'COUNTRY', 'France'], ['Eiffel Tower', 'HEIGHT', '324.0']]
+(Eiffel Tower, completion date, 31 March 1889)
+[['Eiffel Tower', 'RESTAURANT', 'Le Relais Chantemerle']]
+[['Eiffel Tower', 'TALLEST', '324 meters']]
+[['Eiffel Tower', 'HEIGHT', '324.00']]
+[['Eiffel Tower', 'STRUCTURE', 'Lattice']]
+[['Eiffel Tower', 'HEIGHT', '324.0']]
+[['Eiffel Tower', 'VIEWING_PLATFORM', 'Yes'], ['Eiffel Tower', 'HEIGHT', '324.00']]
+[['Eiffel Tower', 'LOCATION', 'Paris'], ['Eiffel Tower', 'HEIGHT', '324.0']]
+[['Eiffel Tower', 'LOCATION', 'Paris'], ['Paris', 'COUNTRY', 'France']]
+(300 pieces of iron and steel, APPLICATION, same)
+(300 pieces of iron and steel, material, false)
+(300 pieces of iron and steel, identical, all identical in composition and properties)
+(300 pieces of iron and steel, material, iron and steel) (300 pieces of iron and steel, process, recycled and reused in the same manner)"
+[['300 pieces of iron and steel', 'RAW_MATERIAL', 'same raw material']]
+(300 pieces of iron and steel, MATERIAL, iron and steel) (300 pieces of iron and steel, PROCESS, machined to the same specifications)
+(300 pieces of iron and steel, environmental condition, same)
+(300 pieces of iron and steel, PURPOSE, quality control)
+(300 pieces of iron and steel, MATERIAL, iron and steel) (300 pieces of iron and steel, PROCESS, same manufacturing processes)
+(300 pieces of iron and steel, TREATED_TO, same level of hardness)
+(300 pieces of iron and steel, description, "False Explanation: The description provided does not necessarily imply that all 300 pieces of iron and steel are identical in composition, properties, production, environmental conditions, manufacturing processes, applications, or recycling. While some of these statements are true, others are not universally applicable to all 300 pieces. For example, not all pieces may be subjected to the same level of hardness, and not all may be tested for quality control purposes. Therefore, the answer is that none of the statements are universally true for all 300 pieces.")
+(300 pieces of iron and steel, MATERIAL, iron and steel) (300 pieces of iron and steel, USAGE, industrial processes)
+[['17 levels', 'PEDAGOGICAL_APPROACH', 'Not used in mainstream education']]
+[['17 levels', 'FACTS_USED_TO_EVALUATE_UNDERSTANDING', 'Student understanding of a subject']]
+[['17 levels', 'FACT_COUNT', '17']]
+[['17 levels', 'FACTS_USED_TO_CREATE', 'comprehensive curriculum']]
+[['17 levels', 'NOT_A_WAY_TO_ORGANIZE_INFORMATION_IN_A_LOGICAL_MANNER', 'no']]
+[['17 levels', 'METHOD', 'Not a method used in teaching comprehension or critical thinking']]
+(17 levels, use, foster a love for learning and curiosity about the world).
+[['17 levels', 'CATEGORY', 'not a standard educational framework']]
+[['17 levels', 'CATEGORY', 'not widely recognized educational concept']]
+[['17 levels', 'FACTS_USED_TO_DIFFERENTIATE_INSTRUCTION', 'Student ability']]
+[['17 levels', 'USE', 'To build a comprehensive understanding of a subject.']]
+[['17 levels', 'FACTS_USED_TO_CREATE', 'multi-tiered system of support for students with different learning needs']]
+[['17 levels', 'SKILLS_DEVELOPED', 'critical thinking and problem-solving']]
+[['17 levels', 'FACTS_USED_TO_ASSESS_STUDENT_UNDERSTANDING_OF_A_PARTICULAR_TOPIC', 'yes']]
+[['17 levels', 'USE', 'Organize and present information in a clear and concise manner']]
+[['17 levels', 'FACTS_USED_TO_INTRODUCE_COMPLEX_CONCEPTS_AND_IDEAS', 'Yes']]
+[['17 levels', 'FACTS_USED_TO_ASSESS_UNDERSTANDING', 'Student understanding of a specific topic']]
+(centralized administration, power, appoint supreme court justices)
+(centralized administration, power, veto bills passed by congress)
+(centralized administration, can, convene congress) (centralized administration, purpose, pass laws) (centralized administration, purpose, address national emergencies)
+(centralized administration, power, "grant pardons and reprieves")
+('centralized administration', 'HEAD_OF_STATE_OR_GOVERNMENT', 'President')
+(centralized administration, president, more than two terms)
+(centralized administration, can be, impeached and removed from office if found guilty of high crimes and misdemeanors)
+(centralized administration, cabinet, president appoints and fires)
+(centralized administration, power, president can sign bills passed by congress into law)
+(centralized administration, power, propose amendments to the Constitution)
+(United States, military, strong) (United States, peacekeeping, peacekeeping efforts)
+[['United States', 'STRENGTH', 'Strong military']]
+[['United States', 'MILITARY_LEADERS', 'many famous military leaders'], ['United States', 'MILITARY_SERVICE', 'strong tradition of military service']]
+[['United States', 'MILITARY_STRENGTH', 'Strong']]
+[['United States', 'MILITARY', 'Vast and diverse, including ground, air, and naval forces']]
+[['The Silk Road', 'DESCRIPTION', 'not a single, continuous route but a collection of interconnected routes']]
+[['Silk Road', 'FUNCTION', 'network of trade routes'], ['Silk Road', 'CONNECTS', 'East and West']]
+(Silk Road, CONNECTS, China) (Silk Road, CONNECTS, Middle East) (Silk Road, CONNECTS, Europe)
+[['Silk Road', 'INFLUENCED_BY', 'Mongol Empire']]
+[['Silk Road', 'RELIGIONS_SPREAD', 'Buddhism, Islam, and other religions']]
+[['Silk Road', 'TYPE', 'Land']]
+[['Silk Road', 'USE', 'Exchange of goods, ideas, and culture']]
+[['The Silk Road', 'SIGNIFICANCE', 'major source of wealth for many empires and cities along its route']]
+(ancient history, event, building of the pyramids); (building of the pyramids, description, "The ancient Egyptians built the pyramids as tombs for their pharaohs.")
+[['ancient history', 'INVENTION', 'Gunpowder'], ['Gunpowder', 'COUNTRY', 'China']]
+[['ancient history', 'SUBJECT', 'Mayans']]
+[['ancient history', 'SYSTEM', 'Philosophy and science']]
+[['paper', 'INVENTOR', 'ancient Chinese']]
+[['ancient history', 'NOTABLE_BUILDINGS', 'temples and palaces']]
+[['ancient history', 'CONCEPT', 'democracy']]
+[['ancient history', 'LEGAL_SYSTEM', 'Roman law']]
+[['ancient history', 'ROADS_AND_AQUEDUCTS', 'The Romans']]
+[['ancient history', 'SUBJECT', 'Hebrews']] [['Bible', 'FIRST_FIVE_BOOKS', 'Pentateuch']] [['Pentateuch', 'AUTHORS', 'ancient Hebrews']]
+[['Babylonian Empire', 'REIGN', 'Nebuchadnezzar II']]
+[['Babylonian', 'EARLIEST_FORMS_OF_WRITTEN_LANGUAGE', 'One of the earliest forms of written language in the region']]
+[['Babylon', 'RELIGIOUS_CENTER', 'Temples dedicated to various gods']]
+(Babylon, TYPE_OF_SETTLEMENT, City) (Babylon, STATUS, "major city from the Akkadian period through the Neo-Babylonian Empire") (Babylon, REGION, Ancient Mesopotamia)
+[['Hanging Gardens of Babylon', 'CATEGORY', 'Seven Wonders of the Ancient World']]
+[['Babylonian', 'NOTABLE_ARCHITECTURAL_FEATURES', 'Hanging Gardens']]
+[['Hanging Gardens of Babylon', 'RULER', 'Nebuchadnezzar II']]
+(Babylonian, CONTRIBUTION_TO_SCIENCE, Mathematics) (Babylonian, CONTRIBUTION_TO_SCIENCE, Astronomy) (Babylonian, CONTRIBUTION_TO_SCIENCE, Literature)
+(Aztec people, ball court, Tenochtitlan)
+[['Aztec', 'CONQUERED', 'Spanish'], ['Aztec', 'CONQUERED_BY', '16th century']]
+(Aztec people, ETHNICITY, Indigenous peoples of Mexico) (Aztec people, REGION, Mesoamerica)
+(Aztec people, characteristic, Advanced civilization) (Aztec people, characteristic, Complex society)
+[['Aztec', 'WEAPON', 'Bow and arrow']]
+[['ethnic groups', 'LOCATION', 'central Mexico']]
+[['Aztec people', 'CALENDAR', 'Aztec calendar'], ['Aztec calendar', 'NOTABLE_ARTIFACT', 'Calendar Stone']]
+[['Aztec', 'ARCHITECTURE', 'Templo Mayor']]
+(Aztec, attribute, Warfare)
+(Aztec people, characteristic, "Elaborate rituals and ceremonies")
+[['Alexander the Great', 'FATHER', 'Philip II of Macedon'], ['Alexander the Great', 'MOTHER', 'Olympias']]
+[['Alexander the Great', 'EDUCATION', 'Arts and sciences']]
+[['Alexander the Great', 'DATE_OF_FIRST_MILITARY_CAMPAIGN', '334 BC']]
+[['Alexander the Great', 'PARENT', 'Philip II of Macedon'], ['Alexander the Great', 'MOTHER', 'Olympias'], ['Philip II of Macedon', 'DATE_OF_DEATH', '336 BC']]
+[['Alexander the Great', 'FOUNDING_DATE', '331 BC'], ['Alexandria', 'FOUNDING_FATHER', 'Alexander the Great'], ['Alexandria', 'COUNTRY', 'Egypt'], ['Alexandria', 'SIGNIFICANCE', 'center of culture and learning']]
+[['Alexander the Great', 'DATE_OF_DEATH', '323 BC']]
+[['Alexander the Great', 'BATTLES', 'Battle of Granicus'], ['Alexander the Great', 'BATTLES', 'Battle of Gaugamela'], ['Alexander the Great', 'BATTLES', 'Battle of Issus']]
+[['Alexander the Great', 'DATE_OF_CONQUEST', '331 BC'], ['Alexander the Great', 'CONQUERED_AREA', 'Babylon']]
+[['Alexander the Great', 'BIRTH_PLACE', 'Pella'], ['Alexander the Great', 'DATE_OF_BIRTH', '356 BC'], ['Alexander the Great', 'BIRTH_PLACE_TYPE', 'Kingdom of Macedon']]
+[['Alexander the Great', 'FATHER', 'Philip II of Macedon']]
+[['Zayid ibn Abi Xayadh', 'BURIED', 'Al-Baqi']]
+[['Zayid ibn Abi Xayadh', 'PROPHET', 'Muhammad']]
+[['Zayid ibn Abi Xayadh', 'RELIGION', 'Islam']]
+[['Zayid ibn Abi Xayadh', 'CAUSE_OF_DEATH', 'Battle of Badr']]
+[['Zayid ibn Abi Xayadh', 'TRIBE', 'Banu Makhzum']]
+[['Zayid ibn Abi Xayadh', 'PROFESSION', 'Merchant']]
+[['Zayid ibn Abi Xayadh', 'ROLE', 'prominent figure in the early Islamic community']]
+[['Zayid ibn Abi Xayadh', 'STATUS', 'Respected member of the Islamic community']]
+[['Zayid ibn Abi Xayadh', 'BIRTHPLACE', 'Medina']]
+[['Zayid ibn Abi Xayadh', 'SKILLED_ORATOR', 'Yes']]
+(Zayd ibn Harithah, military rank, Military commander) (Zayd ibn Harithah, military branch, Early Muslim army)
+(Zayd ibn Harithah, attribute, "Generous and compassionate")
+(Zayd ibn Harithah, SKILLS, "Skilled orator and poet")
+(Zayd ibn Harithah, notable works, early Muslim community)
+(Zayd ibn Harithah, field, Islamic jurisprudence) (Zayd ibn Harithah, occupation, Scholar)
+(Zayd ibn Harithah, known for, "bravery and loyalty")
+[['Zayd ibn Harithah', 'DEATH_PLACE', 'Medina']]
+Zayd ibn Harithah BURIAL_PLACE Al-Nabigha Mosque, Medina
+[['Zayd ibn Harithah', 'BIRTH_PLACE', 'Makkah']]
+(Zayd ibn Harithah, status, "Companion of the Prophet Muhammad")
+[['Umar ibn al-Khattab', 'DATE_OF_ASSUMPTION', '632 CE'], ['Umar ibn al-Khattab', 'TITLE', 'Second caliph']]
+[['Prophet Muhammad', 'DIED', '632 CE'], ['Prophet Muhammad', 'DIED_IN', 'Medina']]
+[['Muawiyah I', 'DATE_OF_ESTABLISHMENT', '661 CE'], ['Muawiyah I', 'ACTION', 'established the Umayyad dynasty'], ['Muawiyah I', 'RESULT', 'capital of the Islamic empire shifted to Damascus']]
+[['Abu Bakr', 'DATE_OF_DEATH', '634 CE'], ['Abu Bakr', 'TITLE', 'Caliph'], ['632 CE', 'FOLLOWED_BY', '634 CE']]
+[['Prophet Muhammad', 'DATE_OF_DEATH', '632 CE'], ['Prophet Muhammad', 'LEGACY', 'Muhammad's legacy and teachings continue to influence the Islamic faith and culture']]
+[['Ali ibn Abi Talib', 'SUCCEEDED_BY', 'Hasan ibn Ali'], ['Ali ibn Abi Talib', 'DATE_OF_ASSUMPTION', '644'], ['Ali ibn Abi Talib', 'PRECEDED_BY', 'Uthman ibn Affan']]
+[['Emigrated from Mekkah to Yathrib (now Medina)', 'YEAR', '622 CE'], ['[TABLECONTEXT]', 'EVENT', 'Emigrated from Mekkah to Yathrib (now Medina)'], ['[TABLECONTEXT]', '[TITLE]', 'Prophet Muhammad']]
+(Prophet Muhammad, date, 610 CE) (Prophet Muhammad, event, "Received the first revelation from the Angel Gabriel")
+[['Prophet era', 'END', '632 CE'], ['[TABLECONTEXT]', '[TITLE]', 'Prophet'], ['632 CE', 'NOTABLE_EVENT', 'Muhammad's death']]
+[['Battle of the Camel', 'DATE', '656 CE'], ['Battle of the Camel', 'RESULT', 'Assassination of Uthman'], ['Battle of the Camel', 'COMBATANT_1', 'Ali'], ['Battle of the Camel', 'COMBATANT_2', 'Opponents of Ali']]
+[['Umar's conquest of Syria', 'DATE', '634 CE']]
+[['632', 'EVENT', 'Companions of the Prophet Muhammad established the first Islamic state']]
+[['Prophet Muhammad', 'DEATH_DATE', '632 CE'], ['Prophet Muhammad', 'RELIGION', 'Islam']]
+[['Prophet Muhammad', 'DEATH', '632 CE'], ['Prophet Muhammad', 'LEADERSHIP', 'Umayyad dynasty'], ['Prophet Muhammad', 'BIRTH', '570 CE'], ['Prophet Muhammad', 'MIGRATION', '622 CE'], ['Prophet Muhammad', 'RELIGION', 'Islam']]
+[['632', 'NOTES', 'Muhammad's burial in the mosque of the Prophet in Medina']]
+[['Islamic calendar', 'ESTABLISHED_BY', 'Caliph Umar'], ['Islamic calendar', 'YEAR_BEGINS', '1 Muharram'], ['1 Muharram', 'YEAR', '622 CE'], ['1 Muharram', 'YEAR', '661 CE']]
+[['Prophet Muhammad', 'DEATH_DATE', '632']]
+[['Prophet Muhammad', 'BIRTH_YEAR', '570'], ['Prophet Muhammad', 'BIRTH_PLACE', 'Makkah (now Medina)']]
+[['632', 'EVENT', 'Death of Muhammad'], ['Death of Muhammad', 'SIGNIFICANCE', 'End of the Prophet era and the beginning of the Islamic calendar']]
+[['Ali', 'DATE_OF_ASSASSINATION', '661 CE'], ['Ali', 'ASSASSINATED_BY', 'a group of followers of the rebel leader Muawiyah I']]
+(Zayd, skill, archery)
+(Zayd, killed, Battle of Badr)
+(Zayd, buried, Al-Maqdisi Cemetery) (Al-Maqdisi Cemetery, location, Jerusalem)
+(Zayd, STATUS, "slave of the Prophet Muhammad")
+(Zayd, RELATIONSHIP_TO_PROPHET, Companion of the Prophet Muhammad)
+(Zayd, quality, patience) (Zayd, quality, humility)
+(Zayd, RELATIONSHIP_TO_PROPHET, Companion)
+(Zayd, RELIGION, Islam) (Zayd, RELIGION, Muslim)
+(Zayd, BIRTHPLACE, Mecca)
+(Zayd, occupation, Poet) (Zayd, occupation, Writer)
+(Medina, religion, Islam)
+(Medina, ATTRACTION_NAME, Al-Nabawi Mosque) (Al-Nabawi Mosque, LOCATION, Medina) (Medina, ATTRACTION_NAME, Prophet's Mosque) (Al-Nabawi Mosque, FEATURE, Prophet's Tomb)
+(Medina, FOUNDER, Prophet Muhammad) (Medina, FOUNDING_DATE, "629 CE")
+(Medina, LOCATION, Hejaz) (Medina, COUNTRY, Saudi Arabia)
+(Medina, LOCATION, Wadi Al-Qura) (Medina, FEATURE, Hilltop)
+[['Medina, Saudi Arabia', 'UNESCO_WORLD_HERITAGE_SITE_SINCE', '1985']]
+(Medina, RELIGION, Islam) (Medina, TOURISM, "Millions of pilgrims visit each year")
+(Medina, known for, "Historical Significance")
+(Jannatul Baqi, known for, "Activism and social causes")
+(Jannatul Baqi, occupation, Singer) (Jannatul Baqi, activeYearsStartYear, 2012) (Jannatul Baqi, background, "solo singer") (Jannatul Baqi, genre, Pop music) (Jannatul Baqi, occupation, Songwriter) (Jannatul Baqi, activeYearsEndYear, 2015) (Jannatul Baqi, birthPlace, Bangladesh) (Jannatul Baqi, associatedBand/associatedMusicalArtist, "Shayan") (Jannatul Baqi,
+(Jannatul Baqi, occupation, Board of directors) (Jannatul Baqi, nationality, Pakistan) (Jannatul Baqi, employer, Pakistan Television Corporation)
+(Jannatul Baqi, known for, "Soulful voice and poetic lyrics")
+[['Jannatul Baqi', 'COUNTRY', 'Pakistan']]
+(Jannatul Baqi, has, fan base) (Jannatul Baqi, has, social media presence)
+(Jannatul Baqi, has, collaborated with various artists and producers)
+(Jannatul Baqi, award, several awards and nominations)
+(Jannatul Baqi, birthPlace, Karachi) (Jannatul Baqi, nationality, Pakistan)
+(Jannatul Baqi, genre, Pop music) (Jannatul Baqi, background, "solo singer") (Jannatul Baqi, occupation, Singer) (Jannatul Baqi, activeYearsStartYear, 2009) (Jannatul Baqi, background, "solo singer") (Jannatul Baqi, origin, Bangladesh) (Jannatul Baqi, genre, Bengali music) (Jannatul Baqi, background, "solo singer") (Jannatul Baqi, occupation, Musician) (J
+(Kurdish people, HAS_LONG_HISTORY_OF, Resistance against foreign domination and oppression)
+[['Kurdish people', 'CULTURAL_TRADITIONS', 'Music, dance, and literature']]
+[['Kurdish people', 'ETHNIC_GROUP', 'Kurds'], ['Kurdish people', 'PEOPLING', 'Kurdistan'], ['Kurdish people', 'NATIVE_PEOPLE', 'Kurds']]
+[['Kurdish', 'SPEAKERS', 'approx. 16-26 million'], ['Kurdish', 'ETHNICITY', 'Kurds'], ['Kurdish', 'REGION', 'Turkey, Syria, Iraq, Iran, Armenia']]
+[['Kurdish', 'ETHNIC_GROUP', 'Kurds'], ['Kurdish', 'SPOKEN_IN', 'Kurdistan']]
+[['Kurdish', 'FAMILY', 'Indo-European languages'], ['Kurdish', 'SPEAKERS', 'approx. 16-26 million'], ['Kurdish', 'SPOKEN_BY', 'Kurdish people']]
+(Persianic branch, REGION, Iran) (Persianic branch, ORIGIN, "The Persianic languages originated in the region of Persia, which is modern-day Iran.")
+[['Persianic languages', 'SPOKEN_IN', 'Iran'], ['Persianic languages', 'SPOKEN_IN', 'Tajikistan']]
+[['Persianic branch', 'FAMILY', 'Iranian languages']]
+[['Iranian languages', 'FAMILY', 'Indo-European languages'], ['Persianic languages', 'SUBGROUP', 'Iranian languages'], ['Iranian languages', 'MEMBERS', 'Avestan, Pashto and others']]
+(Persianic branch, dialects, Persian) (Persianic branch, dialects, Farsi) (Persianic branch, dialects, Tajik)
+[['Persianic branch', 'LITERARY_WORKS', 'Shahnameh; Divan by Hafez']]
+(Persianic branch, INFLUENCED_LANGUAGES, "Arabic, Turkish, Urdu")
+(Babylonians, NOTABLE_FOR, Advanced mathematics)
+(Babylonians, engineering, adept at)
+(Babylonians, structure, Tower of Babel)
+(Babylonians, instance of, Early_civilizations)
+(Babylonians, writing system, complex)
+(Babylonians, writing system, Cuneiform)
+(Babylonians, SKILL, metalworking) (Babylonians, SKILL, craftsmanship)
+(Babylonians, culture, rich) (Babylonians, mythology, rich)
+(Babylonians, lawSystem, complex)
+(Babylonians, field, astronomy) (Babylonians, field, astrology)
+[['Sudan', 'ETHNIC_GROUP', 'Arab (ethnicity)']]
+Sudan CONFLICT History of Sudan#Civil unrest and conflict
+('sudan', 'OFFICIAL_LANGUAGE', 'Arabic')
+(Sudan, RIVER, Nile) (Sudan, ECONOMY, Agriculture)
+(Sudan, United Nations, member of) (Sudan, African Union, member of)
+(Sudan, capital, Khartoum)
+(Sudan, landscape, "Deserts, savannas, and mountains")
+(Sudan, REGION, North Africa)
+(Sudan, RELIGION, Islam)
+(Sudan, BORDERED_BY, South Sudan) (Sudan, BORDERED_BY, Libya) (Sudan, BORDERED_BY, Chad) (Sudan, BORDERED_BY, Ethiopia) (Sudan, BORDERED_BY, Egypt)
+Libya MEMBER_ORGANIZATION Arab League Libya MEMBER_ORGANIZATION United Nations
+[['Libya', 'DECADE_OF_INDEPENDENCE', '1950s'], ['Libya', 'STATUS_ON_INDEPENDENCE_FROM_UNITED_KINGDOM', 'independent']]
+[['Libya', 'GOVERNMENT', 'Libyan Political Bureau'], ['Libyan Political Bureau', 'YEAR_OF_ASSUMPTION_OF_POWER', '2018']]
+Libya LEADER_NAME Fayez al-Sarraj
+(Libya, FOREIGN_INTERFERENCE, "The Libyan Political Bureau declared the country's independence from foreign interference in 2020, emphasizing its sovereignty and self-reliance.")
+[['Libya', 'OFFICIAL_LANGUAGE', 'Arabic']]
+[['Libya', 'REGION', 'North Africa']]
+[['Libya', 'POPULATION_(MILLIONS)', '6.42']]
+[['Libya', 'GOVERNMENT_TYPE', 'General National Congress'], ['[TABLECONTEXT]', '[TITLE]', 'Libya'], ['[TABLECONTEXT]', 'YEAR', '2014']]
+Libya, conflict, Libyan Civil War (2014–present); Libyan Civil War (2014–present), date, 2022; Libyan Civil War (2014–present), combatant, Libyan National Army; Libyan Civil War (2014–present), combatant, "Internationally recognized government"
+[['Libya', 'LEADER_DURING_2011', 'Muammar Gaddafi']]
+[['Libya', 'DATE_OF_CAPTURE', '2021'], ['Libya', 'LEADER_NAME', 'National Salvation Government'], ['Libya', 'LEADER_NAME', 'National Accord Government'], ['Libya', 'LEADER_NAME', 'Fayez al-Sarraj'], ['2021', 'LEADER_NAME', 'Fayez al-Sarraj'], ['2021', 'CONFLICT', 'Capture of Tripoli (2019-2021)'], ['Capture of Tripoli (2019-2021)', 'COMBATANT', 'Libyan National Army']]
+[['Libya', 'CURRENCY', 'Libyan dinar (LYD)']]
+[['Libya', 'NORTH', 'Mediterranean Sea'], ['Libya', 'EAST', 'Egypt'], ['Libya', 'WEST', 'Algeria and Tunisia'], ['Libya', 'SOUTH', 'Chad and Niger'], ['Libya', 'SOUTHEAST', 'Sudan']]
+Libya HAS_LONG_HISTORY_DATING_BACK_TO_ANCIENT_TIMES_WHEN_IT_WAS_PART_OF_THE_ROMAN_EMPIRE_AND_LATER_THE_BYZANTINE_EMPIRE
+[['Libya', 'YEAR', '2015'], ['[TABLECONTEXT]', '[TITLE]', 'Constitution of Libya'], ['[TABLECONTEXT]', 'COUNTRY', 'Libya'], ['2015', 'RATIFIED_BY', 'General National Congress'], ['2015', 'RESULT', 'Ratified by popular vote']]
+[['Libyan Political Agreement', 'YEAR', '2017'], ['Libyan Political Agreement', 'PURPOSE', 'End the political crisis and establish a new political framework for the country']]
+Libya CIVIL_WAR 2011 Libyan Civil War
+[['Libya', 'LARGEST_CITY', 'Tripoli'], ['Libya', 'CAPITAL', 'Tripoli']]
+(Cairo, largestCity, Egypt)
+[['Egypt', 'CAPITAL', 'Cairo']]
+(Cairo, FAMOUS_FOR, "Rich Islamic architecture, including mosques, minarets, and palaces")
+(Cairo, isPartOf, Egypt) (Cairo, status, "Major transportation hub")
+(Cairo, LOCATION, Nile River Valley)
+('Cairo', 'IS_KNOWN_FOR', 'Ancient history')
+(Cairo, HAS_MUSEUM, Egyptian Museum) (Egyptian Museum, IMPORTANCE, "one of the world's largest and most important museums")
+(Cairo, known for, "vibrant street life and bustling markets")
+('Cairo', 'IS_PART_OF', 'Egypt') ('Cairo', 'TOURISM', 'Major tourist destination')
+(Cairo, population, "The population of Cairo is diverse with a mix of ethnicities and religions.")
+[['Egyptian pound', 'ALTERNATIVE_NAME', 'Egyptian Peso'], ['Egyptian pound', 'CODE', 'EGP']]
+('Egyptian pound', 'SUBDIVISION', '100 centesimi')
+(Egyptian pound, centralBank, Central Bank of Egypt)
+[['Egyptian pound', 'EXCHANGE_RATE', '1 EGP = 0.1136 EUR (fixed)']]
+('Egyptian pound', 'CODE', 'EGP')
+('Egypt', 'CURRENCY', 'Egyptian pound')
+('7143', 'EURO_AMOUNT', '7143'), ('[TABLECONTEXT]', 'CURRENCY', 'Euro'), ('[TABLECONTEXT]', '[TITLE]', 'Egyptian pound'), ('7143', 'EGYPTIAN_POUND_AMOUNT', '1')
+(Luxor, HAS_THE_TEMPLE_OF, Temple of Karnak) (Temple of Karnak, SIZE, "one of the largest and oldest in the world")
+(Luxor, PART, Deir el-Medina) (Luxor, PART, Aswan High Dam District) (Luxor, PART, Luxor Temple)
+(Luxor, isKnownFor, "Ancient temples and tombs")
+(Luxor, nearby, Valley of the Kings) (Valley of the Kings, notableFeature, Tombs of the pharaohs)
+(Luxor, region, Nile Delta) (Luxor, country, Egypt)
+(Luxor, HAS_PART, Temple of Luxor) (Temple of Luxor, DEDICATED_TO, Isis)
+(Luxor, touristDestination, Millions of visitors)
+[['Thebes', 'LOCATION', 'Boeotia'], ['Boeotia', 'LOCATION', 'Central Greece']]
+[['Thebes', 'CULTURE', 'Art, music, and literature']]
+[['Thebes', 'TYPE', 'City-state']] [['Thebes', 'COUNTRY', 'Greece']]
+[['Peloponnesian War', 'PARTICIPANTS', 'Thebes']]
+[['Thebes', 'PERIODS', 'Archaic and Classical']]
+[['Thebes', 'CONQUERED_BY', 'Philip II of Macedon']] [['Philip II of Macedon', 'SON', 'Alexander the Great']]
+[['Thebes', 'NOTABLE_FAMILY', 'Cadmeans']]
+[['Thebes', 'TEMPLE', 'Temple of Amun at Karnak']]
+(Nabonidus, spouse, Sallu) (Sallu, father, high-ranking official in the Babylonian court)
+(Nabonidus, title, "King of Babylon"), (Nabonidus, known for, "extravagant lifestyle and worship of the god Marduk")
+(Nabonidus, deathPlace, Babylon) (Nabonidus, successor, Belshazzar) (Nabonidus, deathDate, "1055 BCE")
+[['Nabonidus', 'REIGNED', '1115 BCE - 1055 BCE'], ['Nabonidus', 'TITLE', 'King']]
+(Nabonidus, father, Nabonidus (father: Tema)) (Nabonidus, birthPlace, Babylon)
+(Nabonidus, known for, "long and elaborate ceremonies and rituals")
+(Nabonidus, known for, mysterious illness)
+(Nabonidus, built, Temple of Marduk) (Temple of Marduk, dedicatedTo, Marduk)
+[['Nabonidus', 'SON(S)', 'Belshazzar'], ['Belshazzar', 'TITLE', 'King of Babylon']]
+(Nabonidus, palace, built) (Nabonidus, library, built) (Nabonidus, library, thousands of tablets with records of his reign)
+[['Chaldeans', 'NOTABLE_FOR', 'Contributions to science, mathematics, and philosophy']]
+[['Chaldeans', 'STATUS', 'continue to be an important and distinct group in modern times, with their own identity and traditions']]
+[['Chaldeans', 'LANGUAGE', 'Chaldean language'], ['Chaldeans', 'RELIGION', 'Eastern Rite Catholicism'], ['Chaldeans', 'CULTURAL_HERITAGE', 'Chaldean culture']]
+[['Chaldeans', 'REGION', 'Mesopotamia']]
+[['Chaldeans', 'EMPIRE', 'Chaldean Empire']]
+[['Chaldeans', 'ORAL_TRADITION', 'Rich with stories and legends passed down through generations']]
+[['Chaldeans', 'RELIGION', 'Zoroastrianism']]
+[['Chaldeans', 'ROLE_IN_HISTORY', 'Babylonian exile']]
+[['Chaldeans', 'HISTORY', 'Thousands of years of history with many important events and figures throughout their history.']]
+[['Chaldeans', 'LANGUAGE', 'Chaldean Neo-Aramaic'], ['Chaldean Neo-Aramaic', 'FAMILY', 'Aramaic languages'], ['Aramaic languages', 'SUBGROUP', 'Assyrian Neo-Aramaic']]
+[['Anshan', 'LOCATION', 'Eastern Shandong']]
+[['Anshan', 'POPULATION', '1,001,815']]
+[['Anshan', 'COUNTRY', 'China'], ['Anshan', 'PROVINCE', 'Shandong']]
+[['Anshan', 'SIGNIFICANCE', 'Historical']]
+[['Anshan', 'HISTORICAL_TIME_PERIOD', 'Qin Dynasty']]
+[['Anshan', 'LOCATION', 'Eastern China'], ['Anshan', 'TRANSPORTATION', 'Major transportation hub']]
+[['Anshan', 'ALTERNATIVE_NAME', '"City of Greenery"'], ['Anshan', 'IS_KNOWN_FOR', 'extensive park system']]
+[['Anshan', 'LOCATION', 'Taihang Mountains']]
+[['Anshan', 'NOTABLE_COMPANY', 'Anshan Iron and Steel Group']]
+[['Anshan', 'IS_PART_OF', 'Shandong']]
+[['King Astyages', 'EVENT', 'Overthrown by the Medes after his defeat']]
+[['King Astyages', 'CHILDREN', 'Gorgo'], ['Gorgo', 'CHILDREN', 'Cyrus the Great']]
+[['King Astyages', 'RELATIONSHIP_TO_SUCCESSOR', 'father of successor']]
+[['King Astyages', 'TITLE', 'King'], ['King Astyages', 'REIGN', 'Medean Empire']]
+[['King Astyages', 'DEFEATED_BY', 'Persians'], ['Battle of Opis', 'RESULT', 'Defeat of Medes'], ['King Astyages', 'BATTLES', 'Battle of Opis']]
+[['Medean Empire', 'MEMBERSHIP', 'Achaemenid Empire'], ['Achaemenid Empire', 'SIGNIFICANCE', 'largest empire in ancient history']]
+[['Medean Empire', 'CAPITAL', 'Medea']]
+[['Medean Empire', 'TYPE_OF_GOVERNMENT', 'Monarchy'], ['Monarchy', 'LEADER_TITLE', 'King'], ['Monarchy', 'LEADER_RANK', 'King of Kings']]
+[['Medean Empire', 'TRADE', 'Extensive trade network with routes to the East and West']]
+[['Medean Empire', 'LOCATION', 'Turkey']]
+[['Medean Empire', 'CONQUERED_BY', 'Macedonian Empire'], ['[TABLECONTEXT]', '[TITLE]', 'Medes'], ['Macedonian Empire', 'LEADER', 'Alexander the Great'], ['[TABLECONTEXT]', 'EMPIRE', 'Medean Empire']]
+[['Medean Empire', 'NOTABLE_FOR', 'Advanced engineering and architecture, particularly in the construction of the famous Medea Gates']]
+[['Medean Empire', 'MILITARY', 'Chariots, cavalry, disciplined infantry']]
+[['Medean Empire', 'WRITING_SYSTEM', 'Cuneiform and hieroglyphics']]
+[['Median Empire', 'CAPITAL', 'Cyropolis (also known as Babylon)']]
+[['Median Empire', 'LANGUAGE', 'Aramaic']]
+[['Median Empire', 'DURATION', '550 BC–450 BC'], ['Median Empire', 'TYPE_OF_GOVERNMENT', 'Kingdom']]
+[['Median Empire', 'NOTABLE_FOR', 'Advanced irrigation systems and agricultural prosperity']]
+[['Median Empire', 'SIGNIFICANT_EVENT', 'Formation of the Persian Empire']]
+[['Median Empire', 'TYPE_OF_GOVERNMENT', 'Monarchy'], ['Monarchy', 'TITLE_OF_HEAD_OF_STATE', 'King of Kings']]
+[['Median Empire', 'NOTABLE_FOR', 'Military prowess']]
+[['Median Empire', 'REGION', 'Iran'], ['Median Empire', 'REGION', 'Turkey']]
+('Lydia', 'RELATIONSHIP_WITH_FAMILY', 'family member') ('Lydia', 'RELATIONSHIP_WITH_FRIENDS', 'loyal friend')
+('Lydia', 'AGE', '30')
+('Lydia', 'COOK', 'good')
+('Lydia', 'PASSION', 'environmental conservation')
+('Lydia', 'HAS', 'A close-knit group of friends')
+('Lydia', 'LIKES', 'hiking and camping')
+('Lydia', 'ENJOYS', 'Traveling to new places')
+(Lydia, residence, small town) (Lydia, residence, Midwest)
+('Lydia', 'LIKES', 'Reading and writing')
+('Lydia', 'CHILDREN', 'two')
+(Lydia, MARRIAGE_STATUS, married to her high school sweetheart)
+(Lydia, volunteer, animal shelter)
+(Lydia, member of, local book club)
+('Lydia', 'PASSION', 'photography')
+('Lydia', 'JOB TITLE', 'graphic designer')
+[['Royal Road', 'DESTINATION', 'Manchester'], ['Royal Road', 'ORIGIN', 'London']]
+[['Royal Road', 'ECONOMIC_IMPACT', 'major contributor to the economic growth of the surrounding area']]
+[['Royal Road', 'POPULARITY', '19th century']]
+[['Royal Road', 'YEAR_OPENED', '1842']]
+(Royal Road, use, "major route for transporting goods and people")
+[['Royal Road', 'YEAR_ADDED_TO_NATIONAL_GRID', '1930']]
+[['Royal Road', 'NAMED_BY', 'King Charles II'], ['Royal Road', 'DATE_NAMED', '1700']]
+[['Royal Road', 'NOTABLE_FEATURE', 'Scenic beauty and open spaces']]
+[['Royal Road', 'IS_PART_OF', 'A1 road']]
+[['Royal Road', 'LENGTH', '116 miles']]
+[['First Temple', 'BUILDER', 'King Solomon']]
+[['First Temple', 'RELIGION', 'Jewish']]
+[['First Temple', 'LOCATION', 'Jerusalem']]
+[['First Temple', 'SIGNIFICANCE', 'Significant religious and cultural center in the ancient world']]
+[['First Temple', 'RELIGION', 'Jewish']]
+[['2000', 'EVENT', 'The Second Intifada began, a period of violent conflict between Israelis and Palestinians']]
+[['1948', 'EVENT', 'Independence'], ['[TABLECONTEXT]', '[TITLE]', 'Timeline of Israeli history'], ['Independence', 'NOTES', 'Israel declared its independence after the United Nations voted to partition Palestine into separate Jewish and Arab states.'], ['[TABLECONTEXT]', 'YEAR', '1948']]
+[['2014', 'ACTION', 'Israel annexed the West Bank and part of East Jerusalem'], ['2014', 'REACTION', 'International condemnation and sparking a diplomatic crisis']]
+[['1967', 'RESULT', 'Israel won the Six-Day War and occupied the West Bank, Gaza Strip, Sinai Peninsula, and Golan Heights']]
+[['Israel', 'STATUS', 'Jewish state'], ['[TABLECONTEXT]', '[TITLE]', 'Israel'], ['[TABLECONTEXT]', 'YEAR', '2020'], ['2020', 'RULING', 'International Court of Justice ruled that Israel's annexation of the West Bank and East Jerusalem was illegal under international law']]
+[['[TABLECONTEXT]', '[TITLE]', 'Israel'], ['[TABLECONTEXT]', 'YEAR', '1993'], ['1993', 'EVENT', 'Oslo Accords'], ['Oslo Accords', 'RESULT', 'Creation of the Palestinian Authority and the possibility of a two-state solution']]
+[['Holy Land', 'SIGNIFICANCE', 'Historical and religious significance'], ['Holy Land', 'NOTABLE_EVENTS', 'Many important events throughout history'], ['Holy Land', 'NOTABLE_PEOPLE', 'Many important figures throughout history']]
+[['Holy Land', 'RELIGIONS', 'Christianity, Islam, Judaism']]
+[['Holy Land', 'RELIGIOUS_SITE', 'Church of the Holy Sepulchre'], ['Holy Land', 'RELIGIOUS_SITE', 'Western Wall'], ['Holy Land', 'RELIGIOUS_SITE', 'Dead Sea Scrolls']]
+[['Holy Land', 'VISITATION', 'Millions of visitors annually']]
+[['Holy Land', 'FEATURES', 'Ancient ruins and ancient cities']]
+[['Holy Land', 'CAPITAL', 'Jerusalem']]
+[['Holy Land', 'REGION', 'Middle East']]
+[['Golan Heights', 'TYPE', 'Plateau'], ['Golan Heights', 'LOCATION', 'Northern Israel']]
+[['Golan Heights', 'SKI_RESORT', 'Mount Hermon Ski Resort']]
+[['Golan Heights', 'PART_OF', 'Syrian Golan Heights']]
+[['Golan Heights', 'SIGNIFICANCE', 'Strategic location for Israel']]
+[['Golan Heights', 'WATER_BODY', 'Sea of Galilee'], ['Golan Heights', 'COUNTRY', 'Israel']]
+[['Golan Heights', 'DISPUTE_OVER', 'Israel and Syria']]
+[['Golan Heights', 'REGION', 'Levant']]
+[['Golan Heights', 'IS_PART_OF', 'Israeli National Parks']]
+[['Golan Heights', 'USE', 'Military']]
+[['Golan Heights', 'REGION_TYPE', 'Mountainous region']]
+[['Western Wall', 'RELIGION', 'Jewish'], ['Western Wall', 'SIGNIFICANCE', 'popular site for Jewish pilgrimages, including the annual Passover Seder']]
+[['Western Wall', 'LOCATION', 'Western side of the Temple Mount'], ['Temple Mount', 'SIGNIFICANCE', 'Third holiest site in Islam']]
+[['Western Wall', 'SIGNIFICANCE', 'Judaism'], ['Western Wall', 'LOCATION', 'Jerusalem'], ['Western Wall', 'WORLD_HERITAGE_SITE', 'UNESCO World Heritage Site']]
+[['Western Wall', 'SIGNIFICANCE', 'symbol of the enduring Jewish connection to the Holy Land']]
+[['Western Wall', 'PERIOD', 'Second Temple period'], ['Western Wall', 'DATE', '7th century BCE']]
+[['Western Wall', 'SURROUNDING_BUILDINGS', 'Al-Aqsa Mosque, Dome of the Rock']]
+(Western Wall, status, "Ongoing archaeological research and restoration efforts")
+[['Western Wall', 'SIGNIFICANCE', 'Judaism'], ['Western Wall', 'SIGNIFICANCE', 'Christianity'], ['Western Wall', 'SIGNIFICANCE', 'Islam']]
+[['Western Wall', 'LOCATION', 'Jerusalem'], ['Western Wall', 'SIGNIFICANCE', 'Last remaining part of the ancient Jewish Temple']]
+(Western Wall, significance, "most significant historical sites in the world") (Western Wall, visitors, "millions of people annually")
+[['Jews', 'ETHNICITY', 'Jewish people']]
+('Jews', 'DENOMINATION', 'Religious denomination')
+[['Jews', 'ETHNICITY', 'Global']]
+('Jews', 'RACE', 'Race')
+[['Jews', 'ETHNIC_GROUP', 'Jews']]
+('Jews', 'ETHNIC_GROUP', 'Jewish people')
+[['Jews', 'CATEGORY', 'Cultural group']]
+[['Jews', 'CATEGORY', 'Social group']]
+[['Jews', 'PREDICATES', 'political group']]
+[['Jews', 'CATEGORY', 'religious group']]
+(Jews, ETHNICITY, Global community)
+(Christians, BELIEF, "One God, the Father Almighty, the Creator of heaven and earth, and the only begotten Son, Jesus Christ, and the Holy Spirit")
+[['Christians', 'BELIEF', 'authority of the Bible as the Word of God']]
+[['Christians', 'BELIEF', 'Caring for the poor and the marginalized is important']]
+[['Christians', 'BELIEF', 'Holy Trinity: the Father, the Son, and the Holy Spirit']]
+[['Christians', 'BELIEF', 'Personal repentance and faith in Jesus Christ as the way to salvation']]
+(Christians, BELIEF, Resurrection of the dead) (Christians, BELIEF, Life after death)
+[['Christians', 'BELIEF', 'Day of Judgment and the final judgment of all people']]
+[['Christians', 'BELIEF', 'The sanctity of marriage between one man and one woman']]
+[['Christians', 'BELIEF', 'Second Coming of Jesus Christ']]
+[['Christians', 'BELIEF', 'Serving others and living a life of love and compassion']]
+[['Muslims', 'BELIEF', 'Ummah']]
+[['Islamic Golden Age', 'INFLUENCE', 'Development of modern science, mathematics, philosophy and Islamic science'], ['Islamic Golden Age', 'DURATION', '750-1258']]
+[['Muslims', 'HOLY_BOOK', 'Quran'], ['Quran', 'CONSIDERED_THE_WORD_OF', 'God'], ['Quran', 'REVEALED_TO', 'Prophet Muhammad']]
+(Muslims, BELIEF, God) (Muslims, GOD, Allah) (Muslims, BELIEF, Prophets) (Prophets, MEMBER, Abraham) (Prophets, MEMBER, Moses) (Prophets, MEMBER, Jesus) (Prophets, MEMBER, Muhammad)
+(Muslims, RELIGIOUS_TRADITIONS, Sufism) (Sufism, STATUS, "Various denominations and sub-denominations")
+(Muslims, RELIGIOUS_DUTIES, Five Pillars of Islam)
+(Muslims, PRACTICE, Salat) (Muslims, PRACTICE, "fast during the month of Ramadan")
+(Muslims, RELIGIOUS_VIEW, Shia Islam) (Shia Islam, PERCENTAGE_OF_TOTAL_MUSLIM_POPULATION, "25%")
+[['Muslims', 'BELIEF', 'Justice and fairness (Adl)']]
+[['Muslims', 'RANK', '2'], ['Muslims', 'NUMBER', '1.6 billion']]
+(Muslims, RELIGIOUS_CALENDAR, Islamic calendar) (Islamic calendar, ALTERNATIVE_NAME, "Hijri calendar") (Islamic calendar, USAGE, "Determining the dates of religious observances and holidays in Islam")
+[['Muslims', 'QUALITY', 'Generosity'], ['Muslims', 'PRACTICE', 'Sadaqah']]
+[['Tawhid', 'DEFINITION', 'The oneness of God'], ['[TABLECONTEXT]', 'CONCEPT', 'Tawhid'], ['[TABLECONTEXT]', '[TITLE]', 'Islam']]
+(Muslims, RELIGIOUS_GROUP_ADHERENCE, Sunni Islam) (Sunni Islam, PERCENTAGE_OF_MUSLIMS, "75%")
+(Muslims, NUMBER_OF_FOLLOWERS, "1.8 billion")
+(Muslims, PREDICATE, diverse group of people)
+(Sumerians, culture, "art, music, and literature")
+(Sumerians, writing system, cuneiform)
+(Sumerians, INVENTION, Writing) (Writing, USE, Accounting)
+[['Sumerians', 'CITY_STATE', 'Uruk'], ['Sumerians', 'CITY_STATE', 'Ur'], ['Sumerians', 'CITY_STATE', 'Lagash']]
+(Sumerians, legal system, sophisticated)
+(Sumerians, trade, thriving)
+(Sumerians, INVENTION, Writing)
+[['Sumerians', 'CREATED_WORK', 'Sumerian calendar'], ['Sumerian calendar', 'CATEGORY', 'Calendar']]
+(Sumerians, social structure, complex) (Sumerians, leader, king) (Sumerians, leader, priest)
+(Sumerians, RELIGION, "Well-developed system of religion with gods and goddesses")
+(Akkadians, region, Mesopotamia)
+(Akkadians, language, Akkadian language) (Akkadian language, family, Semitic languages)
+(Akkadians, known for, "advanced writing system")
+[['Akkadians', 'NOTABLE_FOR', 'One of the earliest civilizations in the region']]
+('Akkadians', 'ETHNICITY', 'Semitic')
+Assyrians ETHNICITY Assyrian people Assyrians HISTORY Ancient Assyrian Empire
+Assyrians ETHNICITY Assyrian people Assyrians HISTORY Resistance
+Assyrians ETHNIC_GROUP Assyrian people
+[['Assyrians', 'REGION', 'Middle East'], ['Assyrians', 'PEOPLINGROUP', 'Assyrians']]
+Assyrians LANGUAGE Assyrian Neo-Aramaic
+Assyrians TRADITION_OF_LITERATURE rich
+Assyrians COMMUNITY Strong sense of community and solidarity
+Assyrians ETHNIC_GROUP Assyrian people Assyrians LANGUAGE Assyrian Neo-Aramaic Assyrians RELIGION Syriac Christianity Assyrians CULTURAL_HERITAGE Art
+[['Romans', 'AUTHOR', 'unknown']]
+(Romans, genre, Epistle)
+[['Romans', 'CANON', 'New Testament']]
+Romans SUBJECT God and humanity
+[['Romans', 'THEME', 'How to live a Christian life']]
+(Romans, language, Greek)
+[['Romans', 'AUTHOR', 'Paul the Apostle']]
+Romans MAIN_THEME Justification by faith
+Romans MAIN_POINT "to convince the reader of the righteousness of God through faith in Jesus Christ"
+(Romans, topic, sin) (Romans, topic, consequences of sin)
+[['Ottoman Empire', 'DATE_OF_FOUNDING', '1299'], ['Ottoman Empire', 'DATE_OF_DISSOLUTION', '1922']]
+[['Ottoman Empire', 'CAPITAL', 'Constantinople']]
+(Ottoman Empire, DECLINE, internal strife, external pressures, and the rise of nationalist movements in its various territories)
+[['Ottoman Empire', 'SIGNIFICANT_PERIODS', 'Renaissance'], ['Ottoman Empire', 'SIGNIFICANT_PERIODS', 'Age of Exploration']]
+[['Ottoman Empire', 'LANGUAGE', 'Ottoman Turkish language'], ['Ottoman Empire', 'ARCHITECTURE', 'Ottoman architecture'], ['Ottoman Empire', 'LITERATURE', 'Ottoman literature']]
+[['Ottoman Empire', 'REGION', 'Southeast Europe, the Middle East, North Africa, and parts of Asia']]
+[['Ottoman Empire', 'MILITARY', 'Disciplined and well-trained soldiers'], ['Ottoman Empire', 'ROLE_IN_EUROPEAN_CONFLICTS', 'Significant role in European conflicts during the 16th and 17th centuries']]
+Ottoman Empire CONFLICT Russo-Turkish War (1893) Ottoman Empire CONFLICT Ottoman-Safavid War Ottoman Empire CONFLICT Crusades
+(Ottoman Empire, ECONOMY, "Diverse; with trade being a major source of income, and the state often aiding in this by constructing roads, bridges, and harbours.") (Ottoman Empire, EXPORTS, "Silk, cotton, and spices")
+[['Ottoman Empire', 'TYPE_OF_GOVERNMENT', 'Monarchy'], ['Monarchy', 'LEADER_TITLE', 'Sultan']]
+(Syriac alphabet, type, "abjad") (Syriac alphabet, writing_system, Abjad) (Abjad, script_features, "Consonant based writing system")
+(Syriac alphabet, writingSystem, Abjad) (Abjad, writingDirection, Right-to-left)
+(Syriac alphabet, type, "abjad") (Syriac alphabet, script, Aramaic alphabet) (Syriac alphabet, writing_system, Abjad)
+(Syriac alphabet, letter, Yod (י)) (Yod (י), usage, vowel)
+(Syriac alphabet, diacritical marks, yes)
+('Syriac alphabet', 'CURRENT_USE', 'Religious and scholarly use')
+(Syriac alphabet, script, "cursive and angular")
+(Syriac alphabet, derivative, Arabic script)
+(Syriac alphabet, instance of, Alphabet) (Syriac alphabet, characteristic, "beautiful and complex script")
+('Syriac alphabet', 'ALSO_USED_FOR', 'Syriac language')
+(Syriac alphabet, region, Middle East)
+(Syriac alphabet, writing system, Syriac language) (Syriac alphabet, writing system, Aramaic)
+('Syriac alphabet', 'TIMESPAN', '2000 years')
+(Syriac alphabet, usage, "Religious texts and manuscripts")
+(Syriac alphabet, NUMBER_OF_LETTERS, "22"); Syriac alphabet, PROPERTY, "Each letter has its own unique form and sound."
+('Syriac alphabet', 'ANCESTORS', 'Phoenician alphabet')
+(Syriac alphabet, script, Syriac alphabet) (Syriac alphabet, writing system, Abjad) (Abjad, writingForm, Abjad)
+('Syriac alphabet', 'NUMBER_OF_LETTERS', '22')
+[['Chaldean Orthodox Church', 'HEAD', 'Patriarch']]
+(Chaldean Orthodox Church, tradition, monasticism)
+[['Chaldean Orthodox Church', 'ORIGIN', 'Mesopotamia'], ['Chaldean Orthodox Church', 'RELIGION', 'Eastern Orthodox Christian']]
+[['Chaldean Orthodox Church', 'LANGUAGE', 'Syriac']]
+(Chaldean Orthodox Church, denomination, Eastern Orthodox Church) (Eastern Orthodox Church, status, Autocephalous)
+[['Chaldean Orthodox Church', 'REGION', 'Middle East'], ['Chaldean Orthodox Church', 'COUNTRY', 'Iraq'], ['Chaldean Orthodox Church', 'COUNTRY', 'Iran'], ['Chaldean Orthodox Church', 'COUNTRY', 'Syria']]
+[['Chaldean Catholic Church', 'RELATION', 'Chaldean Orthodox Church']]
+[['Chaldean Orthodox Church', 'DATE_OF_FUNDING', '1st century AD']]
+[['Chaldean Orthodox Church', 'STATUS', 'Autocephalous church'], ['Chaldean Orthodox Church', 'RECOGNIZED BY', 'Ecumenical Patriarch of Constantinople']]
+[['Chaldean Orthodox Church', 'NOTABLE_FEATURES', 'Rich liturgical traditions and use of the Syriac language in worship']]
+Assyrian language, family, Northwest Semitic languages; Assyrian language, related, Aramaic; Assyrian language, related, Canaanite languages
+Assyrian language SCRIPT Assyrian Neo-Aramaic script
+Assyrian language STATUS Extinct; Assyrian language FAMILY Afro-Asiatic languages; (subject, has part, grammar and vocabulary); Assyrian language, notes It has its own distinct grammar and vocabulary.
+('Assyrian language', 'FAMILY', 'Semitic languages') ('Assyrian language', 'SUBGROUP', 'Northwest Semitic')
+Assyrian language ISO 639 3: aiq Assyrian language SPOKEN_IN Assyrian diaspora
+('Neo-Aramaic languages', 'RELIGIOUS_USE', 'Christianity, Judaism, and Islam')
+(Neo-Aramaic family, status, "revival") (Neo-Aramaic family, subethnicity, Assyrian people) (Neo-Aramaic family, subethnicity, Mandaeans)
+('Neo-Aramaic languages', 'NUMBER_OF_SPEAKERS', '270,000 (1994)')
+(Neo-Aramaic family, feature, "complex grammar and syntax, with a rich system of verb conjugation and noun declension")
+(Neo-Aramaic family, REGION, Middle East) (Neo-Aramaic family, NUMBER_OF_SPEAKERS, "5 million")
+[['Neo-Aramaic languages', 'SPEAKERS', '250,000'], ['Neo-Aramaic languages', 'REGION', 'Iraq, Iran, Syria, Turkey, Armenia, Georgia, Russia, Azerbaijan, Israel, Lebanon, United States, Germany, Sweden, Netherlands'], ['[TABLECONTEXT]', 'FAMILY', 'Neo-Aramaic languages'], ['[TABLECONTEXT]', '[TITLE]', 'Aramaic languages']]
+(Neo-Aramaic family, subclassOf, Northwest Semitic languages) (Northwest Semitic languages, member, Hebrew) (Northwest Semitic languages, member, Aramaic)
+(Neo-Aramaic family, literary tradition, rich)
+(Neo-Aramaic family, familyStatus, Diverse) (Neo-Aramaic family, subLanguage, Neo-Aramaic languages)

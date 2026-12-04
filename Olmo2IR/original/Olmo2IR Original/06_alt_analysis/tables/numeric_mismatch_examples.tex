@@ -1,0 +1,21 @@
+\begin{table}[htbp]
+\centering\scriptsize
+\begin{tabular}{p{1.5cm}p{4.3cm}p{4.8cm}rp{1.7cm}}
+\toprule
+Retrieval & Query & Best match & cos & NLI \\
+\midrule
+Whole corpus & Europe is the world's second-smallest continent by surface area, covering about 10,180,000 square kilometers (3,930,000 sq mi). & Europe is the world's second-smallest continent in terms of area, covering about 10 400 000 square kilometres (4,010,000 sq mi) or 2.0\% of the Earth's surface. & 0.985 & Contradiction \\
+Wiki pilot & Schengen Area is an area comprising 26 European countries that have abolished passport and all other types of border control at their mutual borders. & The Schengen Area is an area comprising 27 European countries that have officially abolished all passport and all other types of border control at their mutual borders. & 0.977 & Contradiction \\
+Wiki pilot & Christianity is the world's largest religion with over 2.3 billion followers. & Christianity is the world's largest religion, with 2.1 billion followers around the world. & 0.970 & Contradiction \\
+Wiki pilot & Christianity is the world's largest religion with over 2.3 billion followers. & Christianity is the world's largest religion, with 2.1 billion followers around the world. & 0.970 & Contradiction \\
+Whole corpus & Metamorphoses is a Latin narrative poem by the Roman poet Ovid, composed in the late 1st century BC. & The Metamorphoses (Latin: Metamorphss, from Ancient Greek: : “Transformations”) is an 8 AD Latin narrative poem by the Roman poet Ovid, considered his magnum opus. & 0.968 & Contradiction \\
+Wiki pilot & Earth orbits the Sun once every 365.25 days, defining the year. & Earth orbits the Sun once every 365.24 days, which is also how we have defined a year. & 0.967 & Contradiction \\
+Wiki pilot & Schengen refers to the area comprising 26 European countries that have abolished passport and all other types of border control at their mutual borders. & The Schengen Area is an area comprising 27 European countries that have officially abolished all passport and all other types of border control at their mutual borders. & 0.966 & Contradiction \\
+Wiki pilot & Metamorphoses is a Latin narrative poem by the Roman poet Ovid, composed in the late 1st century BC. & Metamorphoses
+
+The Metamorphoses (, from : "Transformations") is a Latin narrative poem from 8 CE by the Roman poet Ovid. & 0.966 & Contradiction \\
+\bottomrule
+\end{tabular}
+\caption{High-cosine matches whose numbers conflict with the query and that are not entailed.}
+\label{tab:numeric_mismatch_examples}
+\end{table}

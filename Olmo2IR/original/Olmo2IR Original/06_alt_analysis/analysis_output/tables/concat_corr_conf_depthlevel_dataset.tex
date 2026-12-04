@@ -1,0 +1,28 @@
+\begin{table}[htbp]
+\centering
+\small
+\caption{NLI on concatenated sentences: mean confidence vs. mean entailment across depths, per dataset}\label{tab:concat_corr_conf_depthlevel_dataset}
+\begin{tabular}{llrrrrr}
+\toprule
+View & Source Dataset & N & Pearson r & Pearson p & Spearman rho & Spearman p \\
+\midrule
+Concat & 1BDL & 2 & -1.000 & 1.000 & -1.000 & -- \\
+Concat & 1BL & 12 & 0.017 & 0.958 & -0.063 & 0.846 \\
+Concat & 1BT & 31 & -0.182 & 0.326 & 0.134 & 0.471 \\
+Concat & 1BTBBTL & 17 & 0.421 & 0.093 & 0.324 & 0.205 \\
+Concat & 1Bw32BE & 9 & 0.768 & 0.016 & 0.917 & $<$0.001 \\
+Concat & 7BDE & 9 & 0.333 & 0.381 & 0.483 & 0.187 \\
+Concat & 7BE & 30 & 0.538 & 0.002 & 0.507 & 0.004 \\
+Concat & 7BL & 22 & 0.471 & 0.027 & 0.403 & 0.063 \\
+Concat & 7BTBBTE & 19 & 0.745 & $<$0.001 & 0.767 & $<$0.001 \\
+Concat & 13BDE & 19 & 0.513 & 0.025 & 0.349 & 0.143 \\
+Concat & 13BE & 22 & 0.592 & 0.004 & 0.324 & 0.142 \\
+Concat & 13BL & 23 & -0.095 & 0.667 & -0.234 & 0.282 \\
+Concat & 13BTBBTE & 14 & 0.403 & 0.153 & 0.310 & 0.281 \\
+Concat & 32BDE & 8 & 0.802 & 0.017 & 0.524 & 0.183 \\
+Concat & 32BE & 32 & 0.857 & $<$0.001 & 0.832 & $<$0.001 \\
+Concat & 32BL & 33 & 0.918 & $<$0.001 & 0.971 & $<$0.001 \\
+Concat & 32BTBBTE & 14 & 0.265 & 0.360 & 0.213 & 0.464 \\
+\bottomrule
+\end{tabular}
+\end{table}

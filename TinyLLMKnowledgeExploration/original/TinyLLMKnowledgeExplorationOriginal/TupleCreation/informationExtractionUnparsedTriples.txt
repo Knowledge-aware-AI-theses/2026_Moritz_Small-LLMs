@@ -1,0 +1,22 @@
+This is just a copy of the slurm script
+
+
+The facts about Iraq are as follows:. Error: Unterminated string starting at: line 8 column 24 (char 458)
+Failed to parse JSON for sentence: The 2003 invasion of Iraq was a military conflict initiated by the United States and its allies, primarily the United Kingdom, against the government of Iraq, led by Saddam Hussein.. Error: Unterminated string starting at: line 8 column 13 (char 509)
+Failed to parse JSON for sentence: The occupation was marked by significant challenges, including insurgency and resistance from various groups within Iraq, as well as foreign fighters.. Error: Expecting value: line 7 column 102 (char 504)
+Failed to parse JSON for sentence: The Babylonian Empire's expansion was marked by military conquests.. Error: Unterminated string starting at: line 6 column 83 (char 508)
+Failed to parse JSON for sentence: The empire was a major source of wealth for the time, with significant resources extracted from its territories.. Error: Unterminated string starting at: line 7 column 77 (char 505)
+Failed to parse JSON for sentence: Iraq is bordered by Turkey to the north, Iran to the east, Syria to the south, Jordan to the southwest, and Kuwait and Saudi Arabia to the west.. Error: Unterminated string starting at: line 8 column 24 (char 461)
+Failed to parse JSON for sentence: The Lord is merciful.. Error: Unterminated string starting at: line 7 column 67 (char 451)
+Failed to parse JSON for sentence: Located in the Nile River Valley.. Error: Unterminated string starting at: line 1 column 421 (char 420)
+Failed to parse JSON for sentence: The largest city in Egypt.. Error: Expecting value: line 7 column 61 (char 463)
+Failed to parse JSON for sentence: The United States has a diverse population, with significant numbers of people of various ethnicities, religions, and languages.. Error: Unterminated string starting at: line 7 column 76 (char 504)
+Failed to parse JSON for sentence: The United States and its allies invaded Iraq in March 2003, citing the need to disarm Iraq and prevent it from using WMDs against its neighbors or the United States.. Error: Unterminated string starting at: line 6 column 93 (char 414)
+Failed to parse JSON for sentence: The Median Empire was a theocratic state, with a king who was both the head of state and the high priest of the god Ares.. Error: Expecting ',' delimiter: line 7 column 82 (char 459)
+Failed to parse JSON for sentence: Lydia is a member of a local book club.. Error: Expecting value: line 7 column 71 (char 473)
+Failed to parse JSON for sentence: He was executed by the Babylonians after being captured.. Error: Unterminated string starting at: line 7 column 46 (char 424)
+Failed to parse JSON for sentence: Persian has a rich literary tradition with poets and writers such as Hafez and Rumi.. Error: Expecting value: line 7 column 84 (char 474)
+Failed to parse JSON for sentence: The region is home to diverse cultures, languages, and religions, including Islam, Christianity, Judaism, Zoroastrianism, and various other religions.. Error: Unterminated string starting at: line 7 column 74 (char 480)
+Failed to parse JSON for sentence: Western Asia has a long history of civilization, with ancient cities such as Babylon, Ur, and Nineveh, as well as modern cities like Istanbul, Tehran, and Baghdad.. Error: Expecting property name enclosed in double quotes: line 8 column 39 (char 503)
+Failed to parse JSON for sentence: Western Asia is a crossroads of trade and culture, connecting various civilizations and influencing the development of languages, religions, and technologies throughout history.. Error: Unterminated string starting at: line 7 column 76 (char 512)
+Failed to parse JSON for sentence: Azerbaijan is bordered by Armenia to the north, Georgia to the northwest, Iran to the east, Turkey to the south, and the Caspian Sea to the west.. Error: Unterminated string starting at: line 7 column 77 (char 450)

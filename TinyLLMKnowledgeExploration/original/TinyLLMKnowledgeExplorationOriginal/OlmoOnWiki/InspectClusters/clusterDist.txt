@@ -1,0 +1,24 @@
+History: 1408191
+Sports & Fitness: 1117108
+Entertainment: 954556
+Science & Tech.: 635360
+Politics: 462093
+Transportation: 242041
+Literature: 224522
+Education & Jobs: 175251
+Art & Design: 163964
+Religion: 160133
+Health: 102988
+Crime & Law: 101580
+Finance & Business: 92430
+Games: 58595
+Industrial: 53474
+Food & Dining: 40772
+Software Dev.: 33560
+Travel: 33234
+Hardware: 24788
+Software: 23984
+Home & Hobbies: 21432
+Social Life: 21153
+Fashion & Beauty: 16466
+Adult: 3545

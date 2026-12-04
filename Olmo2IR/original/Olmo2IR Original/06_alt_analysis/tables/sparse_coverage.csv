@@ -1,0 +1,5 @@
+Retrieval,with_match,ge2,ge3,queries,empty_%,NLI_parsed_%
+K-gram,24240,6759,1618,205951,88.23,100.0
+TFIDF,24010,6690,1593,205951,88.34,100.0
+Semantic,205758,205050,201085,205951,0.09,100.0
+Semantic whole corpus,205951,205951,205951,205949,-0.0,99.99

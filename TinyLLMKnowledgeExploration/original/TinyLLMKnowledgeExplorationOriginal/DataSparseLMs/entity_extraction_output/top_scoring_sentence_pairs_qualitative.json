@@ -1,0 +1,1602 @@
+[
+  {
+    "doc_id": "0002f1369d952293f0848885e885f086dd2f92160d3e0cd1a98067d116dc8dc2",
+    "distance": 2,
+    "target_entity": "two",
+    "eval_score": 1.0,
+    "category": "child-directed-speech",
+    "data_source": "CHILDES",
+    "sentence_A": {
+      "sent_id": 89,
+      "text": "*CHI:\ttwo."
+    },
+    "sentence_B": {
+      "sent_id": 91,
+      "text": "*MOT:\tthree."
+    }
+  },
+  {
+    "doc_id": "0002f1369d952293f0848885e885f086dd2f92160d3e0cd1a98067d116dc8dc2",
+    "distance": 1,
+    "target_entity": "three",
+    "eval_score": 1.0,
+    "category": "child-directed-speech",
+    "data_source": "CHILDES",
+    "sentence_A": {
+      "sent_id": 91,
+      "text": "*MOT:\tthree."
+    },
+    "sentence_B": {
+      "sent_id": 92,
+      "text": "*MOT:\tone two three."
+    }
+  },
+  {
+    "doc_id": "0002f1369d952293f0848885e885f086dd2f92160d3e0cd1a98067d116dc8dc2",
+    "distance": 1,
+    "target_entity": "one",
+    "eval_score": 1.0,
+    "category": "child-directed-speech",
+    "data_source": "CHILDES",
+    "sentence_A": {
+      "sent_id": 92,
+      "text": "*MOT:\tone two three."
+    },
+    "sentence_B": {
+      "sent_id": 91,
+      "text": "*MOT:\tthree."
+    }
+  },
+  {
+    "doc_id": "00038abe2a6f4032192c25d0a97b7645d72b7bff300387e7bd9908bb5aa51c24",
+    "distance": 1,
+    "target_entity": "first",
+    "eval_score": 1.0,
+    "category": "child-wiki",
+    "data_source": "Simple Wikipedia",
+    "sentence_A": {
+      "sent_id": 5,
+      "text": "The station was first opened on 12 December 1987, as part of the extension of the system to Outram Park."
+    },
+    "sentence_B": {
+      "sent_id": 6,
+      "text": "The station was expanded in 2004 to facilitate disabled access and the new Exit I was later opened."
+    }
+  },
+  {
+    "doc_id": "00052049a83097a899156ed29073cb5c82da37eab68cef61056bdc86177a92ed",
+    "distance": 1,
+    "target_entity": "french",
+    "eval_score": 1.0,
+    "category": "child-wiki",
+    "data_source": "Simple Wikipedia",
+    "sentence_A": {
+      "sent_id": 1,
+      "text": "In June 2018, Ethiopian Prime Minister Abiy Ahmed laid out plans to revive the navy, which would be established in the neighboring nation of Djibouti, and in March 2019 he would sign an agreement with French President Emmanuel Macron, where the French Army would help supply this new Ethiopian Navy."
+    },
+    "sentence_B": {
+      "sent_id": 0,
+      "text": "The Ethiopian Navy (), also known as the Imperial Ethiopian Navy (until 1974) was the navy of Ethiopia, was created in 1955 and was disbanded in 1996 after the Independence of Eritrea."
+    }
+  },
+  {
+    "doc_id": "00075313ca969cec6fcc3aa9f624269da79ac1e54f2a6e7801d0fa1b285b80ee",
+    "distance": 1,
+    "target_entity": "one",
+    "eval_score": 1.0,
+    "category": "child-directed-speech",
+    "data_source": "CHILDES",
+    "sentence_A": {
+      "sent_id": 252,
+      "text": "*CHI:\tdaddy has one of these."
+    },
+    "sentence_B": {
+      "sent_id": 253,
+      "text": "*CHI:\tour daddy has one of these."
+    }
+  },
+  {
+    "doc_id": "00075313ca969cec6fcc3aa9f624269da79ac1e54f2a6e7801d0fa1b285b80ee",
+    "distance": 1,
+    "target_entity": "one",
+    "eval_score": 1.0,
+    "category": "child-directed-speech",
+    "data_source": "CHILDES",
+    "sentence_A": {
+      "sent_id": 253,
+      "text": "*CHI:\tour daddy has one of these."
+    },
+    "sentence_B": {
+      "sent_id": 252,
+      "text": "*CHI:\tdaddy has one of these."
+    }
+  },
+  {
+    "doc_id": "00075313ca969cec6fcc3aa9f624269da79ac1e54f2a6e7801d0fa1b285b80ee",
+    "distance": 1,
+    "target_entity": "one",
+    "eval_score": 1.0,
+    "category": "child-directed-speech",
+    "data_source": "CHILDES",
+    "sentence_A": {
+      "sent_id": 254,
+      "text": "*INV:\toh daddy has one of those."
+    },
+    "sentence_B": {
+      "sent_id": 253,
+      "text": "*CHI:\tour daddy has one of these."
+    }
+  },
+  {
+    "doc_id": "00085f46cd0b5442dc05be82948fc0fc885cc37041f60f42d92cb9db061c557c",
+    "distance": 2,
+    "target_entity": "two",
+    "eval_score": 1.0,
+    "category": "child-directed-speech",
+    "data_source": "CHILDES",
+    "sentence_A": {
+      "sent_id": 20,
+      "text": "*CHI:\tI don't know where the other ones are but I just have two of them."
+    },
+    "sentence_B": {
+      "sent_id": 22,
+      "text": "*INV:\ttell me a little bit about the two you have."
+    }
+  },
+  {
+    "doc_id": "00085f46cd0b5442dc05be82948fc0fc885cc37041f60f42d92cb9db061c557c",
+    "distance": 2,
+    "target_entity": "two",
+    "eval_score": 1.0,
+    "category": "child-directed-speech",
+    "data_source": "CHILDES",
+    "sentence_A": {
+      "sent_id": 22,
+      "text": "*INV:\ttell me a little bit about the two you have."
+    },
+    "sentence_B": {
+      "sent_id": 20,
+      "text": "*CHI:\tI don't know where the other ones are but I just have two of them."
+    }
+  },
+  {
+    "doc_id": "00085f46cd0b5442dc05be82948fc0fc885cc37041f60f42d92cb9db061c557c",
+    "distance": 2,
+    "target_entity": "five",
+    "eval_score": 1.0,
+    "category": "child-directed-speech",
+    "data_source": "CHILDES",
+    "sentence_A": {
+      "sent_id": 84,
+      "text": "*CHI:\the's five."
+    },
+    "sentence_B": {
+      "sent_id": 86,
+      "text": "*INV:\twell not much bigger you're going to be five soon right?"
+    }
+  },
+  {
+    "doc_id": "00085f46cd0b5442dc05be82948fc0fc885cc37041f60f42d92cb9db061c557c",
+    "distance": 1,
+    "target_entity": "five",
+    "eval_score": 1.0,
+    "category": "child-directed-speech",
+    "data_source": "CHILDES",
+    "sentence_A": {
+      "sent_id": 86,
+      "text": "*INV:\twell not much bigger you're going to be five soon right?"
+    },
+    "sentence_B": {
+      "sent_id": 87,
+      "text": "*CHI:\txxx yeah four for a long long time."
+    }
+  },
+  {
+    "doc_id": "00085f46cd0b5442dc05be82948fc0fc885cc37041f60f42d92cb9db061c557c",
+    "distance": 1,
+    "target_entity": "four",
+    "eval_score": 1.0,
+    "category": "child-directed-speech",
+    "data_source": "CHILDES",
+    "sentence_A": {
+      "sent_id": 87,
+      "text": "*CHI:\txxx yeah four for a long long time."
+    },
+    "sentence_B": {
+      "sent_id": 86,
+      "text": "*INV:\twell not much bigger you're going to be five soon right?"
+    }
+  },
+  {
+    "doc_id": "00085f46cd0b5442dc05be82948fc0fc885cc37041f60f42d92cb9db061c557c",
+    "distance": 1,
+    "target_entity": "five",
+    "eval_score": 1.0,
+    "category": "child-directed-speech",
+    "data_source": "CHILDES",
+    "sentence_A": {
+      "sent_id": 88,
+      "text": "*INV:\tyup pretty soon you'll be five though."
+    },
+    "sentence_B": {
+      "sent_id": 87,
+      "text": "*CHI:\txxx yeah four for a long long time."
+    }
+  },
+  {
+    "doc_id": "00085f46cd0b5442dc05be82948fc0fc885cc37041f60f42d92cb9db061c557c",
+    "distance": 3,
+    "target_entity": "today",
+    "eval_score": 1.0,
+    "category": "child-directed-speech",
+    "data_source": "CHILDES",
+    "sentence_A": {
+      "sent_id": 300,
+      "text": "*INV:\toops I said we're gonna make a smiley face we better start turning xxx...\n*CHI:\tnow is a little day today."
+    },
+    "sentence_B": {
+      "sent_id": 303,
+      "text": "*CHI:\tit's a little day today."
+    }
+  },
+  {
+    "doc_id": "00085f46cd0b5442dc05be82948fc0fc885cc37041f60f42d92cb9db061c557c",
+    "distance": 3,
+    "target_entity": "today",
+    "eval_score": 1.0,
+    "category": "child-directed-speech",
+    "data_source": "CHILDES",
+    "sentence_A": {
+      "sent_id": 303,
+      "text": "*CHI:\tit's a little day today."
+    },
+    "sentence_B": {
+      "sent_id": 300,
+      "text": "*INV:\toops I said we're gonna make a smiley face we better start turning xxx...\n*CHI:\tnow is a little day today."
+    }
+  },
+  {
+    "doc_id": "00092e3d08d8bf84a88db492b7ce989a00d73af97a7b710963b8d60b162b3b06",
+    "distance": 3,
+    "target_entity": "two",
+    "eval_score": 1.0,
+    "category": "child-wiki",
+    "data_source": "Simple Wikipedia",
+    "sentence_A": {
+      "sent_id": 28,
+      "text": "Alkadienes have two carbon to carbon double bonds."
+    },
+    "sentence_B": {
+      "sent_id": 31,
+      "text": "In a similar manner, there can also exist alkatriene (three carbon to carbon bonds) and other forms."
+    }
+  },
+  {
+    "doc_id": "00092e3d08d8bf84a88db492b7ce989a00d73af97a7b710963b8d60b162b3b06",
+    "distance": 3,
+    "target_entity": "three",
+    "eval_score": 1.0,
+    "category": "child-wiki",
+    "data_source": "Simple Wikipedia",
+    "sentence_A": {
+      "sent_id": 31,
+      "text": "In a similar manner, there can also exist alkatriene (three carbon to carbon bonds) and other forms."
+    },
+    "sentence_B": {
+      "sent_id": 28,
+      "text": "Alkadienes have two carbon to carbon double bonds."
+    }
+  },
+  {
+    "doc_id": "000a35de1cca6bb15b7d4a809b838cc57004cfd83c4a50e2a4cd3710127863aa",
+    "distance": 1,
+    "target_entity": "first",
+    "eval_score": 1.0,
+    "category": "child-wiki",
+    "data_source": "Simple Wikipedia",
+    "sentence_A": {
+      "sent_id": 9,
+      "text": "On October 31, 2019, Nintendo announced the first multiplayer beta test exclusive to Gold Pass members, which began on December 18th, 2019 at 11:00 p.m. (PT) and ended on December 26th, 2019 at 9:59 p.m. (PT)."
+    },
+    "sentence_B": {
+      "sent_id": 10,
+      "text": "On January 21, 2020, Nintendo announced a second multiplayer beta test for all players, regardless of whether they have a Gold Pass subscription or not, which began on January 22, 2020, at 11:00 p.m. (PT) and ended on January 28, 2020, at 9:59 p.m. (PT)."
+    }
+  },
+  {
+    "doc_id": "000a35de1cca6bb15b7d4a809b838cc57004cfd83c4a50e2a4cd3710127863aa",
+    "distance": 1,
+    "target_entity": "second",
+    "eval_score": 1.0,
+    "category": "child-wiki",
+    "data_source": "Simple Wikipedia",
+    "sentence_A": {
+      "sent_id": 10,
+      "text": "On January 21, 2020, Nintendo announced a second multiplayer beta test for all players, regardless of whether they have a Gold Pass subscription or not, which began on January 22, 2020, at 11:00 p.m. (PT) and ended on January 28, 2020, at 9:59 p.m. (PT)."
+    },
+    "sentence_B": {
+      "sent_id": 9,
+      "text": "On October 31, 2019, Nintendo announced the first multiplayer beta test exclusive to Gold Pass members, which began on December 18th, 2019 at 11:00 p.m. (PT) and ended on December 26th, 2019 at 9:59 p.m. (PT)."
+    }
+  },
+  {
+    "doc_id": "000a35de1cca6bb15b7d4a809b838cc57004cfd83c4a50e2a4cd3710127863aa",
+    "distance": 1,
+    "target_entity": "second",
+    "eval_score": 1.0,
+    "category": "child-wiki",
+    "data_source": "Simple Wikipedia",
+    "sentence_A": {
+      "sent_id": 11,
+      "text": "The second multiplayer beta test allowed players to play with each other in their immediate vicinity based on their device's location data."
+    },
+    "sentence_B": {
+      "sent_id": 10,
+      "text": "On January 21, 2020, Nintendo announced a second multiplayer beta test for all players, regardless of whether they have a Gold Pass subscription or not, which began on January 22, 2020, at 11:00 p.m. (PT) and ended on January 28, 2020, at 9:59 p.m. (PT)."
+    }
+  },
+  {
+    "doc_id": "000ccd0eb09ce85ea834bb67a5d11dd76fba65a351399eeebb29aa3ef3ebd976",
+    "distance": 1,
+    "target_entity": "first",
+    "eval_score": 1.0,
+    "category": "child-wiki",
+    "data_source": "Simple Wikipedia",
+    "sentence_A": {
+      "sent_id": 2,
+      "text": "The event was first held in Feburary but got pushed to March because of the Canelo Alvarez vs. Avni Yildirim fight aired the same night."
+    },
+    "sentence_B": {
+      "sent_id": 3,
+      "text": "It is one of AEW's big four pay-per-views."
+    }
+  },
+  {
+    "doc_id": "000ccd0eb09ce85ea834bb67a5d11dd76fba65a351399eeebb29aa3ef3ebd976",
+    "distance": 1,
+    "target_entity": "four",
+    "eval_score": 1.0,
+    "category": "child-wiki",
+    "data_source": "Simple Wikipedia",
+    "sentence_A": {
+      "sent_id": 3,
+      "text": "It is one of AEW's big four pay-per-views."
+    },
+    "sentence_B": {
+      "sent_id": 2,
+      "text": "The event was first held in Feburary but got pushed to March because of the Canelo Alvarez vs. Avni Yildirim fight aired the same night."
+    }
+  },
+  {
+    "doc_id": "000e73e3a2f219f699db6874049d04cbc36e202cc8090c2ba88311df361ffa89",
+    "distance": 3,
+    "target_entity": "britain",
+    "eval_score": 1.0,
+    "category": "child-wiki",
+    "data_source": "Simple Wikipedia",
+    "sentence_A": {
+      "sent_id": 0,
+      "text": "Sub-Roman Britain is the name given to Britain after the Roman legions left."
+    },
+    "sentence_B": {
+      "sent_id": 3,
+      "text": "After four centuries of controlling Britain, the Romans left Roman Britain at the beginning of the fifth century."
+    }
+  },
+  {
+    "doc_id": "000e73e3a2f219f699db6874049d04cbc36e202cc8090c2ba88311df361ffa89",
+    "distance": 3,
+    "target_entity": "britain",
+    "eval_score": 1.0,
+    "category": "child-wiki",
+    "data_source": "Simple Wikipedia",
+    "sentence_A": {
+      "sent_id": 3,
+      "text": "After four centuries of controlling Britain, the Romans left Roman Britain at the beginning of the fifth century."
+    },
+    "sentence_B": {
+      "sent_id": 0,
+      "text": "Sub-Roman Britain is the name given to Britain after the Roman legions left."
+    }
+  },
+  {
+    "doc_id": "000e73e3a2f219f699db6874049d04cbc36e202cc8090c2ba88311df361ffa89",
+    "distance": 2,
+    "target_entity": "english",
+    "eval_score": 1.0,
+    "category": "child-wiki",
+    "data_source": "Simple Wikipedia",
+    "sentence_A": {
+      "sent_id": 9,
+      "text": "In the mid-6th century they started expanding again into the English Midlands."
+    },
+    "sentence_B": {
+      "sent_id": 11,
+      "text": "The unconquered parts of southern Britain, notably Wales and surrounding areas of western Britain, retained their Romano-British culture, in particular Christianity."
+    }
+  },
+  {
+    "doc_id": "000e73e3a2f219f699db6874049d04cbc36e202cc8090c2ba88311df361ffa89",
+    "distance": 2,
+    "target_entity": "britain",
+    "eval_score": 1.0,
+    "category": "child-wiki",
+    "data_source": "Simple Wikipedia",
+    "sentence_A": {
+      "sent_id": 11,
+      "text": "The unconquered parts of southern Britain, notably Wales and surrounding areas of western Britain, retained their Romano-British culture, in particular Christianity."
+    },
+    "sentence_B": {
+      "sent_id": 9,
+      "text": "In the mid-6th century they started expanding again into the English Midlands."
+    }
+  },
+  {
+    "doc_id": "000e73e3a2f219f699db6874049d04cbc36e202cc8090c2ba88311df361ffa89",
+    "distance": 2,
+    "target_entity": "english",
+    "eval_score": 1.0,
+    "category": "child-wiki",
+    "data_source": "Simple Wikipedia",
+    "sentence_A": {
+      "sent_id": 13,
+      "text": "In the mid-6th century they started moving again into the English Midlands."
+    },
+    "sentence_B": {
+      "sent_id": 11,
+      "text": "The unconquered parts of southern Britain, notably Wales and surrounding areas of western Britain, retained their Romano-British culture, in particular Christianity."
+    }
+  },
+  {
+    "doc_id": "000e73e3a2f219f699db6874049d04cbc36e202cc8090c2ba88311df361ffa89",
+    "distance": 1,
+    "target_entity": "britain",
+    "eval_score": 1.0,
+    "category": "child-wiki",
+    "data_source": "Simple Wikipedia",
+    "sentence_A": {
+      "sent_id": 15,
+      "text": "The parts of southern Britain they hadn't invaded yet, notably Wales and surrounding areas of western Britain, kept their Romano-British culture, in particular Christianity."
+    },
+    "sentence_B": {
+      "sent_id": 16,
+      "text": "Some Anglo-Saxon histories (in context) call the Romano-British people \"Welsh\", which is an Old English word meaning 'foreigner'."
+    }
+  },
+  {
+    "doc_id": "000e73e3a2f219f699db6874049d04cbc36e202cc8090c2ba88311df361ffa89",
+    "distance": 1,
+    "target_entity": "english",
+    "eval_score": 1.0,
+    "category": "child-wiki",
+    "data_source": "Simple Wikipedia",
+    "sentence_A": {
+      "sent_id": 16,
+      "text": "Some Anglo-Saxon histories (in context) call the Romano-British people \"Welsh\", which is an Old English word meaning 'foreigner'."
+    },
+    "sentence_B": {
+      "sent_id": 15,
+      "text": "The parts of southern Britain they hadn't invaded yet, notably Wales and surrounding areas of western Britain, kept their Romano-British culture, in particular Christianity."
+    }
+  },
+  {
+    "doc_id": "000e73e3a2f219f699db6874049d04cbc36e202cc8090c2ba88311df361ffa89",
+    "distance": 3,
+    "target_entity": "one",
+    "eval_score": 1.0,
+    "category": "child-wiki",
+    "data_source": "Simple Wikipedia",
+    "sentence_A": {
+      "sent_id": 19,
+      "text": "One of the last Sub-Roman cities to be conquered by the Anglo-Saxons was \"Deva Victrix\" (Chester), where Roman \"amphoras\" were used until 616 AD."
+    },
+    "sentence_B": {
+      "sent_id": 16,
+      "text": "Some Anglo-Saxon histories (in context) call the Romano-British people \"Welsh\", which is an Old English word meaning 'foreigner'."
+    }
+  },
+  {
+    "doc_id": "000fd5048f20418b9aa998d8236806e10c5d0c49a61a40258bb3358de2e0248f",
+    "distance": 1,
+    "target_entity": "american",
+    "eval_score": 1.0,
+    "category": "child-wiki",
+    "data_source": "Simple Wikipedia",
+    "sentence_A": {
+      "sent_id": 0,
+      "text": "Liza May Minnelli (born March 12, 1946 ) is an American actress and singer, who has won the Oscar and the Tony Award, and also many others."
+    },
+    "sentence_B": {
+      "sent_id": 1,
+      "text": "She was born at Cedars-Sinai Medical Center in Los Angeles, California, She is the daughter of famous actress and singer Judy Garland and her second husband, movie director Vincente Minnelli."
+    }
+  },
+  {
+    "doc_id": "000fd5048f20418b9aa998d8236806e10c5d0c49a61a40258bb3358de2e0248f",
+    "distance": 1,
+    "target_entity": "california",
+    "eval_score": 1.0,
+    "category": "child-wiki",
+    "data_source": "Simple Wikipedia",
+    "sentence_A": {
+      "sent_id": 1,
+      "text": "She was born at Cedars-Sinai Medical Center in Los Angeles, California, She is the daughter of famous actress and singer Judy Garland and her second husband, movie director Vincente Minnelli."
+    },
+    "sentence_B": {
+      "sent_id": 0,
+      "text": "Liza May Minnelli (born March 12, 1946 ) is an American actress and singer, who has won the Oscar and the Tony Award, and also many others."
+    }
+  },
+  {
+    "doc_id": "000fd5048f20418b9aa998d8236806e10c5d0c49a61a40258bb3358de2e0248f",
+    "distance": 2,
+    "target_entity": "half",
+    "eval_score": 1.0,
+    "category": "child-wiki",
+    "data_source": "Simple Wikipedia",
+    "sentence_A": {
+      "sent_id": 3,
+      "text": "Her half sister is actress and singer Lorna Luft."
+    },
+    "sentence_B": {
+      "sent_id": 1,
+      "text": "She was born at Cedars-Sinai Medical Center in Los Angeles, California, She is the daughter of famous actress and singer Judy Garland and her second husband, movie director Vincente Minnelli."
+    }
+  },
+  {
+    "doc_id": "0011210a0577ed853ebb84398229b9c22e1675bea0c951a7d53d52b8a979a779",
+    "distance": 2,
+    "target_entity": "american",
+    "eval_score": 1.0,
+    "category": "child-wiki",
+    "data_source": "Simple Wikipedia",
+    "sentence_A": {
+      "sent_id": 0,
+      "text": "John Alexander 'Alex' McMillan III (born May 9, 1932) is an American Republican politician ."
+    },
+    "sentence_B": {
+      "sent_id": 2,
+      "text": "He was a five term member in the U.S. House of Representatives, representing North Carolina's 9th congressional district from 1985 to 1995."
+    }
+  },
+  {
+    "doc_id": "0011210a0577ed853ebb84398229b9c22e1675bea0c951a7d53d52b8a979a779",
+    "distance": 2,
+    "target_entity": "five",
+    "eval_score": 1.0,
+    "category": "child-wiki",
+    "data_source": "Simple Wikipedia",
+    "sentence_A": {
+      "sent_id": 2,
+      "text": "He was a five term member in the U.S. House of Representatives, representing North Carolina's 9th congressional district from 1985 to 1995."
+    },
+    "sentence_B": {
+      "sent_id": 0,
+      "text": "John Alexander 'Alex' McMillan III (born May 9, 1932) is an American Republican politician ."
+    }
+  },
+  {
+    "doc_id": "00154b1e6459cc53bd561886fd9ddced6ef330ca24c2352e40db3dfe9c58d358",
+    "distance": 3,
+    "target_entity": "first",
+    "eval_score": 1.0,
+    "category": "child-wiki",
+    "data_source": "Simple Wikipedia",
+    "sentence_A": {
+      "sent_id": 4,
+      "text": "The words that start Nehemiah 1:1, \"The words of Nehemiah son of Hacaliah\", shows that Ezra and Nehemiah were at first two different works."
+    },
+    "sentence_B": {
+      "sent_id": 7,
+      "text": "The oldest manuscripts of the Septuagint also treat Ezra and Nehemiah as one book."
+    }
+  },
+  {
+    "doc_id": "00154b1e6459cc53bd561886fd9ddced6ef330ca24c2352e40db3dfe9c58d358",
+    "distance": 1,
+    "target_entity": "one",
+    "eval_score": 1.0,
+    "category": "child-wiki",
+    "data_source": "Simple Wikipedia",
+    "sentence_A": {
+      "sent_id": 7,
+      "text": "The oldest manuscripts of the Septuagint also treat Ezra and Nehemiah as one book."
+    },
+    "sentence_B": {
+      "sent_id": 8,
+      "text": "Origen (A.D. 185-253) is the first writer to treat the books as different works."
+    }
+  },
+  {
+    "doc_id": "00154b1e6459cc53bd561886fd9ddced6ef330ca24c2352e40db3dfe9c58d358",
+    "distance": 1,
+    "target_entity": "first",
+    "eval_score": 1.0,
+    "category": "child-wiki",
+    "data_source": "Simple Wikipedia",
+    "sentence_A": {
+      "sent_id": 8,
+      "text": "Origen (A.D. 185-253) is the first writer to treat the books as different works."
+    },
+    "sentence_B": {
+      "sent_id": 7,
+      "text": "The oldest manuscripts of the Septuagint also treat Ezra and Nehemiah as one book."
+    }
+  },
+  {
+    "doc_id": "00154b1e6459cc53bd561886fd9ddced6ef330ca24c2352e40db3dfe9c58d358",
+    "distance": 1,
+    "target_entity": "second",
+    "eval_score": 1.0,
+    "category": "child-wiki",
+    "data_source": "Simple Wikipedia",
+    "sentence_A": {
+      "sent_id": 10,
+      "text": "In translating the Latin Vulgate, Jerome called Nehemiah the second book of Esdrae (Ezra)."
+    },
+    "sentence_B": {
+      "sent_id": 11,
+      "text": "The English translations by Wycliffe (1382) and Coverdale (1535) also called Ezra \"I Esdras\" and Nehemiah \"II Esdras\"."
+    }
+  },
+  {
+    "doc_id": "00154b1e6459cc53bd561886fd9ddced6ef330ca24c2352e40db3dfe9c58d358",
+    "distance": 1,
+    "target_entity": "english",
+    "eval_score": 1.0,
+    "category": "child-wiki",
+    "data_source": "Simple Wikipedia",
+    "sentence_A": {
+      "sent_id": 11,
+      "text": "The English translations by Wycliffe (1382) and Coverdale (1535) also called Ezra \"I Esdras\" and Nehemiah \"II Esdras\"."
+    },
+    "sentence_B": {
+      "sent_id": 10,
+      "text": "In translating the Latin Vulgate, Jerome called Nehemiah the second book of Esdrae (Ezra)."
+    }
+  },
+  {
+    "doc_id": "00154b1e6459cc53bd561886fd9ddced6ef330ca24c2352e40db3dfe9c58d358",
+    "distance": 1,
+    "target_entity": "first",
+    "eval_score": 1.0,
+    "category": "child-wiki",
+    "data_source": "Simple Wikipedia",
+    "sentence_A": {
+      "sent_id": 12,
+      "text": "The same separation first came out in a Hebrew manuscript in 1448."
+    },
+    "sentence_B": {
+      "sent_id": 11,
+      "text": "The English translations by Wycliffe (1382) and Coverdale (1535) also called Ezra \"I Esdras\" and Nehemiah \"II Esdras\"."
+    }
+  },
+  {
+    "doc_id": "00165fdf8ab3497288313b46790fdcec787e1337210d5126db8d3c311d87582d",
+    "distance": 1,
+    "target_entity": "three",
+    "eval_score": 1.0,
+    "category": "child-wiki",
+    "data_source": "Simple Wikipedia",
+    "sentence_A": {
+      "sent_id": 2,
+      "text": "Delayed three times due to the COVID-19 pandemic, \"Tenet\" was released in the United Kingdom on August 26, 2020, and United States on September 3, 2020, in IMAX, 35 mm, and 70 mm."
+    },
+    "sentence_B": {
+      "sent_id": 3,
+      "text": "It was the first Hollywood tent-pole to open in theaters after the pandemic shutdown, and has grossed $353 million worldwide, making it the fourth highest-grossing movie of 2020."
+    }
+  },
+  {
+    "doc_id": "00165fdf8ab3497288313b46790fdcec787e1337210d5126db8d3c311d87582d",
+    "distance": 1,
+    "target_entity": "first",
+    "eval_score": 1.0,
+    "category": "child-wiki",
+    "data_source": "Simple Wikipedia",
+    "sentence_A": {
+      "sent_id": 3,
+      "text": "It was the first Hollywood tent-pole to open in theaters after the pandemic shutdown, and has grossed $353 million worldwide, making it the fourth highest-grossing movie of 2020."
+    },
+    "sentence_B": {
+      "sent_id": 2,
+      "text": "Delayed three times due to the COVID-19 pandemic, \"Tenet\" was released in the United Kingdom on August 26, 2020, and United States on September 3, 2020, in IMAX, 35 mm, and 70 mm."
+    }
+  },
+  {
+    "doc_id": "00168ae69df7008c99e766ccbbc18275c3debe6a32c820b11a9879902fffc256",
+    "distance": 3,
+    "target_entity": "china",
+    "eval_score": 1.0,
+    "category": "child-wiki",
+    "data_source": "Simple Wikipedia",
+    "sentence_A": {
+      "sent_id": 0,
+      "text": "Harbin, is the capital city of Heilongjiang, a northeast province of China."
+    },
+    "sentence_B": {
+      "sent_id": 3,
+      "text": "From 1897 to 1902, the Russian Empire built the Chinese Eastern Railway; A concession from Imperial China allowed that; Russia's administration of this railway and the Chinese Eastern Railway Zone - was from Harbin."
+    }
+  },
+  {
+    "doc_id": "00168ae69df7008c99e766ccbbc18275c3debe6a32c820b11a9879902fffc256",
+    "distance": 3,
+    "target_entity": "russia",
+    "eval_score": 1.0,
+    "category": "child-wiki",
+    "data_source": "Simple Wikipedia",
+    "sentence_A": {
+      "sent_id": 3,
+      "text": "From 1897 to 1902, the Russian Empire built the Chinese Eastern Railway; A concession from Imperial China allowed that; Russia's administration of this railway and the Chinese Eastern Railway Zone - was from Harbin."
+    },
+    "sentence_B": {
+      "sent_id": 0,
+      "text": "Harbin, is the capital city of Heilongjiang, a northeast province of China."
+    }
+  },
+  {
+    "doc_id": "001744ffd9667dad913c4fb1828aa9f4ef9bdbea1f5b31e44e99887d06aef2a3",
+    "distance": 1,
+    "target_entity": "first",
+    "eval_score": 1.0,
+    "category": "child-wiki",
+    "data_source": "Simple Wikipedia",
+    "sentence_A": {
+      "sent_id": 1,
+      "text": "It was written for the celebration of the thousandth anniversary of the first Norse settlement of the Nordic country, though it had not been considered a national anthem for another forty years."
+    },
+    "sentence_B": {
+      "sent_id": 2,
+      "text": "It was adopted in 1944, when Iceland became a republic and wanted to end being in a personal union with Denmark."
+    }
+  },
+  {
+    "doc_id": "001744ffd9667dad913c4fb1828aa9f4ef9bdbea1f5b31e44e99887d06aef2a3",
+    "distance": 3,
+    "target_entity": "first",
+    "eval_score": 1.0,
+    "category": "child-wiki",
+    "data_source": "Simple Wikipedia",
+    "sentence_A": {
+      "sent_id": 5,
+      "text": "Only the first stanza is regularly used as the national anthem."
+    },
+    "sentence_B": {
+      "sent_id": 2,
+      "text": "It was adopted in 1944, when Iceland became a republic and wanted to end being in a personal union with Denmark."
+    }
+  },
+  {
+    "doc_id": "0017a71a206e4e0370ea3b9f8dcfb9cf2c6b7ea733c10a5dfaaa662e9cf18721",
+    "distance": 1,
+    "target_entity": "one",
+    "eval_score": 1.0,
+    "category": "child-wiki",
+    "data_source": "Simple Wikipedia",
+    "sentence_A": {
+      "sent_id": 1,
+      "text": "He was one of a few sportspeople who won Olympic medals in water polo as players and head coaches."
+    },
+    "sentence_B": {
+      "sent_id": 2,
+      "text": "He won two gold medals at the 1972 and 1980 Olympics."
+    }
+  },
+  {
+    "doc_id": "0017a71a206e4e0370ea3b9f8dcfb9cf2c6b7ea733c10a5dfaaa662e9cf18721",
+    "distance": 1,
+    "target_entity": "two",
+    "eval_score": 1.0,
+    "category": "child-wiki",
+    "data_source": "Simple Wikipedia",
+    "sentence_A": {
+      "sent_id": 2,
+      "text": "He won two gold medals at the 1972 and 1980 Olympics."
+    },
+    "sentence_B": {
+      "sent_id": 1,
+      "text": "He was one of a few sportspeople who won Olympic medals in water polo as players and head coaches."
+    }
+  },
+  {
+    "doc_id": "001a4462cd91200afa026be4cb16d8e779ea67428ad637f6006840c4c717d8cb",
+    "distance": 2,
+    "target_entity": "one",
+    "eval_score": 1.0,
+    "category": "child-directed-speech",
+    "data_source": "CHILDES",
+    "sentence_A": {
+      "sent_id": 175,
+      "text": "*WOR:\tmany out one or two?"
+    },
+    "sentence_B": {
+      "sent_id": 177,
+      "text": "*MOT:\tmaybe it was three."
+    }
+  },
+  {
+    "doc_id": "001a4462cd91200afa026be4cb16d8e779ea67428ad637f6006840c4c717d8cb",
+    "distance": 2,
+    "target_entity": "three",
+    "eval_score": 1.0,
+    "category": "child-directed-speech",
+    "data_source": "CHILDES",
+    "sentence_A": {
+      "sent_id": 177,
+      "text": "*MOT:\tmaybe it was three."
+    },
+    "sentence_B": {
+      "sent_id": 175,
+      "text": "*WOR:\tmany out one or two?"
+    }
+  },
+  {
+    "doc_id": "001a4462cd91200afa026be4cb16d8e779ea67428ad637f6006840c4c717d8cb",
+    "distance": 3,
+    "target_entity": "today",
+    "eval_score": 1.0,
+    "category": "child-directed-speech",
+    "data_source": "CHILDES",
+    "sentence_A": {
+      "sent_id": 321,
+      "text": "*INV:\tso how are you feeling today then?"
+    },
+    "sentence_B": {
+      "sent_id": 324,
+      "text": "*MOT:\tI had about three glasses of it."
+    }
+  },
+  {
+    "doc_id": "001a4462cd91200afa026be4cb16d8e779ea67428ad637f6006840c4c717d8cb",
+    "distance": 1,
+    "target_entity": "saturday",
+    "eval_score": 1.0,
+    "category": "child-directed-speech",
+    "data_source": "CHILDES",
+    "sentence_A": {
+      "sent_id": 371,
+      "text": "*MOT:\tshe came up on Saturday night."
+    },
+    "sentence_B": {
+      "sent_id": 372,
+      "text": "*MOT:\tand the two of us was sitting xxx."
+    }
+  },
+  {
+    "doc_id": "001a4462cd91200afa026be4cb16d8e779ea67428ad637f6006840c4c717d8cb",
+    "distance": 1,
+    "target_entity": "two",
+    "eval_score": 1.0,
+    "category": "child-directed-speech",
+    "data_source": "CHILDES",
+    "sentence_A": {
+      "sent_id": 372,
+      "text": "*MOT:\tand the two of us was sitting xxx."
+    },
+    "sentence_B": {
+      "sent_id": 371,
+      "text": "*MOT:\tshe came up on Saturday night."
+    }
+  },
+  {
+    "doc_id": "001a4462cd91200afa026be4cb16d8e779ea67428ad637f6006840c4c717d8cb",
+    "distance": 3,
+    "target_entity": "two",
+    "eval_score": 1.0,
+    "category": "child-directed-speech",
+    "data_source": "CHILDES",
+    "sentence_A": {
+      "sent_id": 503,
+      "text": "*MOT:\tthe two doors together xxx."
+    },
+    "sentence_B": {
+      "sent_id": 500,
+      "text": "*CHI:\tssh ssh ssh."
+    }
+  },
+  {
+    "doc_id": "001a4462cd91200afa026be4cb16d8e779ea67428ad637f6006840c4c717d8cb",
+    "distance": 3,
+    "target_entity": "first",
+    "eval_score": 1.0,
+    "category": "child-directed-speech",
+    "data_source": "CHILDES",
+    "sentence_A": {
+      "sent_id": 654,
+      "text": "*MOT:\there's me\n*MOT:\t\" that's his first wee school photographs.\""
+    },
+    "sentence_B": {
+      "sent_id": 657,
+      "text": "*INV:\tso tomorrow?"
+    }
+  },
+  {
+    "doc_id": "001a4462cd91200afa026be4cb16d8e779ea67428ad637f6006840c4c717d8cb",
+    "distance": 3,
+    "target_entity": "tomorrow",
+    "eval_score": 1.0,
+    "category": "child-directed-speech",
+    "data_source": "CHILDES",
+    "sentence_A": {
+      "sent_id": 657,
+      "text": "*INV:\tso tomorrow?"
+    },
+    "sentence_B": {
+      "sent_id": 654,
+      "text": "*MOT:\there's me\n*MOT:\t\" that's his first wee school photographs.\""
+    }
+  },
+  {
+    "doc_id": "001a4462cd91200afa026be4cb16d8e779ea67428ad637f6006840c4c717d8cb",
+    "distance": 3,
+    "target_entity": "saturday",
+    "eval_score": 1.0,
+    "category": "child-directed-speech",
+    "data_source": "CHILDES",
+    "sentence_A": {
+      "sent_id": 742,
+      "text": "*INV:\tand then I had a load of people up on the Saturday night then for um you know?"
+    },
+    "sentence_B": {
+      "sent_id": 745,
+      "text": "*INV:\tand then the following night the Saturday night I had a load of people up to the house you know?"
+    }
+  },
+  {
+    "doc_id": "001a4462cd91200afa026be4cb16d8e779ea67428ad637f6006840c4c717d8cb",
+    "distance": 3,
+    "target_entity": "saturday",
+    "eval_score": 1.0,
+    "category": "child-directed-speech",
+    "data_source": "CHILDES",
+    "sentence_A": {
+      "sent_id": 745,
+      "text": "*INV:\tand then the following night the Saturday night I had a load of people up to the house you know?"
+    },
+    "sentence_B": {
+      "sent_id": 742,
+      "text": "*INV:\tand then I had a load of people up on the Saturday night then for um you know?"
+    }
+  },
+  {
+    "doc_id": "001a4462cd91200afa026be4cb16d8e779ea67428ad637f6006840c4c717d8cb",
+    "distance": 2,
+    "target_entity": "two",
+    "eval_score": 1.0,
+    "category": "child-directed-speech",
+    "data_source": "CHILDES",
+    "sentence_A": {
+      "sent_id": 928,
+      "text": "*MOT:\tthe two of them weren't being serious."
+    },
+    "sentence_B": {
+      "sent_id": 926,
+      "text": "*MOT:\tI don't think Maggie."
+    }
+  },
+  {
+    "doc_id": "001a4462cd91200afa026be4cb16d8e779ea67428ad637f6006840c4c717d8cb",
+    "distance": 1,
+    "target_entity": "first",
+    "eval_score": 1.0,
+    "category": "child-directed-speech",
+    "data_source": "CHILDES",
+    "sentence_A": {
+      "sent_id": 1006,
+      "text": "*INV:\tmummies always keep first ones."
+    },
+    "sentence_B": {
+      "sent_id": 1007,
+      "text": "*MOT:\tgot this on Saturday."
+    }
+  },
+  {
+    "doc_id": "001a4462cd91200afa026be4cb16d8e779ea67428ad637f6006840c4c717d8cb",
+    "distance": 1,
+    "target_entity": "saturday",
+    "eval_score": 1.0,
+    "category": "child-directed-speech",
+    "data_source": "CHILDES",
+    "sentence_A": {
+      "sent_id": 1007,
+      "text": "*MOT:\tgot this on Saturday."
+    },
+    "sentence_B": {
+      "sent_id": 1006,
+      "text": "*INV:\tmummies always keep first ones."
+    }
+  },
+  {
+    "doc_id": "001a4462cd91200afa026be4cb16d8e779ea67428ad637f6006840c4c717d8cb",
+    "distance": 1,
+    "target_entity": "six",
+    "eval_score": 1.0,
+    "category": "child-directed-speech",
+    "data_source": "CHILDES",
+    "sentence_A": {
+      "sent_id": 1137,
+      "text": "*MOT:\tand his age he's xxx six."
+    },
+    "sentence_B": {
+      "sent_id": 1138,
+      "text": "*MOT:\tand then the oldest one's ten."
+    }
+  },
+  {
+    "doc_id": "001a4462cd91200afa026be4cb16d8e779ea67428ad637f6006840c4c717d8cb",
+    "distance": 1,
+    "target_entity": "ten",
+    "eval_score": 1.0,
+    "category": "child-directed-speech",
+    "data_source": "CHILDES",
+    "sentence_A": {
+      "sent_id": 1138,
+      "text": "*MOT:\tand then the oldest one's ten."
+    },
+    "sentence_B": {
+      "sent_id": 1137,
+      "text": "*MOT:\tand his age he's xxx six."
+    }
+  },
+  {
+    "doc_id": "001a4462cd91200afa026be4cb16d8e779ea67428ad637f6006840c4c717d8cb",
+    "distance": 2,
+    "target_entity": "one",
+    "eval_score": 1.0,
+    "category": "child-directed-speech",
+    "data_source": "CHILDES",
+    "sentence_A": {
+      "sent_id": 1444,
+      "text": "*INV:\tach yes maybe you'll get one for Christmas eh?"
+    },
+    "sentence_B": {
+      "sent_id": 1446,
+      "text": "*INV:\twhat do you think Santa's going to bring?"
+    }
+  },
+  {
+    "doc_id": "001a4462cd91200afa026be4cb16d8e779ea67428ad637f6006840c4c717d8cb",
+    "distance": 2,
+    "target_entity": "santa",
+    "eval_score": 1.0,
+    "category": "child-directed-speech",
+    "data_source": "CHILDES",
+    "sentence_A": {
+      "sent_id": 1446,
+      "text": "*INV:\twhat do you think Santa's going to bring?"
+    },
+    "sentence_B": {
+      "sent_id": 1444,
+      "text": "*INV:\tach yes maybe you'll get one for Christmas eh?"
+    }
+  },
+  {
+    "doc_id": "001a4462cd91200afa026be4cb16d8e779ea67428ad637f6006840c4c717d8cb",
+    "distance": 3,
+    "target_entity": "one",
+    "eval_score": 1.0,
+    "category": "child-directed-speech",
+    "data_source": "CHILDES",
+    "sentence_A": {
+      "sent_id": 1461,
+      "text": "*CHI:\tcan I have one of them?"
+    },
+    "sentence_B": {
+      "sent_id": 1464,
+      "text": "*INV:\tbut I needta bring it home today."
+    }
+  },
+  {
+    "doc_id": "001a4462cd91200afa026be4cb16d8e779ea67428ad637f6006840c4c717d8cb",
+    "distance": 3,
+    "target_entity": "today",
+    "eval_score": 1.0,
+    "category": "child-directed-speech",
+    "data_source": "CHILDES",
+    "sentence_A": {
+      "sent_id": 1464,
+      "text": "*INV:\tbut I needta bring it home today."
+    },
+    "sentence_B": {
+      "sent_id": 1461,
+      "text": "*CHI:\tcan I have one of them?"
+    }
+  },
+  {
+    "doc_id": "001a4462cd91200afa026be4cb16d8e779ea67428ad637f6006840c4c717d8cb",
+    "distance": 3,
+    "target_entity": "one",
+    "eval_score": 1.0,
+    "category": "child-directed-speech",
+    "data_source": "CHILDES",
+    "sentence_A": {
+      "sent_id": 1467,
+      "text": "*INV:\tI'll get you one of those."
+    },
+    "sentence_B": {
+      "sent_id": 1464,
+      "text": "*INV:\tbut I needta bring it home today."
+    }
+  },
+  {
+    "doc_id": "001a4462cd91200afa026be4cb16d8e779ea67428ad637f6006840c4c717d8cb",
+    "distance": 2,
+    "target_entity": "cmon",
+    "eval_score": 1.0,
+    "category": "child-directed-speech",
+    "data_source": "CHILDES",
+    "sentence_A": {
+      "sent_id": 1510,
+      "text": "*INV:\tcmon and we'll go to say cheerio to Mummy."
+    },
+    "sentence_B": {
+      "sent_id": 1512,
+      "text": "*INV:\tcmon."
+    }
+  },
+  {
+    "doc_id": "001a4462cd91200afa026be4cb16d8e779ea67428ad637f6006840c4c717d8cb",
+    "distance": 2,
+    "target_entity": "cmon",
+    "eval_score": 1.0,
+    "category": "child-directed-speech",
+    "data_source": "CHILDES",
+    "sentence_A": {
+      "sent_id": 1512,
+      "text": "*INV:\tcmon."
+    },
+    "sentence_B": {
+      "sent_id": 1510,
+      "text": "*INV:\tcmon and we'll go to say cheerio to Mummy."
+    }
+  },
+  {
+    "doc_id": "001a4462cd91200afa026be4cb16d8e779ea67428ad637f6006840c4c717d8cb",
+    "distance": 1,
+    "target_entity": "monday",
+    "eval_score": 1.0,
+    "category": "child-directed-speech",
+    "data_source": "CHILDES",
+    "sentence_A": {
+      "sent_id": 1544,
+      "text": "*INV:\tyou tell me a Monday or a Tuesday?"
+    },
+    "sentence_B": {
+      "sent_id": 1545,
+      "text": "*MOT:\taye well a Monday."
+    }
+  },
+  {
+    "doc_id": "001a4462cd91200afa026be4cb16d8e779ea67428ad637f6006840c4c717d8cb",
+    "distance": 1,
+    "target_entity": "monday",
+    "eval_score": 1.0,
+    "category": "child-directed-speech",
+    "data_source": "CHILDES",
+    "sentence_A": {
+      "sent_id": 1545,
+      "text": "*MOT:\taye well a Monday."
+    },
+    "sentence_B": {
+      "sent_id": 1544,
+      "text": "*INV:\tyou tell me a Monday or a Tuesday?"
+    }
+  },
+  {
+    "doc_id": "001a4462cd91200afa026be4cb16d8e779ea67428ad637f6006840c4c717d8cb",
+    "distance": 1,
+    "target_entity": "monday",
+    "eval_score": 1.0,
+    "category": "child-directed-speech",
+    "data_source": "CHILDES",
+    "sentence_A": {
+      "sent_id": 1546,
+      "text": "*INV:\ta Monday?"
+    },
+    "sentence_B": {
+      "sent_id": 1545,
+      "text": "*MOT:\taye well a Monday."
+    }
+  },
+  {
+    "doc_id": "001ba1d5d0f53f72299822a00d1e4c1ca2c8f7f115fc0937243ecf22e9e360e6",
+    "distance": 1,
+    "target_entity": "second",
+    "eval_score": 1.0,
+    "category": "child-wiki",
+    "data_source": "Simple Wikipedia",
+    "sentence_A": {
+      "sent_id": 4,
+      "text": "The second-eldest member becomes his/her deputy."
+    },
+    "sentence_B": {
+      "sent_id": 5,
+      "text": "The two youngest members or Baby of the House take office as temporary secretaire."
+    }
+  },
+  {
+    "doc_id": "001ba1d5d0f53f72299822a00d1e4c1ca2c8f7f115fc0937243ecf22e9e360e6",
+    "distance": 1,
+    "target_entity": "two",
+    "eval_score": 1.0,
+    "category": "child-wiki",
+    "data_source": "Simple Wikipedia",
+    "sentence_A": {
+      "sent_id": 5,
+      "text": "The two youngest members or Baby of the House take office as temporary secretaire."
+    },
+    "sentence_B": {
+      "sent_id": 4,
+      "text": "The second-eldest member becomes his/her deputy."
+    }
+  },
+  {
+    "doc_id": "001c6ca8946a7184a0073fb43ee2467d133d74a1acabd85a8259d7e4f1bab645",
+    "distance": 3,
+    "target_entity": "third",
+    "eval_score": 1.0,
+    "category": "child-wiki",
+    "data_source": "Simple Wikipedia",
+    "sentence_A": {
+      "sent_id": 26,
+      "text": "His third wife, Isabel, becomes president."
+    },
+    "sentence_B": {
+      "sent_id": 23,
+      "text": "1966 - General Juan Carlos Ongania takes control of the country after years of unstable civilian government."
+    }
+  },
+  {
+    "doc_id": "001c6ca8946a7184a0073fb43ee2467d133d74a1acabd85a8259d7e4f1bab645",
+    "distance": 1,
+    "target_entity": "britain",
+    "eval_score": 1.0,
+    "category": "child-wiki",
+    "data_source": "Simple Wikipedia",
+    "sentence_A": {
+      "sent_id": 58,
+      "text": "Row with Britain\n2009 December - Argentine parliament passes law claiming Falkland Islands and several other British overseas territories in the area."
+    },
+    "sentence_B": {
+      "sent_id": 57,
+      "text": "2009 July - Legislative elections result in President Fernandez's Peronist party losing its absolute majorities in both houses of parliament."
+    }
+  },
+  {
+    "doc_id": "001c6ca8946a7184a0073fb43ee2467d133d74a1acabd85a8259d7e4f1bab645",
+    "distance": 2,
+    "target_entity": "first",
+    "eval_score": 1.0,
+    "category": "child-wiki",
+    "data_source": "Simple Wikipedia",
+    "sentence_A": {
+      "sent_id": 62,
+      "text": "2013 February - Argentina becomes the first country to be censured by the International Monetary Fund for not providing accurate data on inflation and economic growth, under a procedure that can end in expulsion."
+    },
+    "sentence_B": {
+      "sent_id": 60,
+      "text": "2011 October - Benefiting from strong economic growth, President Cristina Fernandez de Kirchner wins a second term with a landslide 54% of the vote."
+    }
+  },
+  {
+    "doc_id": "001c6ca8946a7184a0073fb43ee2467d133d74a1acabd85a8259d7e4f1bab645",
+    "distance": 1,
+    "target_entity": "first",
+    "eval_score": 1.0,
+    "category": "child-wiki",
+    "data_source": "Simple Wikipedia",
+    "sentence_A": {
+      "sent_id": 65,
+      "text": "He is the first Latin American to lead the Roman Catholic Church, and takes the name of Francis."
+    },
+    "sentence_B": {
+      "sent_id": 66,
+      "text": "2014 July - Argentina defaults on its international debt for the second time in 13 years, after failing to resolve its differences with US hedge funds that hold 1.3bn dollars worth of bonds, bought at a discount after the country last defaulted."
+    }
+  },
+  {
+    "doc_id": "001c6ca8946a7184a0073fb43ee2467d133d74a1acabd85a8259d7e4f1bab645",
+    "distance": 1,
+    "target_entity": "second",
+    "eval_score": 1.0,
+    "category": "child-wiki",
+    "data_source": "Simple Wikipedia",
+    "sentence_A": {
+      "sent_id": 66,
+      "text": "2014 July - Argentina defaults on its international debt for the second time in 13 years, after failing to resolve its differences with US hedge funds that hold 1.3bn dollars worth of bonds, bought at a discount after the country last defaulted."
+    },
+    "sentence_B": {
+      "sent_id": 65,
+      "text": "He is the first Latin American to lead the Roman Catholic Church, and takes the name of Francis."
+    }
+  },
+  {
+    "doc_id": "001cbff2883cf6a1b480d7008f86ef5bc505482842d3484d7088bbf9a70b644b",
+    "distance": 1,
+    "target_entity": "one",
+    "eval_score": 1.0,
+    "category": "child-wiki",
+    "data_source": "Simple Wikipedia",
+    "sentence_A": {
+      "sent_id": 1,
+      "text": "The Ta class were a more powerful version of the standard T class shunters, they were one of the last locomotives to be constructed by Tulloch Limited of Rhodes, Sydney, New South Wales."
+    },
+    "sentence_B": {
+      "sent_id": 0,
+      "text": "The WAGR Ta class were a total of 10 diesel-electric shunting locomotives operated by the Western Australian Government Railways (WAGR) from 1968/9 to 1994."
+    }
+  },
+  {
+    "doc_id": "001e81a7898558e2f9164e1ea368a323b8fc3083ba89cbbd254a0020a1bec567",
+    "distance": 1,
+    "target_entity": "three",
+    "eval_score": 1.0,
+    "category": "child-wiki",
+    "data_source": "Simple Wikipedia",
+    "sentence_A": {
+      "sent_id": 4,
+      "text": "There are three categories of education and training that a MB will undergo."
+    },
+    "sentence_B": {
+      "sent_id": 5,
+      "text": "These are Domestic, International and Specialty\nWithin these three categories, there are 47 different subjects."
+    }
+  },
+  {
+    "doc_id": "001e81a7898558e2f9164e1ea368a323b8fc3083ba89cbbd254a0020a1bec567",
+    "distance": 1,
+    "target_entity": "three",
+    "eval_score": 1.0,
+    "category": "child-wiki",
+    "data_source": "Simple Wikipedia",
+    "sentence_A": {
+      "sent_id": 5,
+      "text": "These are Domestic, International and Specialty\nWithin these three categories, there are 47 different subjects."
+    },
+    "sentence_B": {
+      "sent_id": 4,
+      "text": "There are three categories of education and training that a MB will undergo."
+    }
+  },
+  {
+    "doc_id": "001e81a7898558e2f9164e1ea368a323b8fc3083ba89cbbd254a0020a1bec567",
+    "distance": 2,
+    "target_entity": "first",
+    "eval_score": 1.0,
+    "category": "child-wiki",
+    "data_source": "Simple Wikipedia",
+    "sentence_A": {
+      "sent_id": 13,
+      "text": "Their first name was \"Turkish Commandos\" ()."
+    },
+    "sentence_B": {
+      "sent_id": 15,
+      "text": "At the time the United States military didn't have special operations team therefore the Maroon Berets were the only special operations team to operate in the Korean War."
+    }
+  },
+  {
+    "doc_id": "001e81a7898558e2f9164e1ea368a323b8fc3083ba89cbbd254a0020a1bec567",
+    "distance": 1,
+    "target_entity": "china",
+    "eval_score": 1.0,
+    "category": "child-wiki",
+    "data_source": "Simple Wikipedia",
+    "sentence_A": {
+      "sent_id": 16,
+      "text": "MB officers would operate assault missions into North Korean territory and would recon and intelligence gathering missions into China."
+    },
+    "sentence_B": {
+      "sent_id": 15,
+      "text": "At the time the United States military didn't have special operations team therefore the Maroon Berets were the only special operations team to operate in the Korean War."
+    }
+  },
+  {
+    "doc_id": "001e81a7898558e2f9164e1ea368a323b8fc3083ba89cbbd254a0020a1bec567",
+    "distance": 1,
+    "target_entity": "daily",
+    "eval_score": 1.0,
+    "category": "child-wiki",
+    "data_source": "Simple Wikipedia",
+    "sentence_A": {
+      "sent_id": 28,
+      "text": "The Maroon Berets conduct daily operations against the PKK terrorist organization in the ongoing clashes between Turkish Security forces and Kurdish PKK Terrorists in an effort for an independent Kurdish state in south eastern Turkey and northern Iraq."
+    },
+    "sentence_B": {
+      "sent_id": 27,
+      "text": "War on the PKK and Turkish incursions into northern Iraq."
+    }
+  },
+  {
+    "doc_id": "001e81a7898558e2f9164e1ea368a323b8fc3083ba89cbbd254a0020a1bec567",
+    "distance": 1,
+    "target_entity": "daily",
+    "eval_score": 1.0,
+    "category": "child-wiki",
+    "data_source": "Simple Wikipedia",
+    "sentence_A": {
+      "sent_id": 29,
+      "text": "Aside from daily operations Maroon Berets participated and led the Turkish Army into battle in 5 Invasions into Northern Iraq as far as 32 kilometers."
+    },
+    "sentence_B": {
+      "sent_id": 28,
+      "text": "The Maroon Berets conduct daily operations against the PKK terrorist organization in the ongoing clashes between Turkish Security forces and Kurdish PKK Terrorists in an effort for an independent Kurdish state in south eastern Turkey and northern Iraq."
+    }
+  },
+  {
+    "doc_id": "00236cc2d229a36bcf618c4333224224a203811c04e4775220a510d61e117b6f",
+    "distance": 1,
+    "target_entity": "english",
+    "eval_score": 1.0,
+    "category": "child-wiki",
+    "data_source": "Simple Wikipedia",
+    "sentence_A": {
+      "sent_id": 0,
+      "text": "Jamaican English may mean: Jamaican Patois\nJamaican English is a variety of English spoken in Jamaica."
+    },
+    "sentence_B": {
+      "sent_id": 1,
+      "text": "It uses parts of both American and British English."
+    }
+  },
+  {
+    "doc_id": "00236cc2d229a36bcf618c4333224224a203811c04e4775220a510d61e117b6f",
+    "distance": 1,
+    "target_entity": "american",
+    "eval_score": 1.0,
+    "category": "child-wiki",
+    "data_source": "Simple Wikipedia",
+    "sentence_A": {
+      "sent_id": 1,
+      "text": "It uses parts of both American and British English."
+    },
+    "sentence_B": {
+      "sent_id": 0,
+      "text": "Jamaican English may mean: Jamaican Patois\nJamaican English is a variety of English spoken in Jamaica."
+    }
+  },
+  {
+    "doc_id": "00238ae472c73742f076a5aee514b48710227b51136c9f5d38aa9c98aa431856",
+    "distance": 1,
+    "target_entity": "american",
+    "eval_score": 1.0,
+    "category": "child-wiki",
+    "data_source": "Simple Wikipedia",
+    "sentence_A": {
+      "sent_id": 0,
+      "text": "Richard \"Rip\" Hamilton (born February 14, 1978) is an American former professional basketball player and current Basketball Analyst for CBS Sports."
+    },
+    "sentence_B": {
+      "sent_id": 1,
+      "text": "His career began in 1999 when he played for the Washington Wizards until 2002."
+    }
+  },
+  {
+    "doc_id": "0023cdaf8c4043afdc8d5f56542941139860e0fa138b2ebdbdc0288122e2af26",
+    "distance": 1,
+    "target_entity": "tuesday",
+    "eval_score": 1.0,
+    "category": "child-directed-speech",
+    "data_source": "CHILDES",
+    "sentence_A": {
+      "sent_id": 62,
+      "text": "*MOT:\tTuesday."
+    },
+    "sentence_B": {
+      "sent_id": 63,
+      "text": "*MOT:\tyou want Monday."
+    }
+  },
+  {
+    "doc_id": "0023cdaf8c4043afdc8d5f56542941139860e0fa138b2ebdbdc0288122e2af26",
+    "distance": 1,
+    "target_entity": "monday",
+    "eval_score": 1.0,
+    "category": "child-directed-speech",
+    "data_source": "CHILDES",
+    "sentence_A": {
+      "sent_id": 63,
+      "text": "*MOT:\tyou want Monday."
+    },
+    "sentence_B": {
+      "sent_id": 62,
+      "text": "*MOT:\tTuesday."
+    }
+  },
+  {
+    "doc_id": "0023cdaf8c4043afdc8d5f56542941139860e0fa138b2ebdbdc0288122e2af26",
+    "distance": 1,
+    "target_entity": "two",
+    "eval_score": 1.0,
+    "category": "child-directed-speech",
+    "data_source": "CHILDES",
+    "sentence_A": {
+      "sent_id": 916,
+      "text": "*MOT:\ttwo."
+    },
+    "sentence_B": {
+      "sent_id": 917,
+      "text": "*MOT:\tthree."
+    }
+  },
+  {
+    "doc_id": "0023cdaf8c4043afdc8d5f56542941139860e0fa138b2ebdbdc0288122e2af26",
+    "distance": 1,
+    "target_entity": "three",
+    "eval_score": 1.0,
+    "category": "child-directed-speech",
+    "data_source": "CHILDES",
+    "sentence_A": {
+      "sent_id": 917,
+      "text": "*MOT:\tthree."
+    },
+    "sentence_B": {
+      "sent_id": 916,
+      "text": "*MOT:\ttwo."
+    }
+  },
+  {
+    "doc_id": "0023cdaf8c4043afdc8d5f56542941139860e0fa138b2ebdbdc0288122e2af26",
+    "distance": 2,
+    "target_entity": "monday",
+    "eval_score": 1.0,
+    "category": "child-directed-speech",
+    "data_source": "CHILDES",
+    "sentence_A": {
+      "sent_id": 1617,
+      "text": "*CHI:\tI want Monday Runday."
+    },
+    "sentence_B": {
+      "sent_id": 1619,
+      "text": "*CHI:\tI want Monday Runday."
+    }
+  },
+  {
+    "doc_id": "0023cdaf8c4043afdc8d5f56542941139860e0fa138b2ebdbdc0288122e2af26",
+    "distance": 2,
+    "target_entity": "monday",
+    "eval_score": 1.0,
+    "category": "child-directed-speech",
+    "data_source": "CHILDES",
+    "sentence_A": {
+      "sent_id": 1619,
+      "text": "*CHI:\tI want Monday Runday."
+    },
+    "sentence_B": {
+      "sent_id": 1617,
+      "text": "*CHI:\tI want Monday Runday."
+    }
+  },
+  {
+    "doc_id": "0023cdaf8c4043afdc8d5f56542941139860e0fa138b2ebdbdc0288122e2af26",
+    "distance": 2,
+    "target_entity": "monday",
+    "eval_score": 1.0,
+    "category": "child-directed-speech",
+    "data_source": "CHILDES",
+    "sentence_A": {
+      "sent_id": 1621,
+      "text": "*CHI:\tMonday Runday."
+    },
+    "sentence_B": {
+      "sent_id": 1619,
+      "text": "*CHI:\tI want Monday Runday."
+    }
+  },
+  {
+    "doc_id": "0023cdaf8c4043afdc8d5f56542941139860e0fa138b2ebdbdc0288122e2af26",
+    "distance": 2,
+    "target_entity": "monday",
+    "eval_score": 1.0,
+    "category": "child-directed-speech",
+    "data_source": "CHILDES",
+    "sentence_A": {
+      "sent_id": 1627,
+      "text": "*MOT:\tMonday...\n*CHI:\tRunday."
+    },
+    "sentence_B": {
+      "sent_id": 1629,
+      "text": "*MOT:\tTuesday...\n*CHI:\tsnooze."
+    }
+  }
+]

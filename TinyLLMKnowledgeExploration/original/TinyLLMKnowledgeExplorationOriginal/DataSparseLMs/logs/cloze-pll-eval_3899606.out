@@ -1,0 +1,32 @@
+Environment activated
+ROOT = /data/cat/ws/komo978d-masterResearch
+HF_HOME = /data/cat/ws/komo978d-masterResearch/hf_home
+hub
+modules
+transformers
+xet
+/data/cat/ws/komo978d-masterResearch/materializationVenv/bin/python
+Python 3.12.3
+name, memory.total [MiB]
+NVIDIA H100, 95830 MiB
+Starting PLL cloze evaluation
+[+] Loading Model & Tokenizer: BabyLM-community/babylm-baseline-100m-gpt-bert-mixed
+[+] Expanding probes into per-token PLL mask instances...
+[!] Skipped 11863 probes whose target span didn't align to any token (11863 of those hit the 512-token truncation limit).
+[✓] 5,698,773 probes -> 15,479,818 mask instances (mask_mode=single, batch_size=256)
+
+[✓] Token-level Top-K (micro-averaged over every target sub-token):
+    - Top-1: Recall = 1.43%   Precision = 1.43%
+    - Top-5: Recall = 9.47%   Precision = 1.89%
+    - Top-10: Recall = 15.34%   Precision = 1.53%
+
+[✓] Entity-level Top-K (macro-averaged over entity spans):
+    - Top-1: Recall = 0.78%   Precision = 0.78%
+    - Top-5: Recall = 5.81%   Precision = 1.16%
+    - Top-10: Recall = 10.10%   Precision = 1.01%
+
+[+] Mean PLL per entity span: -36.384
+[+] Mean log-prob per token:   -13.806
+
+[✓] Saved token-level results to entity_extraction_output/cloze_evaluation_pll_tokens.parquet
+[✓] Saved entity-level results to entity_extraction_output/cloze_evaluation_pll_entities.parquet

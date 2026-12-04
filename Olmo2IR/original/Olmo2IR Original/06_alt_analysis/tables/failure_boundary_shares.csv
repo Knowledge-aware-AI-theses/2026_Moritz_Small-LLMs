@@ -1,0 +1,9 @@
+,,"1 Candidate
+generation","2 Evidence
+ranking","3 Granularity /
+query complexity","4 Entailment
+judgement",no failure,n
+all annotated,Semantic,10.9,20.3,46.9,4.7,17.2,64.0
+all annotated,Semantic whole corpus,10.9,14.1,50.0,7.8,17.2,64.0
+random_baseline only,Semantic,25.0,0.0,50.0,0.0,25.0,12.0
+random_baseline only,Semantic whole corpus,33.3,0.0,58.3,0.0,8.3,12.0

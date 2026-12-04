@@ -1,0 +1,14 @@
+source,rows_raw,removed_by_query_filter,rows_after_dedup,distinct_queries,missing_vs_union,in_common_universe,common_queries_without_row
+retrieval: K-gram,257988,30114,213630,213630,2.0,205951,
+retrieval: TFIDF,257987,30114,213629,213629,3.0,205951,
+retrieval: Semantic,258757,30881,213632,213632,0.0,205951,
+retrieval: Semantic whole corpus,219054,1,205954,205954,7678.0,205951,
+NLI: K-gram,214155,155,213630,213630,,205951,0.0
+concat NLI: K-gram,214155,155,213630,213630,,205951,0.0
+NLI: TFIDF,214154,155,213629,213629,,205951,0.0
+concat NLI: TFIDF,214154,155,213629,213629,,205951,0.0
+NLI: Semantic,214171,169,213632,213632,,205951,0.0
+concat NLI: Semantic,214171,169,213632,213632,,205951,0.0
+NLI: Semantic whole corpus,206182,1,205954,205954,,205951,0.0
+concat NLI: Semantic whole corpus,206180,1,205952,205952,,205949,2.0
+triples input (metadata),144079,4343,139602,139602,,139602,66349.0

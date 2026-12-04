@@ -1,0 +1,26 @@
+\begin{table}[t]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\caption{Representative lexical-retrieval failure cases. Score: raw retrieval score of the method (percentile within the method in brackets); failure mode: manually annotated category of the retrieved evidence.}
+\label{tab:lexical-failure-examples}
+\begin{tabular}{>{\raggedright\arraybackslash}p{0.16\linewidth}>{\raggedright\arraybackslash}p{0.23\linewidth}>{\raggedright\arraybackslash}p{0.25\linewidth}>{\raggedright\arraybackslash}p{0.12\linewidth}l}
+\toprule
+Regime & Query & Retrieved evidence & Failure mode & Score \\
+\midrule
+High TF-IDF + Neutral & **The Final Seal**: The passage closes with the final seal, which is the seal of God himself upon the heads of his saints. & Seal species include harbor seal, harp seal, hooded seal, grey seal, bearded seal, northern fur seal, northern elephant seal, ringed seal, Steller sea lion, and California sea lion among others. & Generic / entity-name overlap only & 240 (P95) \\
+\addlinespace
+High TF-IDF + Contradiction & The Tomb of Queen Nefertari is located in the Valley of the Queens, within the Great Pyramid of Giza, Egypt. & The Giza pyramid complex (مجمع أهرامات الجيزة), also called the Giza necropolis and also known as the Pyramids of Giza or Egypt, is the site on the Giza Plateau in Giza and Greater Cairo, Egypt that includes the Great Pyramid of Giza, the Pyramid of Khafre,… & Generic / entity-name overlap only & 155 (P82) \\
+\addlinespace
+Low TF-IDF + Entailment & the Akkadian Empire's ruler was Sargon of Akkad & Sargon of Akkad
+
+Sargon of Akkad (; "Šarrugi"), also known as Sargon the Great, was the first ruler of the Akkadian Empire, known for his conquests of the Sumerian city-states in the 24th to 23rd centuries BC. & Supports the query & 78.6 (P28) \\
+\addlinespace
+High k-gram + Neutral & Geospatial Intelligence is a subset of Intelligence, often integrated with signals intelligence (SIGINT), human intelligence (HUMINT), and measurement and signature intelligence (MASINT). & It is analogous to other “INTs” in the IC’s domain, such as SIGINT (signals intelligence), ELINT (electronic intelligence) of (signals Intelligence), MASINT (measurement and signature intelligence), IMINT (imagery intelligence) and HUMINT (human intelligence). & Generic / entity-name overlap only & 326 (P99) \\
+\addlinespace
+High k-gram + Contradiction & Chaldean Rite is based on the East Syriac Rite, which is also known as the "East Syrian Rite" or "Chaldean Liturgical Tradition." & East Syriac Christianity consists of an Edessan liturgical rite called the East Syriac Rite (also known as the Edessan Rite, Assyrian Rite, Babylonian Rite, Chaldean Rite or Persian Rite). & Generic / entity-name overlap only & 281 (P97) \\
+\addlinespace
+Low k-gram + Entailment & haman was hanged on the gallows he had prepared for mordecai. & When the king returned, he mistakenly believed Haman had molested his queen, and had him hanged on the same gallows that Haman had prepared for Mordecai. & Supports the query & 65.6 (P18) \\
+\bottomrule
+\end{tabular}
+\end{table}

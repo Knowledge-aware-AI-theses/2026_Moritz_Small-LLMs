@@ -1,0 +1,13 @@
+split,kappa,n
+Wiki pilot / cosine low,0.453,172562
+Wiki pilot / cosine medium,0.516,234615
+Wiki pilot / cosine high,0.61,201125
+Whole corpus / cosine low,0.484,348126
+Whole corpus / cosine medium,0.542,163181
+Whole corpus / cosine high,0.638,95323
+Wiki pilot / rank 1,0.617,204385
+Wiki pilot / rank 2,0.584,203860
+Wiki pilot / rank 3,0.556,200057
+Whole corpus / rank 1,0.609,201726
+Whole corpus / rank 2,0.581,202230
+Whole corpus / rank 3,0.547,202674

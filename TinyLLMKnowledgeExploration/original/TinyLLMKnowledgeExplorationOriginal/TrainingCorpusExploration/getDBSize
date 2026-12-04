@@ -1,0 +1,26 @@
+import duckdb
+import pandas as pd
+
+con = duckdb.connect("sentence_embeddings_merged.duckdb")
+
+docCount = con.execute("SELECT COUNT(*) FROM sentence_embeddings_merged WHERE doc_id IS NOT NULL")
+
+print("Documents with non-null doc_id:", docCount.fetchone()[0])
+
+someDocs = con.execute("SELECT DISTINCT doc_id FROM sentence_embeddings_merged LIMIT 10").fetchdf()
+print("Some distinct doc_ids:")
+print(someDocs)
+
+res = con.execute("SELECT MAX(doc_id) FROM sentence_embeddings_merged").fetchone()
+
+print("MAX doc_id:", res[0])
+
+count = con.execute("SELECT COUNT(*) FROM sentence_embeddings_merged").fetchone()
+
+print("Total rows:", count[0])
+
+someRows = con.execute("SELECT * FROM sentence_embeddings_merged LIMIT 5").fetchdf()
+print("Some rows:")
+print(someRows)
+
+con.close()

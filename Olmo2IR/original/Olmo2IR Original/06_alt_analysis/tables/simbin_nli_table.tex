@@ -1,0 +1,18 @@
+\begin{table}[htbp]
+\centering
+\small
+\begin{tabular}{llrrrr}
+\toprule
+corpus & cosine bin & n & Contradiction \% & Neutral \% & Entailment \% \\
+\midrule
+Wiki pilot & low & 41810 & 4.600 & 91.300 & 4.100 \\
+Wiki pilot & medium & 75654 & 4.900 & 86.700 & 8.400 \\
+Wiki pilot & high & 88294 & 5.500 & 66.600 & 27.900 \\
+Whole corpus & low & 95422 & 4.200 & 90.000 & 5.800 \\
+Whole corpus & medium & 61577 & 5.300 & 79.600 & 15.100 \\
+Whole corpus & high & 48937 & 6.500 & 59.600 & 33.900 \\
+\bottomrule
+\end{tabular}
+\caption{NLI label shares per cosine bin (pooled tertiles; cut points 0.792, 0.840) -- Wiki pilot vs. whole corpus.}
+\label{tab:simbin_nli}
+\end{table}

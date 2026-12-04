@@ -1,0 +1,22 @@
+[
+    {
+        "Tag": "FullPrompt",
+        "Prefix": "I want to construct a knowledge graph on the topic of: ",
+        "Suffix": "\nGiven a subject entity, return all facts that you know for the subject as a list of (subject, predicate, object) triples. The number of facts may be very high, between 50 to 100 or more, for very popular subjects. For less popular subjects, the number of facts can be very low, like 5 or 10. Important:\n• If you don’t know the subject, return an empty list.\n• If the subject is not a named entity, return an empty list.\n• If the subject is a named entity, include at least one triple where predicate is \"instanceOf\".\n• Do not get too wordy.\n• Separate several objects into multiple triples with one object."
+    },
+    {
+        "Tag": "ShortPrompt",
+        "Prefix": "I want to construct a knowledge graph on the topic of: ",
+        "Suffix": "\nGiven a subject entity, return all facts that you know for the subject as a list of (subject, predicate, object) triples."
+    },
+    {
+        "Tag": "ShortPromptImperative",
+        "Prefix": "Construct a knowledge graph on the topic of: ",
+        "Suffix": "\nGiven a subject entity, return all facts that you know for the subject as a list of (subject, predicate, object) triples."
+    },
+    {
+        "Tag": "MinimalPrompt",
+        "Prefix": "Give me facts of the form (subject, predicate, object) about: ",
+        "Suffix": ""
+    }
+]

@@ -1,0 +1,685 @@
+Environment activated
+ROOT = /data/cat/ws/komo978d-masterResearch/TinyLLMKnowledgeExploration/TupleCreation
+HF_HOME = /data/cat/ws/komo978d-masterResearch/TinyLLMKnowledgeExploration/TupleCreation/hf_home
+hub
+transformers
+xet
+/data/cat/ws/komo978d-masterResearch/materializationVenv/bin/python
+Python 3.12.3
+name, memory.total [MiB]
+NVIDIA H100, 95830 MiB
+Starting query-entity canonicalization
+Loading data: cleanedOutput/triplesBabylonLooseRel1B.jsonl
+Loading model: allenai/OLMo-2-0425-1B-Instruct
+
+Number of query entities : 491
+
+======================================================================
+ONE-TIME SYNONYM GENERATION
+======================================================================
+
+--- Generating entity alternatives ---
+  Generating entities 1-491 / 491
+
+Saving synonym cache to: canonicalizationOutput/query_entity_synonym_cache_1B_loose_rel_clean.json
+Verification reasoning log: canonicalizationOutput/query_entity_verification_log_1B_loose_rel_clean.jsonl
+
+======================================================================
+FIXED-POINT ITERATION 1
+======================================================================
+
+--- Entity candidate generation ---
+Entity candidates: 838
+
+--- Entity verification ---
+  Verifying entity candidates 1-512 / 838
+  Verifying entity candidates 513-838 / 838
+Entity merges    : 118
+Entity unresolved: 231 (no parseable Final Answer; not merged)
+  [ENTITY MERGE] Achaemenid <-> the Achaemenid Empire's
+  [ENTITY MERGE] Achaemenid Empire: Established <-> the Achaemenid Empire
+  [ENTITY MERGE] Achaemenid Empire: Established <-> the Achaemenid Empire's
+  [ENTITY MERGE] Akkadian <-> Babylonian
+  [ENTITY MERGE] Antiochus III <-> the Seleucid Empire
+  [ENTITY MERGE] Arabia <-> the Arabian Peninsula
+  [ENTITY MERGE] Aramaic <-> Assyrians
+  [ENTITY MERGE] Aramaic <-> Christian Assyrian
+  [ENTITY MERGE] Aramaic <-> Mesopotamian
+  [ENTITY MERGE] Aramaic <-> Syriac
+  [ENTITY MERGE] Aramaic <-> the Arabian Peninsula
+  [ENTITY MERGE] Ashurbanipal <-> Neo-Assyrian Empire
+  [ENTITY MERGE] Ashurbanipal <-> the Babylonian Empire
+  [ENTITY MERGE] Assyria <-> Assyrian
+  [ENTITY MERGE] Assyria <-> Assyrian Empire
+  [ENTITY MERGE] Assyria <-> Mesopotamia
+  [ENTITY MERGE] Assyria <-> Neo-Assyrian
+  [ENTITY MERGE] Assyria <-> the Akkadian Empire
+  [ENTITY MERGE] Assyria <-> the Fertile Crescent
+  [ENTITY MERGE] Assyrian <-> Assyrian Christians
+  [ENTITY MERGE] Assyrian <-> Babylonians
+  [ENTITY MERGE] Assyrian <-> Chaldean Catholic Church
+  [ENTITY MERGE] Assyrian <-> Christian Assyrian
+  [ENTITY MERGE] Assyrian <-> The Assyrian Empire
+  [ENTITY MERGE] Assyrian <-> the Assyrian Empire
+  [ENTITY MERGE] Assyrian Christian <-> Neo-Assyrian
+  [ENTITY MERGE] Assyrian Christians <-> Chaldeans
+  [ENTITY MERGE] Assyrian Church <-> the Assyrian Church of the West
+  [ENTITY MERGE] Assyrian Empire <-> Neo-Assyrian Empire
+  [ENTITY MERGE] Assyrian Empire <-> the Akkadian Empire's
+  [ENTITY MERGE] Assyrian Empire <-> the Assyrian Empire's
+  [ENTITY MERGE] Assyrian Empire <-> the Neo-Assyrian Empire
+  [ENTITY MERGE] Assyrian Empire <-> the Old Assyrian Empire
+  [ENTITY MERGE] Assyrian Neo-Aramaic <-> Assyrians
+  [ENTITY MERGE] Assyrians <-> The Assyrian Empire's
+  [ENTITY MERGE] Baal <-> Melqart
+  [ENTITY MERGE] Baal <-> the Temple of Ishtar
+  [ENTITY MERGE] Babylon <-> Mesopotamia
+  [ENTITY MERGE] Babylonia <-> Sumer
+  [ENTITY MERGE] Babylonian <-> Gilgamesh
+  [ENTITY MERGE] Babylonian <-> Sumerian
+  [ENTITY MERGE] Babylonian <-> Sumerians
+  [ENTITY MERGE] Babylonian <-> the Babylonian Empire
+  [ENTITY MERGE] Belshazzar <-> King Nebuchadnezzar
+  [ENTITY MERGE] Carthage <-> Punic
+  [ENTITY MERGE] Carthaginian <-> Punic
+  [ENTITY MERGE] Coptic <-> the Coptic Orthodox Church
+  [ENTITY MERGE] Coptic Orthodox Church <-> the Coptic Orthodox Church
+  [ENTITY MERGE] Egypt <-> Upper Egypt
+  [ENTITY MERGE] Egyptian <-> North Africa
+  [ENTITY MERGE] Egyptians <-> the Egyptian Empire
+  [ENTITY MERGE] Enki <-> Enlil
+  [ENTITY MERGE] Epic of Gilgamesh <-> Gilgamesh
+  [ENTITY MERGE] Epic of Gilgamesh <-> the Epic of Gilgamesh
+  [ENTITY MERGE] Euphrates River <-> Iraq
+  [ENTITY MERGE] Euphrates River <-> Iraqi
+  [ENTITY MERGE] Euphrates River <-> Mesopotamia
+  [ENTITY MERGE] Euphrates River <-> Mesopotamian River
+  [ENTITY MERGE] Euphrates River <-> the Euphrates River
+  [ENTITY MERGE] Haggai <-> Haggai, Zechariah
+  [ENTITY MERGE] Hebrew <-> the Christian Old Testament
+  [ENTITY MERGE] Hebrew <-> the Judean Torah
+  [ENTITY MERGE] Inanna <-> Ishtar Gate
+  [ENTITY MERGE] Iran <-> Persia
+  [ENTITY MERGE] Iraqi <-> the Levantine Basin
+  [ENTITY MERGE] Ishtar <-> the Temple of Ishtar
+  [ENTITY MERGE] Israel <-> Israelite
+  [ENTITY MERGE] Israel <-> Israelites
+  [ENTITY MERGE] Israel <-> Kingdom of Israel
+  [ENTITY MERGE] Israel <-> the Jewish Kingdom of Judah
+  [ENTITY MERGE] Israelite <-> the Land of Israel
+  [ENTITY MERGE] Jerusalem <-> the Land of Israel
+  [ENTITY MERGE] Jerusalem <-> the Temple Mount
+  [ENTITY MERGE] Judea <-> Kingdom of Israel
+  [ENTITY MERGE] Judea <-> Roman-Jewish
+  [ENTITY MERGE] Judea <-> the Jerusalem Temple
+  [ENTITY MERGE] Kingdom of Israel <-> the Holy Land
+  [ENTITY MERGE] Kingdom of Israel <-> the Kingdom of Israel
+  [ENTITY MERGE] Mesopotamian <-> the Ancient Church of the East
+  [ENTITY MERGE] Mosaic Law <-> Old Testament
+  [ENTITY MERGE] Mosaic Law <-> the Christian Old Testament
+  [ENTITY MERGE] Mosul <-> the Nineveh Governorate
+  [ENTITY MERGE] Naram-Sin <-> Song of Naram-Sin
+  [ENTITY MERGE] Neo-Assyrian <-> the Middle Assyrian Empire
+  [ENTITY MERGE] Persia <-> The Achaemenid Empire
+  [ENTITY MERGE] Persia <-> the Achaemenid Empire
+  [ENTITY MERGE] Persians <-> Zoroastrian
+  [ENTITY MERGE] Persians <-> Zoroastrianism
+  [ENTITY MERGE] Rabbinic Judaism <-> Torah
+  [ENTITY MERGE] Rabbinic Judaism <-> the Mosaic Law
+  [ENTITY MERGE] Samaria <-> the Land of Israel
+  [ENTITY MERGE] Seleucid <-> Seleucid Empire
+  [ENTITY MERGE] Seleucid <-> the Seleucid Empire
+  [ENTITY MERGE] Sumer <-> Sumerians
+  [ENTITY MERGE] Talmud <-> Talmudic Rabbis
+  [ENTITY MERGE] Talmudic Rabbis <-> the Judean Torah
+  [ENTITY MERGE] The Arabian Peninsula <-> the Arabian Peninsula
+  [ENTITY MERGE] The Coptic Orthodox Church <-> the Coptic Orthodox Church
+  [ENTITY MERGE] Torah <-> the Christian Old Testament
+  [ENTITY MERGE] the Assyrian Christian Church <-> the Assyrian Church of the East Patriarchate
+  [ENTITY MERGE] the Assyrian Empire's <-> the Nineveh Governorate
+  [ENTITY MERGE] the Book of Daniel <-> the Book of Daniel in the Hebrew Bible
+  [ENTITY MERGE] the Book of Daniel in the Hebrew Bible <-> the Book of Ezra/Nehemiah
+  [ENTITY MERGE] the Book of Deuteronomy <-> the Christian Old Testament
+  [ENTITY MERGE] the Book of Deuteronomy <-> the Old Testament of the Christian Bible
+  [ENTITY MERGE] the Book of Esdras <-> the Book of Esdras 2
+  [ENTITY MERGE] the Book of Ezra/Nehemiah <-> the Old Testament
+  [ENTITY MERGE] the Book of Jonah <-> the Book of Jonah emphasizes God's
+  [ENTITY MERGE] the Book of Nahum <-> the Book of Nahum emphasizes God's
+  [ENTITY MERGE] the Book of Revelation <-> the Book of Revelation in the New Testament of the Christian Bible
+  [ENTITY MERGE] the Book of the Prophet Hosea <-> the Book of the Prophet Hosea describes Hosea
+  [ENTITY MERGE] the Books of the Old Testament <-> the Hebrew Bible (Old Testament
+  [ENTITY MERGE] the Books of the Old Testament <-> the Mosaic Law
+  [ENTITY MERGE] the Books of the Old Testament <-> the Old Testament
+  [ENTITY MERGE] the First Temple <-> the Jerusalem Temple
+  [ENTITY MERGE] the Hebrew Bible (Old Testament <-> the Old Testament of the Bible
+  [ENTITY MERGE] the Jerusalem Temple <-> the Second Temple
+  [ENTITY MERGE] the Jewish Kingdom of Judah <-> the Kingdom of Judah
+  [UNRESOLVED]   Achaemenid <-> Achaemenid Empire: Established
+  [UNRESOLVED]   Achaemenid <-> Iran
+  [UNRESOLVED]   Achaemenid <-> Persians
+  [UNRESOLVED]   Achaemenid <-> The Achaemenid Empire
+  [UNRESOLVED]   Achaemenid <-> the Assyrian Empire
+  [UNRESOLVED]   Achaemenid <-> the Medo-Persian Empire
+  [UNRESOLVED]   Achaemenid Empire: Established <-> Assyrian Empire
+  [UNRESOLVED]   Achaemenid Empire: Established <-> The Achaemenid Empire
+  [UNRESOLVED]   Akhenaten <-> Pharaoh Akhenaten
+  [UNRESOLVED]   Akkadian <-> Mesopotamia
+  [UNRESOLVED]   Akkadian <-> the Assyrian Empire's
+  [UNRESOLVED]   Akkadian <-> the Fertile Crescent
+  [UNRESOLVED]   Arabia <-> Western Asia
+  [UNRESOLVED]   Arabian Peninsula <-> The Arabian Peninsula
+  [UNRESOLVED]   Arabian Peninsula <-> Western Asia
+  [UNRESOLVED]   Arabian Peninsula <-> the Arabian Peninsula
+  [UNRESOLVED]   Aramaic <-> Armenian
+  [UNRESOLVED]   Aramaic <-> Assyrian Christian
+  [UNRESOLVED]   Aramaic <-> Assyrian Christians
+  [UNRESOLVED]   Aramaic <-> Assyrian Neo-Aramaic
+  [UNRESOLVED]   Aramaic <-> the Ancient Church of the East
+  [UNRESOLVED]   Ashurbanipal <-> Assyria
+  [UNRESOLVED]   Ashurbanipal <-> Assyrian Empire
+  [UNRESOLVED]   Ashurbanipal <-> Mesopotamia
+  [UNRESOLVED]   Ashurbanipal <-> Mesopotamian
+  [UNRESOLVED]   Ashurbanipal <-> The Assyrian Empire's
+  [UNRESOLVED]   Ashurbanipal <-> the Assyrian Empire's
+  [UNRESOLVED]   Ashurbanipal <-> the Fertile Crescent
+  [UNRESOLVED]   Ashurbanipal <-> the Middle Assyrian Empire
+  [UNRESOLVED]   Ashurbanipal <-> the Neo-Assyrian Empire
+  [UNRESOLVED]   Assyria <-> Mesopotamian
+  [UNRESOLVED]   Assyria <-> The Assyrian Empire's
+  [UNRESOLVED]   Assyria <-> the Assyrian Empire
+  [UNRESOLVED]   Assyria <-> the Middle Assyrian Empire
+  [UNRESOLVED]   Assyria <-> the Neo-Assyrian Empire
+  [UNRESOLVED]   Assyria <-> the Old Assyrian Empire
+  [UNRESOLVED]   Assyrian <-> Assyrian Christian
+  [UNRESOLVED]   Assyrian <-> Assyrian Church
+  [UNRESOLVED]   Assyrian <-> Assyrian Neo-Aramaic
+  [UNRESOLVED]   Assyrian <-> Assyrians
+  [UNRESOLVED]   Assyrian <-> Mesopotamia
+  [UNRESOLVED]   Assyrian <-> Neo-Assyrian
+  [UNRESOLVED]   Assyrian <-> Sumerian
+  [UNRESOLVED]   Assyrian <-> The Assyrian Empire's
+  [UNRESOLVED]   Assyrian <-> the Assyrian Church of the East Patriarchate
+  [UNRESOLVED]   Assyrian <-> the Babylonian Empire
+  [UNRESOLVED]   Assyrian <-> the Fertile Crescent
+  [UNRESOLVED]   Assyrian Christian <-> Assyrian Christians
+  [UNRESOLVED]   Assyrian Christian <-> Assyrians
+  [UNRESOLVED]   Assyrian Christian <-> Christian Assyrian
+  [UNRESOLVED]   Assyrian Christian <-> Mesopotamian
+  [UNRESOLVED]   Assyrian Christian <-> The Assyrian Empire's
+  [UNRESOLVED]   Assyrian Christian <-> the Assyrian Church of the East Patriarchate
+  [UNRESOLVED]   Assyrian Christian <-> the Middle Assyrian Empire
+  [UNRESOLVED]   Assyrian Christian <-> the Old Assyrian Empire
+  [UNRESOLVED]   Assyrian Christians <-> the Assyrian Church of the West
+  [UNRESOLVED]   Assyrian Christians <-> the Middle Assyrian Empire
+  [UNRESOLVED]   Assyrian Christians <-> the Seleucid Empire
+  [UNRESOLVED]   Assyrian Empire <-> the Achaemenid Empire
+  [UNRESOLVED]   Assyrian Empire <-> the Middle Assyrian Empire
+  [UNRESOLVED]   Assyrian Neo-Aramaic <-> the Assyrian Genocide
+  [UNRESOLVED]   Assyrians <-> the Ancient Church of the East
+  [UNRESOLVED]   Assyrians <-> the Assyrian Church of the East Patriarchate
+  [UNRESOLVED]   Assyrians <-> the Middle Assyrian Empire
+  [UNRESOLVED]   Babylonia <-> the Akkadian Empire
+  [UNRESOLVED]   Babylonia <-> the Akkadian Empire's
+  [UNRESOLVED]   Babylonian <-> the Assyrian Empire's
+  [UNRESOLVED]   Chaldean <-> the Ancient Church of the East
+  [UNRESOLVED]   Chaldean Catholic Church <-> Christian Assyrian
+  [UNRESOLVED]   Chaldean Catholic Church <-> the Chaldean Catholic Church
+  [UNRESOLVED]   Chaldean Catholic Church <-> the Chaldean Orthodox Church
+  [UNRESOLVED]   Christian Assyrian <-> the Assyrian Empire's
+  [UNRESOLVED]   Coptic <-> Coptic Orthodox
+  [UNRESOLVED]   Coptic <-> Coptic Orthodox Church
+  [UNRESOLVED]   Coptic Orthodox <-> Coptic Orthodox Church
+  [UNRESOLVED]   Coptic Orthodox Church <-> The Coptic Orthodox Church
+  [UNRESOLVED]   Eastern Mediterranean <-> Levant
+  [UNRESOLVED]   Eastern Mediterranean <-> the Levantine Basin
+  [UNRESOLVED]   Eastern Turkic <-> Kyrgyz
+  [UNRESOLVED]   Eastern Turkic <-> the Mongol Empire
+  [UNRESOLVED]   Egypt <-> the Levantine Basin
+  [UNRESOLVED]   Egyptian <-> Nubia
+  [UNRESOLVED]   Enuma Anu Enlil <-> the Temple of Ishtar
+  [UNRESOLVED]   Epic of Gilgamesh <-> The Epic of Gilgamesh
+  [UNRESOLVED]   Euphrates River <-> Mesopotamian
+  [UNRESOLVED]   Euphrates River <-> Sumerians
+  [UNRESOLVED]   Exodus 8:7 <-> the Ten Plagues
+  [UNRESOLVED]   Gathas <-> the "Gathas of Zarathustra
+  [UNRESOLVED]   Gilgamesh <-> The Epic of Gilgamesh
+  [UNRESOLVED]   Hebrew <-> the Old Testament
+  [UNRESOLVED]   Hosea <-> Hosea 12-14
+  [UNRESOLVED]   Hosea <-> Hosea 13-14
+  [UNRESOLVED]   Hosea 12-14 <-> Hosea 13-14
+  [UNRESOLVED]   Hosea 12-14 <-> the Book of the Prophet Hosea
+  [UNRESOLVED]   Hosea 13-14 <-> the Book of Daniel in the Hebrew Bible
+  [UNRESOLVED]   Hosea 13-14 <-> the Book of the Prophet Hosea
+  [UNRESOLVED]   Hosea 13-14 <-> the Book of the Prophet Hosea describes Hosea
+  [UNRESOLVED]   Iran <-> The Achaemenid Empire
+  [UNRESOLVED]   Iran <-> Western Asia
+  [UNRESOLVED]   Iran <-> the Achaemenid Empire's
+  [UNRESOLVED]   Iran <-> the Medo-Persian Empire
+  [UNRESOLVED]   Iraqi <-> Sumerian
+  [UNRESOLVED]   Iraqi <-> Sumerians
+  [UNRESOLVED]   Ishtar <-> Ishtar Gate
+  [UNRESOLVED]   Ishtar Gate <-> the Ishtar Gate
+  [UNRESOLVED]   Israel <-> Roman-Jewish
+  [UNRESOLVED]   Israelite <-> Kingdom of Israel
+  [UNRESOLVED]   Israelite <-> Roman-Jewish
+  [UNRESOLVED]   Israelites <-> Roman-Jewish
+  [UNRESOLVED]   Israelites <-> the Land of Israel
+  [UNRESOLVED]   Istanbul <-> the Eastern Roman Empire
+  [UNRESOLVED]   Judea <-> the Jewish Kingdom of Judah
+  [UNRESOLVED]   King Ashurbanipal <-> King Nebuchadnezzar
+  [UNRESOLVED]   King Ashurbanipal <-> Song of Naram-Sin
+  [UNRESOLVED]   King Nebuchadnezzar <-> King Nebuchadnezzar II
+  [UNRESOLVED]   King Nebuchadnezzar <-> Nebuchadnezzar
+  [UNRESOLVED]   King Nebuchadnezzar II <-> Nebuchadnezzar II
+  [UNRESOLVED]   Kurdish <-> Kurds
+  [UNRESOLVED]   Levant <-> the Levantine Basin
+  [UNRESOLVED]   Mesopotamia <-> Mesopotamian
+  [UNRESOLVED]   Mesopotamia <-> Neo-Assyrian
+  [UNRESOLVED]   Mesopotamia <-> Neo-Assyrian Empire
+  [UNRESOLVED]   Mesopotamia <-> Sumer
+  [UNRESOLVED]   Mesopotamia <-> Sumerian
+  [UNRESOLVED]   Mesopotamia <-> Sumerians
+  [UNRESOLVED]   Mesopotamia <-> The Assyrian Empire's
+  [UNRESOLVED]   Mesopotamia <-> the Assyrian Empire
+  [UNRESOLVED]   Mesopotamia <-> the Assyrian Empire's
+  [UNRESOLVED]   Mesopotamia <-> the Euphrates River
+  [UNRESOLVED]   Mesopotamia <-> the Fertile Crescent
+  [UNRESOLVED]   Mesopotamia <-> the Neo-Assyrian Empire
+  [UNRESOLVED]   Mesopotamian <-> Sumer
+  [UNRESOLVED]   Mesopotamian <-> Sumerians
+  [UNRESOLVED]   Mesopotamian <-> the Akkadian Empire's
+  [UNRESOLVED]   Mesopotamian <-> the Babylonian Empire
+  [UNRESOLVED]   Mesopotamian <-> the Euphrates River
+  [UNRESOLVED]   Mesopotamian <-> the Fertile Crescent
+  [UNRESOLVED]   Mesopotamian <-> the Middle Assyrian Empire
+  [UNRESOLVED]   Mesopotamian River <-> Tigris River
+  [UNRESOLVED]   Mosaic Law <-> Talmudic Rabbis
+  [UNRESOLVED]   Mosaic Law <-> the Book of Ezra/Nehemiah
+  [UNRESOLVED]   Mosaic Law <-> the Hebrew Bible (Old Testament
+  [UNRESOLVED]   Mosaic Law <-> the Judean Torah
+  [UNRESOLVED]   Mosaic Law <-> the Mosaic Law
+  [UNRESOLVED]   Mosaic Law <-> the Old Testament
+  [UNRESOLVED]   Neo-Assyrian <-> Neo-Assyrian Empire
+  [UNRESOLVED]   Neo-Assyrian <-> Sumerian
+  [UNRESOLVED]   Neo-Assyrian <-> The Assyrian Empire
+  [UNRESOLVED]   Neo-Assyrian <-> The Assyrian Empire's
+  [UNRESOLVED]   Neo-Assyrian <-> the Assyrian Empire
+  [UNRESOLVED]   Neo-Assyrian <-> the Assyrian Empire's
+  [UNRESOLVED]   Neo-Assyrian Empire <-> The Assyrian Empire
+  [UNRESOLVED]   Neo-Assyrian Empire <-> The Assyrian Empire's
+  [UNRESOLVED]   Neo-Assyrian Empire <-> the Assyrian Empire's
+  [UNRESOLVED]   Neo-Assyrian Empire <-> the Babylonian Empire
+  [UNRESOLVED]   Neo-Assyrian Empire <-> the Middle Assyrian Empire
+  [UNRESOLVED]   Neo-Assyrian Empire <-> the Neo-Assyrian Empire
+  [UNRESOLVED]   Neo-Assyrian Empire <-> the Old Assyrian Empire
+  [UNRESOLVED]   Nineveh <-> the Assyrian Empire's
+  [UNRESOLVED]   Nineveh <-> the Nineveh Governorate
+  [UNRESOLVED]   Old Testament <-> the Mosaic Law
+  [UNRESOLVED]   Old Testament <-> the Old Testament
+  [UNRESOLVED]   Old Testament <-> the Old Testament of the Bible
+  [UNRESOLVED]   Old Testament <-> the Old Testament of the Christian Bible
+  [UNRESOLVED]   Parthian Empire <-> Persians
+  [UNRESOLVED]   Parthian Empire <-> the Parthian Empire
+  [UNRESOLVED]   Parthian Empire <-> the Sassanid Empire
+  [UNRESOLVED]   Persian <-> the Achaemenid Empire's
+  [UNRESOLVED]   Persian <-> the Medo-Persian Empire
+  [UNRESOLVED]   Persians <-> the Achaemenid Empire's
+  [UNRESOLVED]   Phoenician <-> Punic
+  [UNRESOLVED]   Rabbinic Judaism <-> Talmudic Rabbis
+  [UNRESOLVED]   Roman-Jewish <-> the Jewish Kingdom of Judah
+  [UNRESOLVED]   Roman-Jewish <-> the Kingdom of Judah
+  [UNRESOLVED]   Sumer <-> Sumerian
+  [UNRESOLVED]   Sumerian <-> the Akkadian Empire's
+  [UNRESOLVED]   Sumerian <-> the Fertile Crescent
+  [UNRESOLVED]   Sumerians <-> The Assyrian Empire's
+  [UNRESOLVED]   Sumerians <-> the Assyrian Empire's
+  [UNRESOLVED]   The Assyrian Empire <-> the Assyrian Empire's
+  [UNRESOLVED]   The Assyrian Empire <-> the Middle Assyrian Empire
+  [UNRESOLVED]   The Assyrian Empire's <-> the Akkadian Empire
+  [UNRESOLVED]   The Assyrian Empire's <-> the Ancient Church of the East
+  [UNRESOLVED]   The Assyrian Empire's <-> the Assyrian Empire
+  [UNRESOLVED]   The Assyrian Empire's <-> the Assyrian Empire's
+  [UNRESOLVED]   The Assyrian Empire's <-> the Chaldean Catholic Church
+  [UNRESOLVED]   The Assyrian Empire's <-> the Chaldean Orthodox Church
+  [UNRESOLVED]   The Assyrian Empire's <-> the Fertile Crescent
+  [UNRESOLVED]   The Assyrian Empire's <-> the Middle Assyrian Empire
+  [UNRESOLVED]   The Epic of Gilgamesh <-> the Epic of Gilgamesh
+  [UNRESOLVED]   Torah <-> the Book of Ezra/Nehemiah
+  [UNRESOLVED]   Turkmen <-> the Seljuk Turks
+  [UNRESOLVED]   Western Asia <-> the Arabian Peninsula
+  [UNRESOLVED]   Western Asia <-> the Levantine Basin
+  [UNRESOLVED]   Zoroastrian <-> Zoroastrians
+  [UNRESOLVED]   Zoroastrianism <-> the "Gathas of Zarathustra
+  [UNRESOLVED]   Zoroastrians <-> the "Gathas of Zarathustra
+  [UNRESOLVED]   the "Code of Hammurabi <-> the Babylonian Empire
+  [UNRESOLVED]   the Achaemenid Empire's <-> the Medo-Persian Empire
+  [UNRESOLVED]   the Akkadian Empire <-> the Akkadian Empire's
+  [UNRESOLVED]   the Akkadian Empire <-> the Fertile Crescent
+  [UNRESOLVED]   the Akkadian Empire's <-> the Assyrian Empire
+  [UNRESOLVED]   the Akkadian Empire's <-> the Babylonian Empire
+  [UNRESOLVED]   the Ancient Church of the East <-> the Assyrian Christian Church
+  [UNRESOLVED]   the Assyrian Christian Church <-> the Assyrian Genocide
+  [UNRESOLVED]   the Assyrian Church of the East Patriarchate <-> the Assyrian Empire's
+  [UNRESOLVED]   the Assyrian Empire <-> the Assyrian Empire's
+  [UNRESOLVED]   the Assyrian Empire <-> the Old Assyrian Empire
+  [UNRESOLVED]   the Assyrian Empire's <-> the Middle Assyrian Empire
+  [UNRESOLVED]   the Book of Daniel in the Bible <-> the Book of Daniel in the Hebrew Bible
+  [UNRESOLVED]   the Book of Daniel in the Bible <-> the Book of Esdras
+  [UNRESOLVED]   the Book of Daniel in the Hebrew Bible <-> the Book of Esdras 3
+  [UNRESOLVED]   the Book of Deuteronomy <-> the Book of Ezra/Nehemiah
+  [UNRESOLVED]   the Book of Deuteronomy <-> the Mosaic Law
+  [UNRESOLVED]   the Book of Deuteronomy <-> the Old Testament
+  [UNRESOLVED]   the Book of Esdras <-> the Book of Esdras 3
+  [UNRESOLVED]   the Book of Esdras 2 <-> the Book of Esdras 3
+  [UNRESOLVED]   the Book of Ezra/Nehemiah <-> the Hebrew Bible (Old Testament
+  [UNRESOLVED]   the Book of Ezra/Nehemiah <-> the Old Testament of the Christian Bible
+  [UNRESOLVED]   the Books of the Old Testament <-> the Old Testament of the Bible
+  [UNRESOLVED]   the Books of the Old Testament <-> the Old Testament of the Christian Bible
+  [UNRESOLVED]   the Christian Old Testament <-> the Old Testament of the Christian Bible
+  [UNRESOLVED]   the Eastern Mediterranean <-> the Levantine Basin
+  [UNRESOLVED]   the Ishtar Gate <-> the Temple of Ishtar
+  [UNRESOLVED]   the Jewish Kingdom of Judah <-> the Land of Israel
+  [UNRESOLVED]   the Jewish Rebellion <-> the Maccabean Revolt
+  [UNRESOLVED]   the Judean Torah <-> the Old Testament of the Bible
+  [UNRESOLVED]   the Old Testament <-> the Old Testament of the Bible
+  [UNRESOLVED]   the Old Testament of the Bible <-> the Old Testament of the Christian Bible
+  [UNRESOLVED]   the Punic Wars <-> the Third Punic War
+  [UNRESOLVED]   the Second Temple <-> the Second Temple era
+
+Entity changed  : True
+
+======================================================================
+FIXED-POINT ITERATION 2
+======================================================================
+
+--- Entity candidate generation ---
+Entity candidates: 288
+
+--- Entity verification ---
+  Verifying entity candidates 1-288 / 288
+Entity merges    : 11
+Entity unresolved: 87 (no parseable Final Answer; not merged)
+  [ENTITY MERGE] Antioch <-> the Seleucid Empire
+  [ENTITY MERGE] Babel <-> Babylonia
+  [ENTITY MERGE] Chaldean <-> Mesopotamian
+  [ENTITY MERGE] Eastern Mediterranean <-> Levant
+  [ENTITY MERGE] Hosea 13-14 <-> the Book of the Prophet Hosea describes Hosea
+  [ENTITY MERGE] Kingdom of Israel <-> the Southern Kingdom
+  [ENTITY MERGE] Levant <-> Western Asia
+  [ENTITY MERGE] Persia <-> Western Asia
+  [ENTITY MERGE] the Book of Daniel <-> the Book of Daniel in the Bible
+  [ENTITY MERGE] the Book of Esdras <-> the Book of Esdras 3
+  [ENTITY MERGE] the Eastern Mediterranean <-> the Levantine Basin
+  [UNRESOLVED]   Achaemenid <-> Assyrian Empire
+  [UNRESOLVED]   Achaemenid <-> Persians
+  [UNRESOLVED]   Achaemenid <-> the Assyrian Empire
+  [UNRESOLVED]   Achaemenid <-> the Medo-Persian Empire
+  [UNRESOLVED]   Achaemenid Empire: Established <-> Assyrian Empire
+  [UNRESOLVED]   Akhenaten <-> Pharaoh Akhenaten
+  [UNRESOLVED]   Anatolian <-> the Hittite Empire
+  [UNRESOLVED]   Arabian Peninsula <-> The Arabian Peninsula
+  [UNRESOLVED]   Arabian Peninsula <-> the Arabian Peninsula
+  [UNRESOLVED]   Aramaic <-> Armenian
+  [UNRESOLVED]   Assyrian <-> Assyrian Church
+  [UNRESOLVED]   Assyrian <-> the Assyrian Church of the East Patriarchate
+  [UNRESOLVED]   Assyrian Christian <-> the Assyrian Church of the East Patriarchate
+  [UNRESOLVED]   Assyrian Christian <-> the Chaldean Catholic Church
+  [UNRESOLVED]   Assyrian Christians <-> the Seleucid Empire
+  [UNRESOLVED]   Assyrian Empire <-> the Achaemenid Empire
+  [UNRESOLVED]   Assyrians <-> the Assyrian Church of the East Patriarchate
+  [UNRESOLVED]   Carthage <-> Phoenician
+  [UNRESOLVED]   Chaldean Catholic Church <-> the Assyrian Church of the East Patriarchate
+  [UNRESOLVED]   Chaldean Catholic Church <-> the Chaldean Catholic Church
+  [UNRESOLVED]   Chaldean Catholic Church <-> the Chaldean Orthodox Church
+  [UNRESOLVED]   Christian Assyrian <-> the Assyrian Christian Church
+  [UNRESOLVED]   Coptic <-> Coptic Orthodox
+  [UNRESOLVED]   Coptic Orthodox <-> Coptic Orthodox Church
+  [UNRESOLVED]   Eastern Mediterranean <-> the Eastern Mediterranean
+  [UNRESOLVED]   Eastern Mediterranean <-> the Levantine Basin
+  [UNRESOLVED]   Eastern Turkic <-> Kyrgyz
+  [UNRESOLVED]   Eastern Turkic <-> the Mongol Empire
+  [UNRESOLVED]   Egyptian <-> Nubia
+  [UNRESOLVED]   Egyptians <-> Sumerians
+  [UNRESOLVED]   Epic of Gilgamesh <-> The Epic of Gilgamesh
+  [UNRESOLVED]   Exodus 8:7 <-> the Ten Plagues
+  [UNRESOLVED]   Gathas <-> the "Gathas of Zarathustra
+  [UNRESOLVED]   Gilgamesh <-> The Epic of Gilgamesh
+  [UNRESOLVED]   Hittites <-> the Hittite Empire
+  [UNRESOLVED]   Hosea <-> Hosea 12-14
+  [UNRESOLVED]   Hosea <-> Hosea 13-14
+  [UNRESOLVED]   Hosea 12-14 <-> Hosea 13-14
+  [UNRESOLVED]   Hosea 12-14 <-> the Book of the Prophet Hosea
+  [UNRESOLVED]   Hosea 13-14 <-> the Book of Daniel in the Hebrew Bible
+  [UNRESOLVED]   Hosea 13-14 <-> the Book of the Prophet Hosea
+  [UNRESOLVED]   Iran <-> Western Asia
+  [UNRESOLVED]   Iran <-> the Medo-Persian Empire
+  [UNRESOLVED]   Iraq <-> Western Asia
+  [UNRESOLVED]   Ishtar <-> Ishtar Gate
+  [UNRESOLVED]   Ishtar Gate <-> the Ishtar Gate
+  [UNRESOLVED]   Ishtar Gate <-> the Temple of Ishtar
+  [UNRESOLVED]   King Ashurbanipal <-> King Nebuchadnezzar
+  [UNRESOLVED]   King Ashurbanipal <-> Song of Naram-Sin
+  [UNRESOLVED]   King Nebuchadnezzar <-> King Nebuchadnezzar II
+  [UNRESOLVED]   King Nebuchadnezzar <-> Nebuchadnezzar
+  [UNRESOLVED]   King Nebuchadnezzar II <-> Nebuchadnezzar II
+  [UNRESOLVED]   Kurdish <-> Kurds
+  [UNRESOLVED]   Levant <-> the Levantine Basin
+  [UNRESOLVED]   Mesopotamian River <-> Tigris River
+  [UNRESOLVED]   Nineveh <-> the Assyrian Empire's
+  [UNRESOLVED]   Nineveh <-> the Nineveh Governorate
+  [UNRESOLVED]   Parthian Empire <-> the Parthian Empire
+  [UNRESOLVED]   Parthian Empire <-> the Sassanid Empire
+  [UNRESOLVED]   Pergamon Mosaic Floor <-> the Pergamon Altar
+  [UNRESOLVED]   Persian <-> the Achaemenid Empire's
+  [UNRESOLVED]   Persian <-> the Medo-Persian Empire
+  [UNRESOLVED]   Persians <-> the Achaemenid Empire's
+  [UNRESOLVED]   Phoenician <-> Punic
+  [UNRESOLVED]   The Assyrian Empire's <-> the Chaldean Orthodox Church
+  [UNRESOLVED]   The Epic of Gilgamesh <-> the Epic of Gilgamesh
+  [UNRESOLVED]   Turkmen <-> the Seljuk Turks
+  [UNRESOLVED]   Western Asia <-> the Achaemenid Empire
+  [UNRESOLVED]   Western Asia <-> the Arabian Peninsula
+  [UNRESOLVED]   Western Asia <-> the Levantine Basin
+  [UNRESOLVED]   Zoroastrian <-> Zoroastrians
+  [UNRESOLVED]   Zoroastrianism <-> the "Gathas of Zarathustra
+  [UNRESOLVED]   Zoroastrians <-> the "Gathas of Zarathustra
+  [UNRESOLVED]   the "Code of Hammurabi <-> the Babylonian Empire
+  [UNRESOLVED]   the Achaemenid Empire's <-> the Medo-Persian Empire
+  [UNRESOLVED]   the Ancient Church of the East <-> the Assyrian Christian Church
+  [UNRESOLVED]   the Ancient Church of the East <-> the Assyrian Church of the East Patriarchate
+  [UNRESOLVED]   the Assyrian Church of the East Patriarchate <-> the Assyrian Empire's
+  [UNRESOLVED]   the Book of Daniel in the Bible <-> the Book of Daniel in the Hebrew Bible
+  [UNRESOLVED]   the Book of Daniel in the Bible <-> the Book of Esdras
+  [UNRESOLVED]   the Book of Daniel in the Hebrew Bible <-> the Book of Esdras 3
+  [UNRESOLVED]   the Book of Esdras 2 <-> the Book of Esdras 3
+  [UNRESOLVED]   the Book of Jonah describes Jonah's <-> the Book of Jonah emphasizes God's
+  [UNRESOLVED]   the Fertile Crescent <-> the Land of Israel
+  [UNRESOLVED]   the Ishtar Gate <-> the Temple of Ishtar
+  [UNRESOLVED]   the Jewish Rebellion <-> the Maccabean Revolt
+  [UNRESOLVED]   the Punic Wars <-> the Third Punic War
+
+Entity changed  : True
+
+======================================================================
+FIXED-POINT ITERATION 3
+======================================================================
+
+--- Entity candidate generation ---
+Entity candidates: 263
+
+--- Entity verification ---
+  Verifying entity candidates 1-263 / 263
+Entity merges    : 6
+Entity unresolved: 77 (no parseable Final Answer; not merged)
+  [ENTITY MERGE] Achaemenid <-> Persian
+  [ENTITY MERGE] Arabian Peninsula <-> the Arabian Peninsula
+  [ENTITY MERGE] Aramaic <-> Israelite
+  [ENTITY MERGE] Assyrian Christian <-> the Assyrian Church of the East Patriarchate
+  [ENTITY MERGE] Egypt <-> Egyptian
+  [ENTITY MERGE] Egypt <-> Western Asia
+  [UNRESOLVED]   Achaemenid <-> Assyrian Empire
+  [UNRESOLVED]   Achaemenid <-> Persians
+  [UNRESOLVED]   Achaemenid <-> the Assyrian Empire
+  [UNRESOLVED]   Achaemenid <-> the Medo-Persian Empire
+  [UNRESOLVED]   Achaemenid Empire: Established <-> Assyrian Empire
+  [UNRESOLVED]   Akhenaten <-> Pharaoh Akhenaten
+  [UNRESOLVED]   Anatolian <-> the Hittite Empire
+  [UNRESOLVED]   Arabian Peninsula <-> The Arabian Peninsula
+  [UNRESOLVED]   Aramaic <-> Armenian
+  [UNRESOLVED]   Armenian <-> the Arabian Peninsula
+  [UNRESOLVED]   Assyrian <-> Assyrian Church
+  [UNRESOLVED]   Assyrian <-> the Assyrian Church of the East Patriarchate
+  [UNRESOLVED]   Assyrian <-> the Chaldean Catholic Church
+  [UNRESOLVED]   Assyrian Christians <-> the Seleucid Empire
+  [UNRESOLVED]   Assyrian Empire <-> the Achaemenid Empire
+  [UNRESOLVED]   Assyrian Neo-Aramaic <-> the Assyrian Genocide
+  [UNRESOLVED]   Assyrians <-> the Assyrian Church of the East Patriarchate
+  [UNRESOLVED]   Chaldean Catholic Church <-> the Chaldean Catholic Church
+  [UNRESOLVED]   Chaldean Catholic Church <-> the Chaldean Orthodox Church
+  [UNRESOLVED]   Christian Assyrian <-> the Assyrian Christian Church
+  [UNRESOLVED]   Coptic <-> Coptic Orthodox
+  [UNRESOLVED]   Coptic Orthodox <-> Coptic Orthodox Church
+  [UNRESOLVED]   Eastern Mediterranean <-> the Levantine Basin
+  [UNRESOLVED]   Eastern Turkic <-> Kyrgyz
+  [UNRESOLVED]   Eastern Turkic <-> the Mongol Empire
+  [UNRESOLVED]   Egypt <-> the Levantine Basin
+  [UNRESOLVED]   Egyptian <-> Nubia
+  [UNRESOLVED]   Enuma Anu Enlil <-> the Temple of Ishtar
+  [UNRESOLVED]   Epic of Gilgamesh <-> The Epic of Gilgamesh
+  [UNRESOLVED]   Euphrates River <-> Tigris River
+  [UNRESOLVED]   Exodus 8:7 <-> the Ten Plagues
+  [UNRESOLVED]   Gathas <-> the "Gathas of Zarathustra
+  [UNRESOLVED]   Hosea <-> Hosea 13-14
+  [UNRESOLVED]   Hosea 12-14 <-> Hosea 13-14
+  [UNRESOLVED]   Hosea 12-14 <-> the Book of the Prophet Hosea
+  [UNRESOLVED]   Hosea 13-14 <-> the Book of Daniel in the Hebrew Bible
+  [UNRESOLVED]   Iran <-> the Medo-Persian Empire
+  [UNRESOLVED]   Ishtar <-> Ishtar Gate
+  [UNRESOLVED]   Ishtar Gate <-> the Ishtar Gate
+  [UNRESOLVED]   Istanbul <-> the Eastern Roman Empire
+  [UNRESOLVED]   King Ashurbanipal <-> King Nebuchadnezzar
+  [UNRESOLVED]   King Ashurbanipal <-> Song of Naram-Sin
+  [UNRESOLVED]   King Nebuchadnezzar <-> King Nebuchadnezzar II
+  [UNRESOLVED]   King Nebuchadnezzar <-> Nebuchadnezzar
+  [UNRESOLVED]   King Nebuchadnezzar II <-> Nebuchadnezzar II
+  [UNRESOLVED]   Kurdish <-> Kurds
+  [UNRESOLVED]   Levant <-> the Levantine Basin
+  [UNRESOLVED]   Mesopotamian River <-> Tigris River
+  [UNRESOLVED]   Nineveh <-> the Assyrian Empire's
+  [UNRESOLVED]   Nineveh <-> the Nineveh Governorate
+  [UNRESOLVED]   Parthian Empire <-> Persians
+  [UNRESOLVED]   Parthian Empire <-> the Parthian Empire
+  [UNRESOLVED]   Parthian Empire <-> the Sassanid Empire
+  [UNRESOLVED]   Persian <-> the Achaemenid Empire's
+  [UNRESOLVED]   Persian <-> the Medo-Persian Empire
+  [UNRESOLVED]   Persians <-> the Achaemenid Empire's
+  [UNRESOLVED]   Phoenician <-> Punic
+  [UNRESOLVED]   The Assyrian Empire's <-> the Chaldean Catholic Church
+  [UNRESOLVED]   The Assyrian Empire's <-> the Chaldean Orthodox Church
+  [UNRESOLVED]   The Epic of Gilgamesh <-> the Epic of Gilgamesh
+  [UNRESOLVED]   Turkmen <-> the Seljuk Turks
+  [UNRESOLVED]   Western Asia <-> the Arabian Peninsula
+  [UNRESOLVED]   Western Asia <-> the Levantine Basin
+  [UNRESOLVED]   Zoroastrian <-> Zoroastrians
+  [UNRESOLVED]   Zoroastrianism <-> the "Gathas of Zarathustra
+  [UNRESOLVED]   Zoroastrians <-> the "Gathas of Zarathustra
+  [UNRESOLVED]   the "Code of Hammurabi <-> the Babylonian Empire
+  [UNRESOLVED]   the Achaemenid Empire's <-> the Medo-Persian Empire
+  [UNRESOLVED]   the Ancient Church of the East <-> the Assyrian Christian Church
+  [UNRESOLVED]   the Assyrian Christian Church <-> the Assyrian Genocide
+  [UNRESOLVED]   the Assyrian Church of the East Patriarchate <-> the Assyrian Empire's
+  [UNRESOLVED]   the Book of Daniel in the Bible <-> the Book of Esdras
+  [UNRESOLVED]   the Book of Daniel in the Hebrew Bible <-> the Book of Esdras 3
+  [UNRESOLVED]   the Ishtar Gate <-> the Temple of Ishtar
+  [UNRESOLVED]   the Jewish Rebellion <-> the Maccabean Revolt
+  [UNRESOLVED]   the Punic Wars <-> the Third Punic War
+  [UNRESOLVED]   the Second Temple <-> the Second Temple era
+
+Entity changed  : True
+
+======================================================================
+FIXED-POINT ITERATION 4
+======================================================================
+
+--- Entity candidate generation ---
+Entity candidates: 236
+
+--- Entity verification ---
+  Verifying entity candidates 1-236 / 236
+Entity merges    : 0
+Entity unresolved: 70 (no parseable Final Answer; not merged)
+  [UNRESOLVED]   Achaemenid <-> Assyrian Empire
+  [UNRESOLVED]   Achaemenid <-> Persians
+  [UNRESOLVED]   Achaemenid <-> the Assyrian Empire
+  [UNRESOLVED]   Achaemenid <-> the Medo-Persian Empire
+  [UNRESOLVED]   Achaemenid Empire: Established <-> Assyrian Empire
+  [UNRESOLVED]   Akhenaten <-> Pharaoh Akhenaten
+  [UNRESOLVED]   Anatolian <-> the Hittite Empire
+  [UNRESOLVED]   Aramaic <-> Armenian
+  [UNRESOLVED]   Armenian <-> the Arabian Peninsula
+  [UNRESOLVED]   Assyrian <-> Assyrian Church
+  [UNRESOLVED]   Assyrian <-> the Chaldean Catholic Church
+  [UNRESOLVED]   Assyrian Christians <-> the Seleucid Empire
+  [UNRESOLVED]   Assyrian Empire <-> the Achaemenid Empire
+  [UNRESOLVED]   Assyrian Neo-Aramaic <-> the Assyrian Genocide
+  [UNRESOLVED]   Chaldean Catholic Church <-> the Chaldean Catholic Church
+  [UNRESOLVED]   Chaldean Catholic Church <-> the Chaldean Orthodox Church
+  [UNRESOLVED]   Coptic <-> Coptic Orthodox
+  [UNRESOLVED]   Coptic Orthodox <-> Coptic Orthodox Church
+  [UNRESOLVED]   Eastern Mediterranean <-> the Levantine Basin
+  [UNRESOLVED]   Eastern Turkic <-> Kyrgyz
+  [UNRESOLVED]   Eastern Turkic <-> the Mongol Empire
+  [UNRESOLVED]   Egypt <-> the Levantine Basin
+  [UNRESOLVED]   Egyptian <-> Nubia
+  [UNRESOLVED]   Enuma Anu Enlil <-> the Temple of Ishtar
+  [UNRESOLVED]   Epic of Gilgamesh <-> The Epic of Gilgamesh
+  [UNRESOLVED]   Euphrates River <-> Tigris River
+  [UNRESOLVED]   Exodus 8:7 <-> the Ten Plagues
+  [UNRESOLVED]   Gathas <-> the "Gathas of Zarathustra
+  [UNRESOLVED]   Hosea <-> Hosea 13-14
+  [UNRESOLVED]   Hosea 12-14 <-> Hosea 13-14
+  [UNRESOLVED]   Hosea 12-14 <-> the Book of the Prophet Hosea
+  [UNRESOLVED]   Hosea 13-14 <-> the Book of Daniel in the Hebrew Bible
+  [UNRESOLVED]   Iran <-> the Medo-Persian Empire
+  [UNRESOLVED]   Ishtar <-> Ishtar Gate
+  [UNRESOLVED]   Ishtar Gate <-> the Ishtar Gate
+  [UNRESOLVED]   Istanbul <-> the Eastern Roman Empire
+  [UNRESOLVED]   King Ashurbanipal <-> King Nebuchadnezzar
+  [UNRESOLVED]   King Ashurbanipal <-> Song of Naram-Sin
+  [UNRESOLVED]   King Nebuchadnezzar <-> King Nebuchadnezzar II
+  [UNRESOLVED]   King Nebuchadnezzar <-> Nebuchadnezzar
+  [UNRESOLVED]   King Nebuchadnezzar II <-> Nebuchadnezzar II
+  [UNRESOLVED]   Kurdish <-> Kurds
+  [UNRESOLVED]   Levant <-> the Levantine Basin
+  [UNRESOLVED]   Mesopotamian River <-> Tigris River
+  [UNRESOLVED]   Nineveh <-> the Assyrian Empire's
+  [UNRESOLVED]   Nineveh <-> the Nineveh Governorate
+  [UNRESOLVED]   Parthian Empire <-> Persians
+  [UNRESOLVED]   Parthian Empire <-> the Parthian Empire
+  [UNRESOLVED]   Parthian Empire <-> the Sassanid Empire
+  [UNRESOLVED]   Persian <-> the Medo-Persian Empire
+  [UNRESOLVED]   Persians <-> the Achaemenid Empire's
+  [UNRESOLVED]   Phoenician <-> Punic
+  [UNRESOLVED]   The Assyrian Empire's <-> the Chaldean Catholic Church
+  [UNRESOLVED]   The Assyrian Empire's <-> the Chaldean Orthodox Church
+  [UNRESOLVED]   The Epic of Gilgamesh <-> the Epic of Gilgamesh
+  [UNRESOLVED]   Turkmen <-> the Seljuk Turks
+  [UNRESOLVED]   Western Asia <-> the Arabian Peninsula
+  [UNRESOLVED]   Western Asia <-> the Levantine Basin
+  [UNRESOLVED]   Zoroastrian <-> Zoroastrians
+  [UNRESOLVED]   Zoroastrianism <-> the "Gathas of Zarathustra
+  [UNRESOLVED]   Zoroastrians <-> the "Gathas of Zarathustra
+  [UNRESOLVED]   the "Code of Hammurabi <-> the Babylonian Empire
+  [UNRESOLVED]   the Achaemenid Empire's <-> the Medo-Persian Empire
+  [UNRESOLVED]   the Assyrian Christian Church <-> the Assyrian Genocide
+  [UNRESOLVED]   the Book of Daniel in the Bible <-> the Book of Esdras
+  [UNRESOLVED]   the Book of Daniel in the Hebrew Bible <-> the Book of Esdras 3
+  [UNRESOLVED]   the Ishtar Gate <-> the Temple of Ishtar
+  [UNRESOLVED]   the Jewish Rebellion <-> the Maccabean Revolt
+  [UNRESOLVED]   the Punic Wars <-> the Third Punic War
+  [UNRESOLVED]   the Second Temple <-> the Second Temple era
+
+Entity changed  : False
+
+Fixed point reached.
+Canonicalization finished

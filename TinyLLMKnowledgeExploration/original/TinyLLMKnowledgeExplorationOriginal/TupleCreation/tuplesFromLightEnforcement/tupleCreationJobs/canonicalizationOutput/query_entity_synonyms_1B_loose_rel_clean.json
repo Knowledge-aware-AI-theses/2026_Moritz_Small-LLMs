@@ -1,0 +1,6270 @@
+{
+  "iterations": 4,
+  "entities": {
+    "\"The Iliad": [
+      "\"The Iliad"
+    ],
+    "1 Samuel": [
+      "1 Samuel"
+    ],
+    "Achaemenid": [
+      "Achaemenid",
+      "Achaemenid Dynasty",
+      "Achaemenid Empire",
+      "Achaemenid Empire (historical)",
+      "Achaemenid Persia",
+      "Achaemenid civilization",
+      "Achaemenid rule",
+      "Persia",
+      "Persian",
+      "Persian Empire",
+      "Persian Empire (historical)",
+      "Persian Empire of Cyrus the Great",
+      "Persian Empire under Cyrus the Great",
+      "Persian Kingdom"
+    ],
+    "Achaemenid Empire: Established": [
+      "Achaemenid",
+      "Achaemenid (ancient empire)",
+      "Achaemenid (ancient)",
+      "Achaemenid (historical)",
+      "Achaemenid Empire",
+      "Achaemenid Empire (ancient)",
+      "Achaemenid Empire: Established",
+      "Achaemenid civilization",
+      "Achaemenid dynasty",
+      "Achaemenid dynasty of Persia",
+      "Achaemenid rule",
+      "Achaemp",
+      "Persian Empire",
+      "Persian Empire (historical)",
+      "Persian Empire of Cyrus the Great",
+      "Persian Empire of the Medes and Persians",
+      "Persian Empire under Cyrus the Great",
+      "Persian Empire under Darius and Xerxes"
+    ],
+    "Aeneas": [
+      "Aeneas"
+    ],
+    "Aeneas the Poet": [
+      "Aeneas the Poet"
+    ],
+    "Aeneid": [
+      "Aeneid"
+    ],
+    "Aeschylus": [
+      "Aesch",
+      "Aeschyle",
+      "Aeschylus",
+      "Aeschylus of Athens",
+      "Aeschylus the Dramatist",
+      "Aeschylus the Elder",
+      "Aeschylus the Great",
+      "Aeschylus the Inventor of Tragedy",
+      "Aeschylus the Philosopher",
+      "Aeschylus the Poet",
+      "Aeschylus the Sophist",
+      "Aeschylus the philosopher-poet",
+      "Aeschylus the tragedian"
+    ],
+    "Afroasiatic": [
+      "AFA",
+      "AFAC",
+      "Afro-Asiatic",
+      "Afro-Asiatic languages",
+      "Afroasiatic",
+      "Afroasiatic languages",
+      "HAM",
+      "Hamito-Semitic languages",
+      "Hamito-Semitic languages branch",
+      "Hamito-Semitic languages family",
+      "Hamito-Semitic languages subfamily",
+      "Semitic",
+      "Semitic branch",
+      "Semitic languages",
+      "Semitic languages branch",
+      "Semitic languages family",
+      "Semitic languages family group",
+      "Semitic languages group",
+      "Semitic languages subfamily"
+    ],
+    "Akhenaten": [
+      "Akhenaten"
+    ],
+    "Akhetaten": [
+      "Akhetaten"
+    ],
+    "Akkadian": [
+      "Akk",
+      "Akkad",
+      "Akkadian",
+      "Akkadian alphabet",
+      "Akkadian language",
+      "Akkadian script",
+      "Akkadian writing system",
+      "Akkidean",
+      "Aku",
+      "Akuim",
+      "Akuimago"
+    ],
+    "Akkadians": [
+      "Akkadians"
+    ],
+    "Anatolia": [
+      "Anatolia",
+      "Anatolian Peninsula",
+      "Asia Minor",
+      "Cappadocia",
+      "Central Anatolia",
+      "East Turkey",
+      "Hatti Land",
+      "Lydian Country",
+      "Pontus",
+      "Turkey"
+    ],
+    "Anatolian": [
+      "Anatolian",
+      "Anatolian Peninsula",
+      "Anatolian civilization",
+      "Anatolian culture",
+      "Anatolian languages",
+      "Anatolian people",
+      "Anatolian tribes",
+      "Anatolians",
+      "Hittite civilization",
+      "Hittite culture",
+      "Hittite language",
+      "Hittites",
+      "Luwian language",
+      "Luwians",
+      "Luwians of Anatolia"
+    ],
+    "Antichrist": [
+      "A.C",
+      "AC",
+      "Antichrist",
+      "The Anti-Beast",
+      "The Anti-Christ",
+      "The Anti-Christ figure",
+      "The Anti-Christ of the End Times",
+      "The Anti-Christ of the Millennium",
+      "The Antichrist",
+      "The Antidragon",
+      "The Beast",
+      "The Devil's Christ",
+      "The Devil's figure",
+      "The False Christ",
+      "The False God",
+      "The False Messiah",
+      "The False Prophet",
+      "The False Prophet of Armageddon",
+      "The False Prophet of Doom",
+      "The False Prophet of the Antichrist",
+      "The False Prophet of the Beast",
+      "The False Prophet of the End",
+      "The False Prophet of the End Times"
+    ],
+    "Antioch": [
+      "Antioch"
+    ],
+    "Antiochus III": [
+      "ATG",
+      "ATVI",
+      "Antiochus III",
+      "Antiochus III the Great",
+      "Antiochus III, the Great",
+      "Antiochus III, the Great Conqueror",
+      "Antiochus III, the Great Hellenistic King",
+      "Antiochus III, the Great King",
+      "Antiochus III, the Great Seleucid King",
+      "Antiochus III, the Illustrious",
+      "Antiochus III, the Magnificent",
+      "Antiochus the Great",
+      "Antiochus the Great of Syria",
+      "Antiochus the Great of the Seleucid Empire"
+    ],
+    "Antiochus IV Epiphanes": [
+      "Antiochus IV Epiphanes"
+    ],
+    "Anu, Enlil, Enki": [
+      "Anu, Enlil, Enki"
+    ],
+    "Apocalypse": [
+      "Apocalypse"
+    ],
+    "Arab": [
+      "Arab"
+    ],
+    "Arabia": [
+      "ARAB",
+      "Arabia",
+      "Arabian",
+      "Arabian Empire",
+      "Arabian Federation",
+      "Arabian Kingdom",
+      "Arabian Peninsula",
+      "Arabian Republic",
+      "Arabian civilization",
+      "Arabian civilization area",
+      "Arabian civilization region",
+      "Arabian country",
+      "Arabian lands",
+      "Arabian nation",
+      "Arabian people",
+      "Arabian people group",
+      "Arabian region",
+      "Arabian society",
+      "Arabian tribes",
+      "Arabian tribesmen"
+    ],
+    "Arabian": [
+      "Arabian"
+    ],
+    "Arabian Peninsula": [
+      "Arabian Basin",
+      "Arabian Gulf",
+      "Arabian Highlands",
+      "Arabian Peninsula",
+      "Arabian Peninsula area",
+      "Arabian Peninsula region",
+      "Arabian Plate",
+      "Arabian Sea",
+      "Arabian archipelago",
+      "Arabian coast",
+      "Arabian desert",
+      "Arabian hinterland",
+      "Arabian mountains",
+      "Arabian plateau",
+      "Arabian region"
+    ],
+    "Arabs": [
+      "Arabs"
+    ],
+    "Aramaic": [
+      "A. Syr",
+      "A. language",
+      "A. or Ar",
+      "Ar",
+      "Aramaic",
+      "Aramaic language",
+      "Assyrian",
+      "Assyrian Neo-Aramaic",
+      "Babylonian",
+      "Chaldean",
+      "Christian",
+      "Hebrew",
+      "Jewish",
+      "Palmyrene",
+      "Syriac",
+      "Targum"
+    ],
+    "Armenia": [
+      "Armenia"
+    ],
+    "Armenian": [
+      "AR",
+      "ARF",
+      "ARN",
+      "Arman",
+      "Armenian",
+      "Armenian Republic",
+      "Armenian nation",
+      "Armenian nation state",
+      "Armenian people",
+      "Azer",
+      "Azeri",
+      "Hayastan",
+      "Hayastanis",
+      "Hayk",
+      "Haykaz",
+      "Republic of Armenia"
+    ],
+    "Armenians": [
+      "Armenians"
+    ],
+    "Ashurbanipal": [
+      "ASSR",
+      "Akkadian Empire",
+      "Akkadian King",
+      "Ashurbanipal",
+      "Ashurbanipal dynasty",
+      "Assur-bani-Pal",
+      "Assurbanipal",
+      "KIA",
+      "Kassia",
+      "King of Assyria",
+      "King of Babylon",
+      "King of Kassia",
+      "King of Nineveh",
+      "Old Assyrian Empire",
+      "Old Babylonian Empire",
+      "Sargon II",
+      "Sargon of Akkad",
+      "Sargon the Great",
+      "Sargon the Younger",
+      "Sargonic"
+    ],
+    "Assyria": [
+      "A.S",
+      "A.S.R.A",
+      "Achaemenid Assyria",
+      "Achaemenid Assyria (under Persian rule)",
+      "Akkadian Empire",
+      "Ancient Assyria",
+      "Ancient Near East",
+      "Assyria",
+      "Assyrian Empire",
+      "Assyrian Empire (historical)",
+      "Assyrian Kingdom",
+      "Assyrian civilization",
+      "Empire of Assyria",
+      "Mesopotamia",
+      "Neo-Assyria",
+      "Old Assyria",
+      "Old Assyrian Empire"
+    ],
+    "Assyrian": [
+      "A.S",
+      "ASSY",
+      "Akkadian people",
+      "Ancient Assyria",
+      "Ancient Near East",
+      "Assyrian",
+      "Assyrian Empire",
+      "Assyrian people",
+      "Assyrians",
+      "Babylonians",
+      "Chaldea",
+      "Chaldeans",
+      "Mesopotamia",
+      "Mesopotamian",
+      "Neo-Assyrian Empire",
+      "Sumerians"
+    ],
+    "Assyrian Christian": [
+      "ASSY",
+      "ASSYRIAN",
+      "Ancient Assyrian",
+      "Ancient Assyrian Christians",
+      "Ancient Assyrians",
+      "Assyrian Assyrian Christians",
+      "Assyrian Assyrian Church",
+      "Assyrian Assyrians",
+      "Assyrian Christian",
+      "Assyrian Christians",
+      "Assyrian Church of the East",
+      "Assyrian Church of the West",
+      "Assyrian Orthodox Church",
+      "Assyrian community",
+      "Assyrian diaspora",
+      "Assyrian nation",
+      "Assyrian nation state",
+      "Assyrian people",
+      "Assyrians",
+      "Chaldean people",
+      "Chaldeans",
+      "Mesopotamian Christians",
+      "Neo-Assyrian",
+      "Neo-Assyrians",
+      "Syriac people",
+      "Syriacs"
+    ],
+    "Assyrian Christians": [
+      "ASR",
+      "Assyrian",
+      "Assyrian Christians",
+      "Assyrian Church of the East",
+      "Assyrian Church of the Patriarch",
+      "Assyrian Church of the West",
+      "Assyrian nation",
+      "Assyrian nation state",
+      "Assyrian people",
+      "Assyrian people of Mesopotamia",
+      "Assyrians",
+      "Chaldean Christians",
+      "Chaldean people",
+      "Chaldeans",
+      "Nestorians"
+    ],
+    "Assyrian Church": [
+      "AEP",
+      "AOC",
+      "AOE",
+      "ASSY",
+      "Assyrian Apostolic Church",
+      "Assyrian Assyrian",
+      "Assyrian Assyrians",
+      "Assyrian Christian Church",
+      "Assyrian Christian Church of the East",
+      "Assyrian Church",
+      "Assyrian Church of the Assumption",
+      "Assyrian Church of the Assyrian People",
+      "Assyrian Church of the East",
+      "Assyrian Church of the East Patriarchate",
+      "Assyrian Church of the Holy Sepulchre",
+      "Assyrian Church of the Patriarch",
+      "Assyrian Church of the West",
+      "Assyrian diaspora",
+      "Assyrian nation",
+      "Assyrian people",
+      "Assyrians"
+    ],
+    "Assyrian Empire": [
+      "Achaemenid",
+      "Achaemenid Empire (historical)",
+      "Achaemenid Empire (historically)",
+      "Akkadian Empire",
+      "Assyria",
+      "Assyrian Empire",
+      "Assyrian Empire (short form)",
+      "Assyrian Kingdom",
+      "Assyrian Kingdom of Kings",
+      "Babylonian Empire (historical)",
+      "Babylonian Empire (historically)",
+      "Empire of Ashurbanalia",
+      "Empire of Ashurbanipal",
+      "Empire of Assyria",
+      "Empire of Hammurabi",
+      "Empire of Nebuchadnezzar",
+      "Empire of Sargon",
+      "Empire of Tiglath-Pileser III",
+      "Empire of the Amorites",
+      "Empire of the Chaldeans",
+      "Empire of the Great Kings",
+      "Empire of the Old Kingdom",
+      "Neo-Assyria",
+      "Neo-Assyrian Empire",
+      "OS",
+      "OSIA",
+      "Old Assyria",
+      "Old Assyrian Empire"
+    ],
+    "Assyrian Neo-Aramaic": [
+      "A/Sy",
+      "Aramaic",
+      "Aryan language",
+      "Assy",
+      "Assyrian",
+      "Assyrian Neo-Aramaic",
+      "Assyrian language",
+      "Assyrianism",
+      "Assyrians",
+      "NAA",
+      "Neo-Aramaic",
+      "Neo-Aramaic language",
+      "Neo-Assyrian",
+      "Neo-Assyrians",
+      "NeoArya",
+      "Syriac",
+      "Syriac language"
+    ],
+    "Assyrians": [
+      "ASY",
+      "Akkadians",
+      "Assyrian",
+      "Assyrian Christians",
+      "Assyrian nation",
+      "Assyrian people",
+      "Assyrians",
+      "Babylonians",
+      "Chaldeans",
+      "Mesopotamians",
+      "Sumerians"
+    ],
+    "BC": [
+      "BC"
+    ],
+    "Baal": [
+      "Baal"
+    ],
+    "Babel": [
+      "Babel"
+    ],
+    "Babylon": [
+      "Babylon"
+    ],
+    "Babylonia": [
+      "Akkadian Empire",
+      "Akkadian civilization",
+      "BAB",
+      "Babel",
+      "Babelia",
+      "Babelis",
+      "Babelon",
+      "Babil",
+      "Babilis",
+      "Babilnian",
+      "Bablyon",
+      "Babylon",
+      "Babylone",
+      "Babylonia",
+      "Babylonian Empire",
+      "Babylonian civilization",
+      "Babylonian culture",
+      "Babylontic",
+      "Chaldean Empire",
+      "Sumer",
+      "ancient Mesopotamia"
+    ],
+    "Babylonian": [
+      "Akkadian alphabet",
+      "Akkadian language",
+      "Akkadian language script",
+      "Akkadian mythology",
+      "Akkadian script",
+      "BAB",
+      "Babylonian",
+      "Babylonian cuneiform",
+      "Babylonian language",
+      "Babylonian mythology",
+      "Babylonian script",
+      "Mesopotamian mythology",
+      "Old Babylonian",
+      "Sumerian language",
+      "cuneiform script"
+    ],
+    "Babylonians": [
+      "Babylonians"
+    ],
+    "Baghdad": [
+      "BABAGHAD",
+      "BAG",
+      "Bagdad",
+      "Baghdad",
+      "[Online Etymology Dictionary entry for Baghdad](https://www.etymonline.com/word/baghdad)"
+    ],
+    "Belshazzar": [
+      "Belshazzar"
+    ],
+    "Bible": [
+      "Bible"
+    ],
+    "Caesar": [
+      "Caesar"
+    ],
+    "Canaanites": [
+      "Canaanites"
+    ],
+    "Carthage": [
+      "Carthage"
+    ],
+    "Carthaginian": [
+      "Carthaginian"
+    ],
+    "Chaldean": [
+      "Chaldean"
+    ],
+    "Chaldean Catholic Church": [
+      "ACC",
+      "AOE",
+      "Assyrian",
+      "Assyrian Christian Church",
+      "Assyrian Church",
+      "Assyrian Church of the East",
+      "Assyrian Church of the Highlands and Lowlands",
+      "Chaldean",
+      "Chaldean Catholic Church",
+      "Chaldean Church",
+      "Malabar",
+      "Malabar Church",
+      "Syriac Orthodox Church"
+    ],
+    "Chaldeans": [
+      "Chaldeans"
+    ],
+    "Chapter): God's": [
+      "BFTJ (for \"The",
+      "BOL (for \"The Book of God's Word\")",
+      "Book of Revelation",
+      "Chapter): God's",
+      "GTR (for \"The Great Book\")",
+      "LJ (for \"The Last Judgment\")",
+      "Rev. (for \"Revelation\")",
+      "RoC (for \"The Revelation of St. John\")",
+      "The Apocalypse",
+      "The Apocalypse of St. John",
+      "The Book of Fate",
+      "The Book of Final Judgment",
+      "The Book of Final Punishment",
+      "The Book of Final Redemption",
+      "The Book of Final Rest",
+      "The Book of Final Resting Place",
+      "The Book of God's Plan",
+      "The Book of God's Word",
+      "The Book of Life",
+      "The Book of Revelation",
+      "The Book of Truth",
+      "The Book of the Last Things",
+      "The Great Book",
+      "The Last Judgment",
+      "The Revelation of St. John"
+    ],
+    "Christian Assyrian": [
+      "Assyrian",
+      "Assyrian Assyrian",
+      "Assyrian Assyrian Church",
+      "Assyrian Christian",
+      "Assyrian Christians",
+      "Assyrian Church of the East",
+      "Assyrian Church of the West",
+      "Assyrian nation",
+      "Assyrian people",
+      "Assyrians",
+      "Assyrians of the East",
+      "CAE",
+      "Chaldean Christians",
+      "Chaldeans",
+      "Chaldo-Assyrian people",
+      "Christian Assyrian",
+      "Christian Assyrians",
+      "Syriac people"
+    ],
+    "Christianity": [
+      "Christianity"
+    ],
+    "Conquest": [
+      "Conquest"
+    ],
+    "Coptic": [
+      "Copt",
+      "Coptic",
+      "Coptic Christianity",
+      "Coptic Christians",
+      "Coptic Church",
+      "Coptic religion",
+      "Copticism",
+      "Coptics",
+      "Egyptian Christian faith",
+      "Egyptian Christianity",
+      "Egyptian Christians"
+    ],
+    "Coptic Orthodox": [
+      "COPT",
+      "Coptic Christianity",
+      "Coptic Christians",
+      "Coptic Church",
+      "Coptic Orthodox",
+      "Coptic studies",
+      "Copticism",
+      "Coptics",
+      "Coptology",
+      "Egyptian Christianity",
+      "Egyptian Christians",
+      "Egyptian Orthodox",
+      "Egyptian Orthodox Church"
+    ],
+    "Coptic Orthodox Church": [
+      "Alexandrian Orthodox",
+      "COPE",
+      "Coptic",
+      "Coptic Catholic",
+      "Coptic Christianity",
+      "Coptic Church",
+      "Coptic Orthodox",
+      "Coptic Orthodox Church",
+      "Coptic Orthodox Church of Alexandria",
+      "Coptic Orthodox Church of St. Mark the Apostle",
+      "Coptic Orthodox Church of the Holy See",
+      "Coptic Orthodox Church of the Incarnation",
+      "Coptic Orthodox Church of the Pope and Council",
+      "Coptic Orthodox Patriarchate",
+      "Coptic Orthodox Synod",
+      "Coptic religion",
+      "Egyptian Christianity",
+      "Egyptian Orthodox",
+      "Egyptian Orthodox Church"
+    ],
+    "Ctesiphon": [
+      "Ctesiphon"
+    ],
+    "Cultural and Historical Significance": [
+      "Cultural and Historical Significance"
+    ],
+    "Cypriot": [
+      "Cypriot"
+    ],
+    "Cyropaedia": [
+      "Cyropaedia"
+    ],
+    "Cyrus": [
+      "Cyrus"
+    ],
+    "Cyrus the Great": [
+      "CK",
+      "Cx",
+      "Cyrus the Elder",
+      "Cyrus the Elder of Persia",
+      "Cyrus the Great",
+      "Cyrus the Great of Anshan",
+      "Cyrus the Great of Babylon",
+      "Cyrus the Great of Lydia",
+      "Cyrus the Great of Persia",
+      "K.C",
+      "King Croesus of Lydia",
+      "King Cyrus",
+      "King Cyrus of Anshan",
+      "King Cyrus of Babylon",
+      "King Cyrus of Lydia",
+      "King Cyrus of Media",
+      "King Cyrus of Persia",
+      "King Cyrus of Persia (Old Persian: Khshayarsha)",
+      "King Cyrus the Great",
+      "King Cyrus the Great of Anshan",
+      "King Cyrus the Great of Babylon",
+      "King Cyrus the Great of Media",
+      "King Cyrus the Great of Persia"
+    ],
+    "Dagon": [
+      "Dagon"
+    ],
+    "Daniel 9:24-27": [
+      "Dan 69",
+      "Dan 70",
+      "Dan 9",
+      "Daniel 69:24-27",
+      "Daniel 70 Weeks",
+      "Daniel 9",
+      "Daniel 9:24-27",
+      "The 70 Weeks prophecy",
+      "The 70-year prophecy",
+      "The 70th Week of Daniel",
+      "The Abomination of Desolation",
+      "The End of the World",
+      "The Final Judgment",
+      "The Great Tribulation",
+      "The Messianic Age",
+      "The Messianic Period",
+      "The Millennium",
+      "The Second Coming of Christ",
+      "The Time of the End",
+      "The Tribulation Period",
+      "The anointed one's period of trouble",
+      "The end times",
+      "The final judgment period",
+      "The final tribulation period"
+    ],
+    "Deuteronomy": [
+      "Deuteronomy"
+    ],
+    "Diodorus Siculus": [
+      "Diodorus Siculus"
+    ],
+    "East": [
+      "East"
+    ],
+    "Eastern": [
+      "Eastern"
+    ],
+    "Eastern Africa": [
+      "East Africa",
+      "East Africa region",
+      "East African countries",
+      "East African countries and territories",
+      "East African nations",
+      "East African nations and territories",
+      "East African region",
+      "East African region countries",
+      "East African region countries and territories",
+      "Eastern Africa"
+    ],
+    "Eastern Christian": [
+      "Eastern Christian"
+    ],
+    "Eastern Mediterranean": [
+      "Aegean Sea",
+      "Aegean Sea region",
+      "Eastern Anatolia",
+      "Eastern Balkans",
+      "Eastern Europe",
+      "Eastern Europe region",
+      "Eastern Mediterranean",
+      "Eastern Mediterranean Basin",
+      "Eastern Mediterranean Sea",
+      "Eastern Mediterranean region",
+      "Levant",
+      "Levantine Sea",
+      "Levantine Sea region",
+      "Mediterranean Sea",
+      "Mediterranean Sea region"
+    ],
+    "Eastern Orthodoxy": [
+      "EO",
+      "Eastern Orthodox",
+      "Eastern Orthodox Christianity",
+      "Eastern Orthodox Church",
+      "Eastern Orthodox Church of Constantinople",
+      "Eastern Orthodox Synod",
+      "Eastern Orthodox faith",
+      "Eastern Orthodox tradition",
+      "Eastern Orthodox traditionism",
+      "Eastern Orthodoxy",
+      "OCA",
+      "OET",
+      "Oriental Orthodoxy",
+      "Orthodox Christianity",
+      "Orthodox Church",
+      "Orthodox Church in America (OCA)",
+      "Orthodox Church of Russia (OCI)",
+      "Orthodox Church of the East"
+    ],
+    "Eastern Turkic": [
+      "Azeri",
+      "Azeri language",
+      "Bashkir",
+      "Bashkir language",
+      "Chuvash language",
+      "East Turkic languages",
+      "Eastern Turkic",
+      "Eastern Turkic languages",
+      "Kazakh",
+      "Kazakh language",
+      "Kyrgyz",
+      "Kyrgyz language",
+      "Tatar",
+      "Tatar language",
+      "Tuvan",
+      "Tuvan language",
+      "Uyghur",
+      "Uyghur language"
+    ],
+    "Ebers Papyrus": [
+      "Ebers Papyrus"
+    ],
+    "Edom": [
+      "Edom"
+    ],
+    "Egypt": [
+      "Africa",
+      "Ancient Egypt",
+      "Ancient Egyptology",
+      "Arab Republic of Egypt",
+      "Coptos",
+      "EGY",
+      "Eg. (short for Egypt)",
+      "Egyp",
+      "Egypt",
+      "Egyptian civilization",
+      "Egyptology",
+      "Memphis",
+      "Memphis-Misraim",
+      "Memphis-Nubia",
+      "Middle East",
+      "Nile Basin",
+      "Nile Delta",
+      "Nile River",
+      "Nubia",
+      "Pharaonic Egypt",
+      "Thebes"
+    ],
+    "Egyptian": [
+      "African civilization",
+      "African countries",
+      "Arab world",
+      "EGY",
+      "Egyp",
+      "Egypt",
+      "Egyptian",
+      "Egyptian civilization",
+      "Middle East",
+      "Middle Eastern countries",
+      "Nile River",
+      "Nile civilization",
+      "Nile region",
+      "Nile valley",
+      "North Africa",
+      "North African countries",
+      "Nubia",
+      "Pharaonic Egypt",
+      "Sudan",
+      "ancient Egypt",
+      "ancient civilization",
+      "historical Egypt",
+      "prehistoric Egypt",
+      "the Nile"
+    ],
+    "Egyptians": [
+      "Ancient Egypt",
+      "Eg",
+      "Egpyt",
+      "Egy",
+      "Egyp",
+      "Egypians",
+      "Egypit",
+      "Egypitans",
+      "Egypt",
+      "Egyptians",
+      "Egzytanis",
+      "ancient Egyptians",
+      "ancient civilization",
+      "hieroglyphics",
+      "pharaohs",
+      "prehistoric Egyptians",
+      "pyramid builders",
+      "pyramid builders of ancient Egypt"
+    ],
+    "Enki": [
+      "Enki"
+    ],
+    "Enlil": [
+      "Anu",
+      "Bel",
+      "Bel Enlil",
+      "EL",
+      "Enki",
+      "Enlil",
+      "Enlil god",
+      "Enlil god of thunder and storm",
+      "Ninurta"
+    ],
+    "Enuma Anu Enlil": [
+      "Adapa",
+      "Adapa Legend",
+      "Adapa Myth",
+      "Adapa Tablet",
+      "Enlil's Tablet",
+      "Enuma Anu Enlil",
+      "Enuma Elish",
+      "Enuma Elish Myth",
+      "Enuma Elish Tablet",
+      "Enuma Elish Text",
+      "EnumaElish",
+      "Eshn",
+      "Eshnunna",
+      "Eshnunna Creation Story",
+      "Eshnunna Legend",
+      "Eshnunna Myth",
+      "Eshnunna Tablets",
+      "Eshnunna Text"
+    ],
+    "Enuma Elish": [
+      "Enuma Elish"
+    ],
+    "Ephesus": [
+      "Ephesus"
+    ],
+    "Epic of Aeneas": [
+      "Epic of Aeneas"
+    ],
+    "Epic of Gilgamesh": [
+      "Egip. Epic of Gilgamesh",
+      "Egyp. Epic of Gilgamesh",
+      "Epic of Gilgamesh",
+      "Gilgamesh Epic",
+      "The Babylonian Epic of Gilgamesh",
+      "The Babylonian Tale",
+      "The Epic of Ancient Mesopotamia",
+      "The Epic of Gilgamesh",
+      "The Epic of the Gods",
+      "The Epic of the Hero King",
+      "The Epic of the King of Uruk"
+    ],
+    "Etemenanki": [
+      "Etemenanki"
+    ],
+    "Ethiopia": [
+      "Abyssinia",
+      "Abyssinian",
+      "Abyssinian Empire",
+      "Abyssinian Republic",
+      "Abyssinian kingdom",
+      "ETH",
+      "Ethiopia",
+      "Etiopia",
+      "Etiopie",
+      "Ge'ez language country",
+      "Ge'ez-speaking country",
+      "Ge'ez-speaking nation",
+      "Horn of Africa",
+      "Horn of Africa nation",
+      "Kingdom of Ethiopia",
+      "Red Sea",
+      "Red Sea Republic",
+      "Red Sea nation"
+    ],
+    "Euphrates": [
+      "Euphrates"
+    ],
+    "Euphrates River": [
+      "Aral Sea",
+      "Euphrat",
+      "Euphrates River",
+      "Fertile Crescent",
+      "Fertile Crescent River",
+      "Mesopotamian River System",
+      "Persian Gulf",
+      "Shara al-Jazira",
+      "Shat al-Arab",
+      "Shatt al-Arab",
+      "T.E.R",
+      "Tigris River",
+      "Tigris-Euphrates River System",
+      "Zab",
+      "Zab River"
+    ],
+    "Euripides": [
+      "Euripides"
+    ],
+    "Eve": [
+      "Eve"
+    ],
+    "Exodus": [
+      "Exodus"
+    ],
+    "Exodus 8:7": [
+      "Ex 10:1",
+      "Ex 10:22",
+      "Ex 12:40",
+      "Ex 7:12",
+      "Ex 7:7",
+      "Ex 8:7",
+      "Exodus 7:7",
+      "Exodus 8:7",
+      "The Great Plagues",
+      "The Plague of Boils",
+      "The Plague of Flies",
+      "The Plague of Frogs",
+      "The Plague of Lice",
+      "The Plague of Pestilence",
+      "The Plagues of Egypt",
+      "The Ten Plagues"
+    ],
+    "Exodus 9:3": [
+      "Exodus 9:3"
+    ],
+    "Ezekiel": [
+      "Ezekiel"
+    ],
+    "Ezra": [
+      "Ezra"
+    ],
+    "Galatia": [
+      "Galatia"
+    ],
+    "Galatian": [
+      "Galatian"
+    ],
+    "Galatians": [
+      "Galatians"
+    ],
+    "Gathas": [
+      "Gathas"
+    ],
+    "Genesis": [
+      "Genesis"
+    ],
+    "Genesis 1-6": [
+      "Genesis 1-6"
+    ],
+    "Gilgamesh": [
+      "Akkadian epic of Gilgamesh",
+      "Akkadian mythology",
+      "Epic of Gilgamesh",
+      "Eridanus",
+      "GIL",
+      "Gilgamesh",
+      "Gilgamesh epic",
+      "Sumerian epic of Gilgamesh",
+      "Sumerian mythology",
+      "The Epic of Gilgamesh"
+    ],
+    "God": [
+      "God"
+    ],
+    "Great Ancient Nations": [
+      "Ancient Civilizations",
+      "Ancient Civilizations of the World",
+      "Ancient Empires",
+      "Ancient Great Civilizations",
+      "Ancient Great Nations",
+      "Ancient Great Powers",
+      "Ancient Great Societies",
+      "Ancient Powers",
+      "Great Ancient Nations",
+      "Historical Great Powers"
+    ],
+    "Greek": [
+      "Greek"
+    ],
+    "Habakkuk": [
+      "Habakkuk"
+    ],
+    "Hadad": [
+      "Hadad"
+    ],
+    "Haggai": [
+      "Haggai"
+    ],
+    "Haggai, Zechariah": [
+      "Hag",
+      "Haggai",
+      "Haggai the Prophet",
+      "Haggai, Zechariah",
+      "Zech",
+      "Zechariah",
+      "Zechariah the Prophet"
+    ],
+    "Hammurabi": [
+      "Hammurabi"
+    ],
+    "Hanging Gardens": [
+      "Hanging Gardens"
+    ],
+    "Hannibal": [
+      "Hannibal"
+    ],
+    "Hattusas": [
+      "Hattusas"
+    ],
+    "Hattusas Bull Gate": [
+      "Hattusas Bull Gate"
+    ],
+    "Hebrew": [
+      "Biblical language",
+      "Hebrew",
+      "Hebrew alphabet",
+      "Hebrew language",
+      "Hebrew language script",
+      "Hebrew script",
+      "Hebrew tongue",
+      "Jewish language",
+      "Old Testament",
+      "Old Testament language",
+      "Semitic language",
+      "Tanakh",
+      "heb"
+    ],
+    "Heinrich Schliemann": [
+      "H. Schliemann",
+      "H.S",
+      "H.Schliemann",
+      "HS",
+      "Heinrich Schliemann",
+      "Schliemann"
+    ],
+    "Herodotus": [
+      "Herodotus"
+    ],
+    "Hittite": [
+      "Hittite"
+    ],
+    "Hittite Laws": [
+      "Hittite Laws"
+    ],
+    "Hittites": [
+      "Hittites"
+    ],
+    "Horus": [
+      "Horus"
+    ],
+    "Hosea": [
+      "Hosea"
+    ],
+    "Hosea 12-14": [
+      "Hos",
+      "Hosea",
+      "Hosea 12-14",
+      "Hosea the Apostle",
+      "Hosea the Apostle of God",
+      "Hosea the Book of",
+      "Hosea the Deuterocanonical Book",
+      "Hosea the Evangelist",
+      "Hosea the First Book of the Prophets",
+      "Hosea the Historical Books",
+      "Hosea the Historical Prophets",
+      "Hosea the Lord's Messenger",
+      "Hosea the Minor Prophets",
+      "Hosea the Old Testament",
+      "Hosea the Old Testament Apocrypha",
+      "Hosea the Old Testament Minor Prophets",
+      "Hosea the Pentateuch",
+      "Hosea the Prophet",
+      "Hosea the Prophet of Israel",
+      "Hosea the Prophet of YHWH",
+      "Hosea the Prophetess",
+      "Hosea the Seer"
+    ],
+    "Hosea 13-14": [
+      "HOS",
+      "Hosea",
+      "Hosea 13-14",
+      "Hosea the Apostle",
+      "Hosea the Apostle of God",
+      "Hosea the Evangelist",
+      "Hosea the Lord's Messenger",
+      "Hosea the Prophet",
+      "Hosea the Prophet of Israel",
+      "Hosea the Prophet of YHWH",
+      "Hosea the Prophetess",
+      "Hosea the Seer",
+      "prophetic books of the Old Testament",
+      "the book of Hosea",
+      "the book of Hosea in the Old Testament",
+      "the prophet Hosea's writings"
+    ],
+    "Hosea 14:2-3": [
+      "H14",
+      "Hosea 14:1-3",
+      "Hosea 14:13",
+      "Hosea 14:13-14",
+      "Hosea 14:14",
+      "Hosea 14:16",
+      "Hosea 14:16-18",
+      "Hosea 14:17",
+      "Hosea 14:18",
+      "Hosea 14:2-3",
+      "Hosea 14:20",
+      "Hosea 14:20-22",
+      "Hosea 14:22",
+      "Hosea 14:23",
+      "Hosea 14:24"
+    ],
+    "Hosea 1:1-2": [
+      "HOS 1:1-2",
+      "Hosea 1",
+      "Hosea 1:1",
+      "Hosea 1:1-2",
+      "Hosea 1:1-2a",
+      "Hosea 1:1-2b",
+      "Hosea 1:1-2c",
+      "Hosea 1:1-2d",
+      "Hosea 1:1-2e",
+      "Hosea 1:1-2f",
+      "Hosea 1:1-2g"
+    ],
+    "Hosea 2:20-23": [
+      "Hosea 2:20-23"
+    ],
+    "Hosea 3:1-6": [
+      "Hosea 11:1 (in standalone)",
+      "Hosea 11:1-6",
+      "Hosea 3",
+      "Hosea 3:1-6",
+      "Hosea 3:1-6 (in standalone)"
+    ],
+    "Iliad": [
+      "Iliad"
+    ],
+    "Inanna": [
+      "Inanna"
+    ],
+    "Iran": [
+      "Azerbijan",
+      "Fars",
+      "Farsistan",
+      "IR",
+      "IRI",
+      "IRI Republic",
+      "Iran",
+      "Islamic Republic of Iran",
+      "Khuzestan",
+      "Persia",
+      "Persia (historically)",
+      "Persian Empire",
+      "Persian Republic"
+    ],
+    "Iraq": [
+      "Ancient Iraq",
+      "Fertile Crescent",
+      "IRAQI",
+      "IRI",
+      "IRR",
+      "IYR",
+      "Irak",
+      "Iraq",
+      "Mesopotamia",
+      "Mesopotamia region",
+      "Middle East"
+    ],
+    "Iraqi": [
+      "Arab Republic of Iraq",
+      "Fertile Crescent",
+      "IRI",
+      "Iraq",
+      "Iraqi",
+      "Iraqia",
+      "Mesopotamia",
+      "Middle East",
+      "Republic of Iraq"
+    ],
+    "Isaiah": [
+      "Greek name: Isisai (Ἰσισαίης)",
+      "Hebrew name: Isha (ישהו)",
+      "Isa",
+      "Isaiah",
+      "Latin name: Isisaeus (Ἰσισαεῖος)",
+      "Old Testament name: Isaiah (ישעיהו)"
+    ],
+    "Ishtar": [
+      "Ishtar"
+    ],
+    "Ishtar Gate": [
+      "Eshnunna Gate",
+      "Eshnunna Gate and its associated structures",
+      "Eshnunna Threshold",
+      "HPL",
+      "HPL Gate",
+      "Inanna",
+      "Inanna Gate",
+      "Ishtar",
+      "Ishtar Bull Colonnade",
+      "Ishtar Bull Figure",
+      "Ishtar Bull Gate",
+      "Ishtar Bull Head",
+      "Ishtar Bull Relief",
+      "Ishtar Bull Sculptural Group",
+      "Ishtar Bull Sculpture",
+      "Ishtar Bull Statuette",
+      "Ishtar Gate",
+      "Ishtar Gate and its associated structures",
+      "Ishtar Passage",
+      "Ishtar Portico",
+      "Ishtar Sanctuary",
+      "Ishtar Threshold",
+      "Ishtar Tunnel"
+    ],
+    "Isis": [
+      "AQI",
+      "Al-Nusra",
+      "Al-Nusra Front",
+      "Al-Qaeda in Iraq (AQI)",
+      "Boko Haram",
+      "Daesh",
+      "Group of criminals",
+      "Group of extremists",
+      "Group of fanatics",
+      "Group of insurgents",
+      "Group of killers",
+      "Group of rebels",
+      "Group of terrorists",
+      "IS",
+      "Isis",
+      "Islamic State",
+      "Mujahideen",
+      "Mujahideen fighters",
+      "Mujahidin",
+      "Terrorist group",
+      "Violent extremist group",
+      "criminal group",
+      "criminal organization",
+      "extremist group",
+      "insurgent group",
+      "militant group",
+      "terrorist organization"
+    ],
+    "Israel": [
+      "Hebrews",
+      "Hebrews of the Bible",
+      "Historical: Ancient Israelites, Judeans",
+      "Historical: Israelites, Hebrews",
+      "ISR",
+      "IZ",
+      "Israel",
+      "Israelians",
+      "Israelis",
+      "Israelites",
+      "Israelites of the New Testament",
+      "Jewish people",
+      "Jews",
+      "Jews by nationality",
+      "Judeans",
+      "Judeans of the Old Testament",
+      "Modern: Jewish people, Israeli citizens",
+      "Modern: Jews, Israeli citizens",
+      "Semites",
+      "Zionists"
+    ],
+    "Israelite": [
+      "Hebrew",
+      "Hebrew people",
+      "Hebrews",
+      "IRE",
+      "IRL",
+      "IZ",
+      "Israel",
+      "Israelians",
+      "Israelite",
+      "Israelites",
+      "J",
+      "Judahites",
+      "Judeans",
+      "Semites"
+    ],
+    "Israelites": [
+      "Hebrews",
+      "Hebrews (plural)",
+      "Hebrews (proper noun)",
+      "IIs",
+      "IJs",
+      "IZ",
+      "Israel",
+      "Israelians",
+      "Israelians (proper noun)",
+      "Israelites",
+      "Israelites (plural)",
+      "Israelites (proper noun)",
+      "Israelites (proper noun, singular)",
+      "Judahites",
+      "Judahites (proper noun)",
+      "Judeans",
+      "Judeans (proper noun)",
+      "Semites"
+    ],
+    "Istanbul": [
+      "Byz",
+      "Byzantium",
+      "Byzantium (city)",
+      "Byzantium (historical city)",
+      "Constantinople",
+      "Constantinopolis",
+      "ICN",
+      "Istanbul",
+      "Roman name: Constantinopolis",
+      "Romanya",
+      "TR",
+      "historical name: Byzantium",
+      "modern name: Istanbul"
+    ],
+    "Jehoiachin": [
+      "Jehoiachin"
+    ],
+    "Jehoiakim": [
+      "J. or Jekahim",
+      "Jehoahaz",
+      "Jehoash",
+      "Jehoi",
+      "Jehoiachim",
+      "Jehoiakim",
+      "Jehoichim",
+      "Yehoahaz",
+      "Yehoiakim",
+      "Yehoiakim of Israel",
+      "Yehoiakim of Judah",
+      "Yehoiakim the Conqueror",
+      "Yehoiakim the Defeated",
+      "Yehoiakim the King",
+      "Yehoiakim the Prophet",
+      "Yehoiakim the Rebel",
+      "Yehoiakim the Tyrant"
+    ],
+    "Jehu": [
+      "Jehu"
+    ],
+    "Jeremiah": [
+      "Jeremiah"
+    ],
+    "Jericho": [
+      "Jericho"
+    ],
+    "Jerusalem": [
+      "Capital of Israel",
+      "City of David",
+      "City of Light",
+      "City of Peace",
+      "City of the Dead",
+      "City of the Messiah",
+      "City of the Patriarchs",
+      "City of the Prophets",
+      "City of the Sun",
+      "Holy City",
+      "Holy Land",
+      "Jerusalem",
+      "Jerusalem Bible",
+      "Old City",
+      "Old Jerusalem",
+      "Zion"
+    ],
+    "Jesus": [
+      "Jesus"
+    ],
+    "Jezebel": [
+      "Jezebel"
+    ],
+    "Jonah": [
+      "Jonah"
+    ],
+    "Judaism": [
+      "Judaism"
+    ],
+    "Judea": [
+      "Historical: Judea, Judaea",
+      "JU",
+      "Judaea",
+      "Judea",
+      "Modern: Yehuda, Yeshua, Yeshiva, Yiddish",
+      "Y",
+      "Yehuda",
+      "Yeshiva",
+      "Yeshivah",
+      "Yeshua",
+      "Yiddish"
+    ],
+    "Judean": [
+      "Judean"
+    ],
+    "Justinian": [
+      "Byzantine Emperor Justinian I",
+      "Byzantine emperor",
+      "Justinian",
+      "Justinian I",
+      "Justinian the Great",
+      "Justinian's conquests",
+      "Justinian's empire",
+      "Justinian's reign",
+      "Justinianic",
+      "Justinianic dynasty",
+      "Justinianic period",
+      "Justinianic rule",
+      "Justinianic rule period",
+      "Justinianic ruler",
+      "Roman emperor"
+    ],
+    "Khan el-Khalili": [
+      "K. el-Khalili",
+      "K. el-Khalili (alternative abbreviation)",
+      "Khan el-Khalili",
+      "Khan el-Khalili (alternative name)",
+      "Khane el-Khalili",
+      "Khane el-Khalili (alternative name)"
+    ],
+    "King Ashurbanipal": [
+      "ASR",
+      "Akkadian King",
+      "Akkadian King List",
+      "Ashurbanipal",
+      "Ashurbanipal dynasty",
+      "Assur-bani-Pal",
+      "Assurbanipal",
+      "King Ashurbanipal",
+      "King of Assyria",
+      "King of Babylon",
+      "King of Kassia",
+      "King of Nineveh",
+      "OSK",
+      "OSN",
+      "Old Assyrian King",
+      "Old Babylonian King",
+      "Sargon II",
+      "Sargon of Akkad",
+      "Sargon the Elder",
+      "Sargon the Great",
+      "Sargonic Period"
+    ],
+    "King Jezebel": [
+      "King Jezebel"
+    ],
+    "King Nabonidus": [
+      "King Nabonidus"
+    ],
+    "King Nebuchadnezzar": [
+      "B.N",
+      "B.N. King",
+      "B.N. Neb",
+      "B.N. Nebuchadnezzar",
+      "B.N.D",
+      "Belshazzar",
+      "Belshazzar the Accursed",
+      "Belshazzar the Babylonian",
+      "Belshazzar the Defeated King",
+      "Belshazzar the Destroyer",
+      "Belshazzar the King",
+      "Belshazzar the Oppressor",
+      "Belshazzar the Tyrant",
+      "Belshazzar the Tyrant of Babylon",
+      "King Nebuchadnezzar",
+      "Nabu",
+      "Nabu-kudurri-usur",
+      "Nebuchadnezzar",
+      "Nebuchadnezzar the Great",
+      "great king of Babylon",
+      "king of Assyria",
+      "king of Babylon",
+      "king of the nations",
+      "king of the world",
+      "ruler of Babylon"
+    ],
+    "King Nebuchadnezzar II": [
+      "B.N. B.C",
+      "B.N. II",
+      "B.N. IIa",
+      "B.N. K2",
+      "B.N. Neb",
+      "Belshazzar",
+      "Belshazzar the Accursed",
+      "Belshazzar the Babylonian",
+      "Belshazzar the Conqueror",
+      "Belshazzar the Destroyer",
+      "Belshazzar the Destroyer of Nations",
+      "Belshazzar the Mad",
+      "Belshazzar the Oppressor",
+      "Belshazzar the Tyrant",
+      "Belshazzar the king of Babylon",
+      "Belshazzar the mad king",
+      "Belshazzar the usurper",
+      "King Nebuchadnezzar II",
+      "Nabu",
+      "Nabu-kudurri-usur",
+      "Nabu-napishtim",
+      "Nebuchadnezzar II",
+      "Nebuchadnezzar II's reign"
+    ],
+    "Kingdom": [
+      "Kingdom"
+    ],
+    "Kingdom of Israel": [
+      "Hebrews",
+      "ISR",
+      "Israel",
+      "Israelians",
+      "Israelite",
+      "Israelites",
+      "JUD",
+      "Judaeans",
+      "Judah",
+      "Judahites",
+      "Judea",
+      "Judeans",
+      "KIR",
+      "KJI",
+      "Kingdom of Israel",
+      "The Ancient Kingdom of Israel",
+      "The Biblical Land of Israel",
+      "The Holy Land",
+      "The Kingdom of Israel",
+      "The Kingdom of Israel (historical)",
+      "The Kingdom of Israel (modern)",
+      "The Kingdom of Israel and Judah",
+      "The Kingdom of Judah",
+      "The Kingdom of Judah (historical)",
+      "The Kingdom of Judah (modern)",
+      "The Land of Israel",
+      "The Northern Kingdom",
+      "The Southern Kingdom",
+      "The Southern Kingdom of Israel",
+      "The United Kingdom of Israel and Judah",
+      "YR",
+      "Yehuda",
+      "Yisrael"
+    ],
+    "Kirkuk": [
+      "Kirkuk"
+    ],
+    "Kurdish": [
+      "Kur",
+      "Kurash",
+      "Kurde",
+      "Kurdi",
+      "Kurdi people",
+      "Kurdish",
+      "Kurdish language",
+      "Kurdish nation",
+      "Kurdish nation state",
+      "Kurdish people",
+      "Kurdistani",
+      "Kurdistans",
+      "Kurds",
+      "Kurman",
+      "Kurmanji"
+    ],
+    "Kurds": [
+      "Kurds"
+    ],
+    "Kyrgyz": [
+      "Kyrgyz"
+    ],
+    "Levant": [
+      "Levant"
+    ],
+    "Luwian": [
+      "Luwian"
+    ],
+    "Luxor": [
+      "Luxor"
+    ],
+    "Maccabees": [
+      "Maccabees"
+    ],
+    "Marduk": [
+      "Marduk"
+    ],
+    "Masada": [
+      "Masada"
+    ],
+    "Medes": [
+      "Med",
+      "Medes",
+      "Medesians",
+      "Medesians of Persia"
+    ],
+    "Melqart": [
+      "B.M",
+      "BM",
+      "Baal",
+      "Hermes",
+      "Melqart",
+      "Melqartos",
+      "Melqartos the Great",
+      "Melqartus",
+      "Moloch"
+    ],
+    "Mesoamerica": [
+      "Mesoamerica"
+    ],
+    "Mesoamerican": [
+      "Mesoamerican"
+    ],
+    "Mesopotamia": [
+      "Akkad",
+      "Akkadian Empire",
+      "Ancient Near East",
+      "Assyria",
+      "Assyrian Empire",
+      "Babylon",
+      "Babylonian Empire",
+      "Chaldea",
+      "Chaldean Empire",
+      "Cradle of Civilization",
+      "Euphrates River civilization",
+      "Fertile Crescent",
+      "Fertile Crescent region",
+      "Mesopot",
+      "Mesopotamia",
+      "Mesopotamia civilization",
+      "Mesopotamia region",
+      "SMN",
+      "Sumer",
+      "Sumerian civilization",
+      "Ur"
+    ],
+    "Mesopotamian": [
+      "Akkad",
+      "Akkadian",
+      "Akkadian Empire",
+      "Ancient Mesopotamia",
+      "Assyria",
+      "Assyrian",
+      "Assyrian Empire",
+      "Babylonia",
+      "Babylonian",
+      "Babylonian Empire",
+      "Chaldea",
+      "Chaldean",
+      "Fertile Crescent",
+      "Mesopotamia",
+      "Mesopotamian",
+      "SM",
+      "Sumer",
+      "Sumerian civilization"
+    ],
+    "Mesopotamian River": [
+      "Ancient Mesopotamian River",
+      "Euphrates River",
+      "Fertile Crescent River",
+      "MR",
+      "Mes. River",
+      "Mesopot",
+      "Mesopotamia River",
+      "Mesopotamian River",
+      "Tigris River"
+    ],
+    "Metamorphoses": [
+      "Metamorphoses"
+    ],
+    "Middle Eastern": [
+      "Middle Eastern"
+    ],
+    "Miletus": [
+      "Miletus"
+    ],
+    "Mosaic Law": [
+      "Biblical Law",
+      "Halakha",
+      "Hebrew Law",
+      "J. Law",
+      "Jewish Law",
+      "Jewish Law Codes",
+      "Law of Moses",
+      "Law of Nations",
+      "Mosaic",
+      "Mosaic Code",
+      "Mosaic Law",
+      "Mosaic Precepts",
+      "Old Testament",
+      "Old Testament Law",
+      "Pentateuch",
+      "Rabbinic Law",
+      "T. & N",
+      "Talmudic Law",
+      "Torah"
+    ],
+    "Mosul": [
+      "MS",
+      "MSU",
+      "MUS",
+      "Mosul",
+      "Mousul"
+    ],
+    "Nabonidus": [
+      "Nabonidus"
+    ],
+    "Nabopolassar": [
+      "Nabopolassar"
+    ],
+    "Naram-Sin": [
+      "NRS",
+      "NS",
+      "Nar-Sin",
+      "Naram-Sin",
+      "Naram-Sin the Conqueror",
+      "Naram-Sin the Great",
+      "Naram-Sin the King",
+      "Naram-Sin the King of Kish",
+      "Naram-Sin the King of Ur",
+      "Naram-Sin the Lawgiver",
+      "Naram-Sin the Lawgiver of Kish",
+      "Naram-Sin the Tyrant"
+    ],
+    "Near East": [
+      "Near East"
+    ],
+    "Near Eastern": [
+      "Near Eastern"
+    ],
+    "Nebuchadnezzar": [
+      "Nabu-belshazzar",
+      "Nabu-chabib",
+      "Nabu-danishar",
+      "Nabu-kudurriya",
+      "Nabu-kudurru",
+      "Nabu-nabu",
+      "Nabu-nabul",
+      "Nabu-nabul-scribe",
+      "Nabu-nabul-shepherd",
+      "Nabu-nabul-warrior",
+      "Nabu-nabul-warrior-scribe",
+      "Nabu-nabulim",
+      "Nabu-nidamu",
+      "Nabu-nidaru",
+      "Nabu-shadrach",
+      "Nabu-zerubbabel",
+      "Nebuchadnezzar",
+      "Nebuzaradan"
+    ],
+    "Nebuchadnezzar II": [
+      "Nebuchadnezzar II"
+    ],
+    "Nefertiti": [
+      "Nef",
+      "Neferneferuaten",
+      "Nefertinah",
+      "Nefertinat",
+      "Nefertine",
+      "Nefertineferatu",
+      "Nefertini",
+      "Nefertino",
+      "Nefertit",
+      "Nefertitah",
+      "Nefertitas",
+      "Nefertiti",
+      "Nefertiti Nefertini",
+      "Nefertkhaton",
+      "Nefertkht",
+      "Nefertkhtah",
+      "Nefertum",
+      "Tiye"
+    ],
+    "Nehemiah": [
+      "Nehemiah",
+      "Nehemiah the Architect",
+      "Nehemiah the Architect of God's Rest",
+      "Nehemiah the Architect of Jerusalem",
+      "Nehemiah the Architect of the Wall",
+      "Nehemiah the Builder",
+      "Nehemiah the Builder of God's Rest",
+      "Nehemiah the Builder of Jerusalem",
+      "Nehemiah the Builder of the City",
+      "Nehemiah the Builder of the Wall",
+      "Nehemiah the Gate Keeper",
+      "Nehemiah the Gate Keeper of God's Rest",
+      "Nehemiah the Gate Keeper of Jerusalem",
+      "Nehemiah the Gate Keeper of the City",
+      "Nehemiah the Gate Keeper of the Wall",
+      "Nehemiah the Gatekeeper",
+      "Nehemiah the Levite",
+      "Nehemiah the Overseer",
+      "Nehemiah the Patron of God's Rest",
+      "Nehemiah the Patron of the City",
+      "Nehemiah the Patron of the Wall",
+      "Nehemiah the Priest",
+      "Nehemiah the Steward"
+    ],
+    "Neo-Aramaic": [
+      "Assyrian language",
+      "Babylonian language",
+      "Babylonian tongue",
+      "Chaldean language",
+      "NAA",
+      "Neo-Aramaic",
+      "Neo-Aramaic alphabet",
+      "Neo-Aramaic dialects",
+      "Neo-Aramaic language",
+      "Neo-Aramaic script",
+      "Neo-Aramaic writing system",
+      "Neo-Assyrian language",
+      "Neo-Assyrian tongue",
+      "Syriac language"
+    ],
+    "Neo-Assyrian": [
+      "Assyrian Empire",
+      "NAA",
+      "Neo-Assy",
+      "Neo-Assyrian",
+      "Neo-Assyrian Empire",
+      "Neo-Assyrian civilization",
+      "Neo-Assyrian culture",
+      "Neo-Assyrian kingdom",
+      "Neo-Assyrian period",
+      "Neo-Assyrian religion",
+      "Neo-Hittite",
+      "Neo-Hittite Empire",
+      "Neo-Hittite civilization",
+      "NeoAkkadian",
+      "NeoAry",
+      "Old Assyrian"
+    ],
+    "Neo-Assyrian Empire": [
+      "Assyrian Empire",
+      "Empire of Ashur",
+      "Empire of Ashurbanipal",
+      "Empire of Assyria",
+      "Empire of Hammurabi",
+      "Empire of Sargon II",
+      "Empire of Tiglath-Pileser III",
+      "Neo-Assyrian",
+      "Neo-Assyrian Dynastic Period",
+      "Neo-Assyrian Empire",
+      "Neo-Assyrian Empire (historical)",
+      "Neo-Assyrian Empire (in historical contexts)",
+      "Neo-Assyrian Empire (shortened form)",
+      "Neo-Assyrian Kingdom",
+      "Neo-Assyrian Kingdom of Kings",
+      "Neo-Assyrian State",
+      "Neo-Assyrian civilization",
+      "Neo-Assyrian culture",
+      "Neo-Assyrian religion",
+      "Neo-Babylonian Empire (historical)",
+      "Neo-Babylonian Kingdom (historical)",
+      "O",
+      "Old Assyrian",
+      "Old Assyrian Empire",
+      "Old Assyrian Kingdom",
+      "Old Empire of Assyria"
+    ],
+    "Nevi'im": [
+      "Nevi'im"
+    ],
+    "Nile": [
+      "Nile"
+    ],
+    "Nile River": [
+      "Nile River"
+    ],
+    "Nimrud": [
+      "Nimrud"
+    ],
+    "Nineveh": [
+      "Nineveh"
+    ],
+    "Nippur": [
+      "N.P",
+      "N.P. Ur",
+      "N.P.W",
+      "N.P.W. Ur",
+      "Nippur",
+      "Nippur deity",
+      "Nippur god",
+      "Nippur goddess",
+      "Nippur of the Akkadians",
+      "Nippur of the Sumerians",
+      "Nippur sanctuary",
+      "Nippur temple",
+      "Nippur the great",
+      "Nippur the holy city",
+      "Nippurum",
+      "ancient city of Akkad",
+      "ancient city of Eshnunna",
+      "ancient city of Nippur",
+      "ancient city of Sumer"
+    ],
+    "North Africa": [
+      "African North",
+      "Berber",
+      "Berber countries",
+      "Maghreb",
+      "Maghreb countries",
+      "N.A",
+      "NA",
+      "North Af",
+      "North Africa",
+      "North African",
+      "North African countries",
+      "North African countries and territories",
+      "North African nations",
+      "North African nations and territories",
+      "North African region",
+      "North African region (geographically)",
+      "North African region (historically)",
+      "North African territories",
+      "North African territories and regions"
+    ],
+    "North African": [
+      "African North",
+      "Berber countries",
+      "Maghreb",
+      "Maghreb countries",
+      "North Africa",
+      "North African",
+      "North African countries",
+      "North African nations",
+      "North African nations and regions",
+      "North African nations and territories",
+      "North African region",
+      "North African region names",
+      "North African territories",
+      "North African territories and regions"
+    ],
+    "Northwest Semitic": [
+      "Northwest Semitic"
+    ],
+    "Nubia": [
+      "Nubia"
+    ],
+    "Nubian": [
+      "Nub",
+      "Nubian",
+      "Nubians",
+      "Nubians of Egypt",
+      "Nubians of Sudan",
+      "Nubians of the Horn of Africa",
+      "Nubians of the Nile Valley",
+      "Sudanese Nubians"
+    ],
+    "Obadiah": [
+      "Obadiah"
+    ],
+    "Old Testament": [
+      "Hb Bible",
+      "Hebrew Bible",
+      "Hebrew Bible (short for the Hebrew Bible)",
+      "Hebrew Scriptures",
+      "Hebrew Scriptures (plural form)",
+      "Hebrew Scriptures (short for the Hebrew Scriptures)",
+      "O.T",
+      "OT",
+      "Old Test. (short for Old Testament)",
+      "Old Testament",
+      "Pentateuch",
+      "Tanakh",
+      "Tanakh (Hebrew acronym for the Hebrew Bible)",
+      "Torah"
+    ],
+    "Orthodox Judaism": [
+      "HJ",
+      "Haredi",
+      "Haredi Judaism",
+      "Hasidic Judaism",
+      "Jewish Orthodoxy",
+      "Jewish Renewal",
+      "Jewish Renewal movement",
+      "Jewish Renewalism",
+      "Jewish Renewative",
+      "Jewish Renewism",
+      "Jewish conservatism",
+      "Jewish fundamentalism",
+      "Jewish traditionalism",
+      "OTJ",
+      "Orthodox",
+      "Orthodox Judaism",
+      "UOJ",
+      "Ultra-Orthodox Judaism"
+    ],
+    "Osiris": [
+      "Osiris"
+    ],
+    "Osiris Festival": [
+      "Osiris Festival"
+    ],
+    "Ottoman": [
+      "Beylik of Turkey",
+      "OSM",
+      "Osmanlı Dönemi",
+      "Ott",
+      "Ottoman",
+      "Ottoman Caliphate",
+      "Ottoman Empire",
+      "Ottoman Empire (historical)",
+      "Ottoman Sultanate",
+      "Rumelani",
+      "Sultanate of Persia",
+      "Sultanate of Rum",
+      "Sultanate of Turkey",
+      "Sultanate of the East",
+      "Sultanate of the Levant",
+      "Sultanate of the Ottomans",
+      "Turkish Empire"
+    ],
+    "Ovid": [
+      "Ovid"
+    ],
+    "Palestine": [
+      "Palestine"
+    ],
+    "Parthian": [
+      "Arsacid Empire",
+      "Arsacid dynasty",
+      "Arsacidians",
+      "Pahlavi",
+      "Parth",
+      "Parthia",
+      "Parthian",
+      "Parthian Empire",
+      "Parthian kingdom",
+      "Parthian language",
+      "Parthian script",
+      "Parthian state",
+      "Parthians",
+      "Parthians of Persia",
+      "Parthians of the Arsacid period",
+      "Sassanid Empire",
+      "Sassanid dynasty",
+      "Sassanids"
+    ],
+    "Parthian Empire": [
+      "Arsacid",
+      "Arsacid Empire",
+      "Arsacid dynasty",
+      "PArth",
+      "PERS",
+      "Parthia",
+      "Parthia the Great",
+      "Parthian",
+      "Parthian Empire",
+      "Parthian Empire of Persia",
+      "Parthian Empire of the East",
+      "Parthian Empire of the Medes and Persians",
+      "Parthian Kingdom",
+      "Parthian Kingdom of Persia",
+      "Parthian Sassanid Empire",
+      "Parthian Sassanids",
+      "Parthian civilization",
+      "Parthian culture",
+      "Parthian dynasty",
+      "Parthian people",
+      "Parthian rulership",
+      "Parthian state",
+      "Parthians",
+      "Sassanian Empire",
+      "Sassanid",
+      "Sassanid Empire"
+    ],
+    "Pergamon": [
+      "Pergamon"
+    ],
+    "Pergamon Mosaic Floor": [
+      "Pergamon Mosaic Floor"
+    ],
+    "Persepolis": [
+      "Persepolis"
+    ],
+    "Persia": [
+      "Persia"
+    ],
+    "Persian": [
+      "Farsi language",
+      "Persian",
+      "Persian language",
+      "Persian literature",
+      "Persian poetry",
+      "Persian prose"
+    ],
+    "Persians": [
+      "Iranian",
+      "Pers",
+      "Persian",
+      "Persian art",
+      "Persian civilization",
+      "Persian cuisine",
+      "Persian culture",
+      "Persian customs",
+      "Persian heritage",
+      "Persian history",
+      "Persian language",
+      "Persian literature",
+      "Persian nation",
+      "Persian people",
+      "Persian religion",
+      "Persian traditions",
+      "Persian-speaking",
+      "Persian-speaking people",
+      "Persianic",
+      "Persians",
+      "Zoroastrian",
+      "Zoroastrianism"
+    ],
+    "Pharaoh Akhenaten": [
+      "Aken",
+      "Akenaten",
+      "Akhenaten",
+      "Akhenaten Dynasty",
+      "Akhenaten-Aton",
+      "Akhenaten-Re",
+      "Akhenatene",
+      "Amenhotep IV",
+      "Atenism",
+      "Atenist",
+      "Horemheb",
+      "Pharaoh Akhenaten",
+      "Smenkhkare",
+      "The Amarna Period Pharaoh",
+      "The Heretic Pharaoh",
+      "The New Kingdom Pharaoh",
+      "Tutankhamun"
+    ],
+    "Phoenician": [
+      "Carth",
+      "Carthage",
+      "Carthaginian",
+      "Carthaginian art",
+      "Carthaginian civilization",
+      "Carthaginianism",
+      "P.C",
+      "Phoenician",
+      "Phoenician civilization",
+      "Phoenician script",
+      "Phoenicianism",
+      "Punic",
+      "Punic culture",
+      "Punic language",
+      "Punic script",
+      "Punic ware",
+      "Punicism"
+    ],
+    "Phoenicians": [
+      "Phoenicians"
+    ],
+    "Proverbs": [
+      "Proverbs"
+    ],
+    "Punic": [
+      "Carthage",
+      "Carthageans",
+      "Carthaginian",
+      "Carthaginian culture",
+      "Carthaginian state",
+      "Carthaginianism",
+      "PC",
+      "Phoenician",
+      "Phoenician civilization",
+      "Punic",
+      "Punic civilization",
+      "Punic culture",
+      "Punicism"
+    ],
+    "Purim": [
+      "Purim"
+    ],
+    "Rabbinic Judaism": [
+      "Conservative Judaism",
+      "HJ",
+      "Halakha",
+      "Haredi Judaism",
+      "Hasidic Judaism",
+      "Heterodox Judaism",
+      "JH",
+      "Jewish Orthodoxy",
+      "Jewish Rabbinism",
+      "Jewish Renewal",
+      "Jewish Renewalism",
+      "Jewish Renewative",
+      "Jewish Renewism",
+      "Jewish conservative Judaism",
+      "Jewish fundamentalism",
+      "Jewish fundamentalist",
+      "Jewish law",
+      "Jewish law and tradition",
+      "Jewish traditionalism",
+      "Modern Orthodox Judaism",
+      "OTJ",
+      "Orthodox Judaism",
+      "Rabbinic Judaism",
+      "Rabbinic tradition",
+      "Rabbinical Judaism",
+      "Talmudic Judaism",
+      "Ultra-Orthodox Judaism"
+    ],
+    "Reformation": [
+      "Reformation"
+    ],
+    "Restoration": [
+      "Restoration"
+    ],
+    "Roman-Jewish": [
+      "Gentiles",
+      "Hebrews",
+      "Hellenized Jews",
+      "Israelites",
+      "JU",
+      "JUW",
+      "Jewish-Roman",
+      "Judea",
+      "Judea Capta",
+      "Judeans",
+      "RJ",
+      "Roman Judaea",
+      "Roman Judea",
+      "Roman Judæa",
+      "Roman province of Judaea",
+      "Roman province of Judea",
+      "Roman-Jewish",
+      "Romans",
+      "Samaritans"
+    ],
+    "Rome": [
+      "Rome"
+    ],
+    "Samaria": [
+      "Samaria"
+    ],
+    "Samuel 5:5-7": [
+      "Hebrew name: שְׁמוּאֵל (Shemuel)",
+      "Old Testament name: Samuel",
+      "Sam",
+      "Samuel",
+      "Samuel 5:5-7",
+      "Sh",
+      "Shem",
+      "Shemah",
+      "Shemuel"
+    ],
+    "Sargon": [
+      "Sargon"
+    ],
+    "Seleucia": [
+      "Seleucia"
+    ],
+    "Seleucid": [
+      "Antiochus III",
+      "Antiochus III the Great",
+      "Antiochus III the Great (Seleucid king)",
+      "Antiochus III's reign",
+      "Antiochus IV",
+      "Antiochus IV Epiphanes",
+      "Antiochus IV the Great",
+      "Antiochus dynasty",
+      "Antiochus the Great",
+      "Hellenistic period",
+      "Seleucid",
+      "Seleucid Empire",
+      "Seleucid Empire (ancient kingdom)",
+      "Seleucid Empire under Antiochus IV",
+      "Seleucid dynasty",
+      "Seleucid rule",
+      "Seleucid rule (Hellenistic period)"
+    ],
+    "Seleucid Empire": [
+      "Antigonid Kingdom of Syria",
+      "Antigonid state",
+      "Antigonus",
+      "Antigonus Kingdom of Syria",
+      "Antioch",
+      "Antiochus",
+      "Antiochus Empire",
+      "Hellenistic Empire",
+      "Hellenistic Kingdom of Syria",
+      "Hellenistic civilization",
+      "Hellenistic period",
+      "S",
+      "Sele",
+      "Seleucid",
+      "Seleucid Dynasty",
+      "Seleucid Empire",
+      "Seleucid Kingdom",
+      "Seleucid Republic",
+      "Seleucid Republic of Syria",
+      "Seleucid state",
+      "Syrian Empire",
+      "Syrian Kingdom"
+    ],
+    "Semitic": [
+      "Afroasiatic languages",
+      "Semitic",
+      "Semitic languages",
+      "Semitic languages branch",
+      "Semitic languages family",
+      "Semitic languages group",
+      "Semitic languages subfamily",
+      "Sh. (for Semitic languages)"
+    ],
+    "Septuagint": [
+      "Septuagint"
+    ],
+    "Seven Trumpets": [
+      "Seven Trumpets"
+    ],
+    "Shinar": [
+      "Shinar"
+    ],
+    "Solomon": [
+      "Solomon"
+    ],
+    "Song of Naram-Sin": [
+      "Akkadian King List",
+      "Akkadian king list texts",
+      "Naram-Sin",
+      "S.K.L. texts",
+      "Song of Naram-Sin",
+      "Sumerian King List",
+      "Sumerian King List A",
+      "Sumerian King List B",
+      "Sumerian King List C",
+      "Sumerian King List D",
+      "Sumerian King List E",
+      "Sumerian King List F",
+      "Sumerian king list texts"
+    ],
+    "Sophocles": [
+      "Sophocles"
+    ],
+    "Southern Kingdom": [
+      "Southern Kingdom"
+    ],
+    "Sphinx": [
+      "Sphinx"
+    ],
+    "St. Athanasius": [
+      "St. Athanasius"
+    ],
+    "Sumer": [
+      "Sumer"
+    ],
+    "Sumerian": [
+      "Akkadian civilization",
+      "Akkadian language",
+      "Akkadians",
+      "Mesopotamia",
+      "Mesopotamians",
+      "Old Assyrian",
+      "Old Babylonian",
+      "SM",
+      "Sumarians",
+      "Sumer",
+      "Sumeria",
+      "Sumerian",
+      "Sumerian language",
+      "Sumerian script",
+      "Sumerians",
+      "Sumerians (proper noun)",
+      "Ur civilization",
+      "Urn civilization"
+    ],
+    "Sumerians": [
+      "Akkadian Empire",
+      "Akkadian language",
+      "Akkadian people",
+      "Akkadians",
+      "Akkadians (historical)",
+      "Ancient Mesopotamia",
+      "Fertile Crescent",
+      "Mesopotamia",
+      "SM",
+      "Shumerians",
+      "Shurmer",
+      "Sumarians",
+      "Sumer",
+      "Sumerian civilization",
+      "Sumerian culture",
+      "Sumerian language",
+      "Sumerian language speakers",
+      "Sumerian people",
+      "Sumerian script",
+      "Sumerian society",
+      "Sumerians",
+      "Sumerians (from Akkadian language)",
+      "Sumerians (from Akkadian)",
+      "Sumerians (historical)",
+      "Sumerians (modern)",
+      "ancient Sumerians",
+      "ancient civilization",
+      "cuneiform speakers"
+    ],
+    "Syriac": [
+      "Syriac"
+    ],
+    "Talmud": [
+      "Talmud"
+    ],
+    "Talmudic": [
+      "Talmudic"
+    ],
+    "Talmudic Rabbis": [
+      "Halakha",
+      "Jewish law",
+      "Jewish law and ethics",
+      "Jewish legal experts",
+      "Jewish legal scholars",
+      "Jewish rabbis",
+      "Jewish religious texts",
+      "Jewish sages",
+      "Jewish scholars",
+      "Jewish scholars of rabbinics",
+      "Jewish scholars of the Talmud",
+      "Jewish scholars of the law",
+      "Jewish tradition",
+      "Rabbinic literature",
+      "Rabbinic sages",
+      "Rabbinical literature",
+      "Rabbis",
+      "T-Rabbi",
+      "Talmud",
+      "Talmudic Rabbis",
+      "Talmudic scholars"
+    ],
+    "Temple": [
+      "Temple"
+    ],
+    "Templo": [
+      "Templo"
+    ],
+    "Tertullian": [
+      "Tertullian"
+    ],
+    "The Achaemenid Empire": [
+      "Achaemenid",
+      "Achaemenid (ancient)",
+      "Achaemenid (historical)",
+      "Achaemenid Dynastic Period",
+      "Achaemenid Dynasty",
+      "Achaemenid Empire",
+      "Achaemenid Kingdom",
+      "Achaemenid Kingdom of Persia",
+      "Achaemenid civilization",
+      "Achaemenid state",
+      "Persia",
+      "Persia Empire",
+      "Persian Dynastic Period",
+      "Persian Empire",
+      "Persian Empire (ancient)",
+      "Persian Empire (classical)",
+      "Persian Empire (historical)",
+      "Persian Empire (medieval)",
+      "Persian Empire of Cyrus the Great",
+      "Persian Empire of the Medes and Persians",
+      "Persian Empire under Cyrus",
+      "Persian Empire under Cyrus the Great",
+      "The Achaemenid Empire",
+      "ancient Persian Empire"
+    ],
+    "The Arabian Peninsula": [
+      "Arabian Basin",
+      "Arabian Basin coast",
+      "Arabian Basin region",
+      "Arabian Gulf",
+      "Arabian Peninsula",
+      "Arabian Peninsula area",
+      "Arabian Peninsula region",
+      "Arabian Sea",
+      "Arabian arch",
+      "Arabian coast",
+      "Arabian desert",
+      "Arabian hinterland",
+      "Arabian interior",
+      "Arabian mountains",
+      "Arabian northeast",
+      "Arabian northwest",
+      "Arabian plateau",
+      "Arabian region",
+      "Arabian southeast",
+      "Arabian southeast coast",
+      "Arabian southwest",
+      "Arabian west coast",
+      "The Arabian Peninsula"
+    ],
+    "The Assyrian Empire": [
+      "Akkadian Empire",
+      "Ancient Assyria",
+      "Assurians",
+      "Assyria",
+      "Assyrian Empire (historical)",
+      "Empire of Ashur",
+      "Empire of Ashurbanipal",
+      "Empire of Nineveh",
+      "Empire of Tiglath-Pileser III",
+      "Neo-Assyria",
+      "Neo-Assyrian Empire",
+      "OA",
+      "Old Assyrian",
+      "Old Assyrian Empire",
+      "The Assyrian Empire"
+    ],
+    "The Assyrian Empire's": [
+      "Akkadian",
+      "Akkadian Empire",
+      "Ancient Assyria",
+      "Assur",
+      "Assurion",
+      "Assurion Empire",
+      "Assyria",
+      "Assyrian",
+      "Assyrian Empire",
+      "Assyrian Empire (historical)",
+      "Assyrian Empire of Old",
+      "Assyrian Kingdom",
+      "Assyrian Kingdom of Carchesene",
+      "Assyrian Nation",
+      "Assyrian Old Kingdom",
+      "Assyrian Old Kingdom State",
+      "Neo-Assyrian",
+      "Neo-Assyrian Empire",
+      "OA",
+      "OA Assyria",
+      "OA Assyria (historical)",
+      "OA Empire",
+      "OA Kingdom",
+      "Old Assyrian",
+      "Old Assyrian Empire",
+      "The Assyrian Empire's"
+    ],
+    "The Coptic Orthodox Church": [
+      "Coptic",
+      "Coptic Catholic Church",
+      "Coptic Christianity",
+      "Coptic Christianity Church",
+      "Coptic Christianity denomination",
+      "Coptic Orthodox Church",
+      "Coptic Orthodox Church of Alexandria",
+      "Coptic Orthodox Church of Egypt",
+      "Coptic Orthodox Diocese",
+      "Coptic Orthodox Patriarchate",
+      "Coptic Orthodox Synod",
+      "Coptic Orthodox faith",
+      "Coptic faith",
+      "Coptic religion",
+      "EO",
+      "EO (for Eastern Orthodox)",
+      "The Coptic Orthodox Church"
+    ],
+    "The Epic of Gilgamesh": [
+      "The Epic of Gilgamesh"
+    ],
+    "The Histories": [
+      "The Histories"
+    ],
+    "The Odyssey": [
+      "The Odyssey"
+    ],
+    "Thebes": [
+      "Thebes"
+    ],
+    "Tigris": [
+      "Tigris"
+    ],
+    "Tigris River": [
+      "Tigris River"
+    ],
+    "Tigris-Euphrates": [
+      "Tigris-Euphrates"
+    ],
+    "Torah": [
+      "Hebrew Bible",
+      "Hebrew Bible text",
+      "Hebrew Scriptures",
+      "Hebrew text",
+      "Jewish Law",
+      "Jewish Scriptures",
+      "Jewish religious law",
+      "Jewish scripture",
+      "OT",
+      "Old Testament",
+      "Tanach",
+      "Tanakh",
+      "Tanakh (תנָאִים, Tanakh)",
+      "Tora",
+      "Torah",
+      "Torah scroll"
+    ],
+    "Trinity": [
+      "Trinity"
+    ],
+    "Troy": [
+      "Troy"
+    ],
+    "Tunnels of the Wall": [
+      "Tunnels of the Wall"
+    ],
+    "Turkic": [
+      "Turkic"
+    ],
+    "Turkmen": [
+      "Turkmen"
+    ],
+    "Ugaritic": [
+      "Ugaritic"
+    ],
+    "Upper Egypt": [
+      "Delta",
+      "Delta region",
+      "Lower Egypt",
+      "Middle Egypt",
+      "NE",
+      "Nile Basin region",
+      "Nile Delta",
+      "Nubia",
+      "UEG",
+      "Upper Egypt"
+    ],
+    "Utu": [
+      "Utu"
+    ],
+    "Virgil": [
+      "Virgil"
+    ],
+    "Western": [
+      "The American West",
+      "The Frontier",
+      "The Old West",
+      "The West",
+      "The West Coast",
+      "The West Country",
+      "The West Midlands",
+      "The West of England",
+      "The Wild West",
+      "Western",
+      "Western provinces",
+      "Western region",
+      "Western states",
+      "Western territories",
+      "Western territories of the United States"
+    ],
+    "Western Asia": [
+      "Anatolia",
+      "Arab world",
+      "Arabian Gulf region",
+      "Arabian Peninsula",
+      "Arabian countries",
+      "Islamic countries",
+      "Islamic world",
+      "Levant",
+      "Middle East",
+      "Middle Eastern countries",
+      "Muslim-majority countries",
+      "Near East",
+      "Near Eastern countries",
+      "Persia",
+      "Persian Gulf region",
+      "Persian-speaking countries",
+      "West Asia",
+      "West Asia countries",
+      "West Asia region",
+      "Western Asia",
+      "Western Asia countries",
+      "Western Asia region"
+    ],
+    "Western Christianity": [
+      "Western Christianity"
+    ],
+    "Writings": [
+      "Writings"
+    ],
+    "Xenophon": [
+      "Xenophon"
+    ],
+    "Zagros": [
+      "Zagros"
+    ],
+    "Ziggurat": [
+      "Ziggurat"
+    ],
+    "Zionism": [
+      "Zionism"
+    ],
+    "Zionist": [
+      "Israeli settlers",
+      "Jewish Zionist",
+      "Jewish colonists",
+      "Jewish pioneers",
+      "Jewish pioneers in the Holy Land",
+      "Jewish pioneers in the land of Israel",
+      "Jewish settlers",
+      "Jewish settlers in East Jerusalem",
+      "Jewish settlers in Gaza",
+      "Jewish settlers in Israel",
+      "Jewish settlers in Israeli settlements",
+      "Jewish settlers in Jerusalem",
+      "Jewish settlers in Palestine",
+      "Jewish settlers in the Gaza Strip",
+      "Jewish settlers in the Holy Land",
+      "Jewish settlers in the Israeli settlements",
+      "Jewish settlers in the Jewish homeland",
+      "Jewish settlers in the Land of Israel",
+      "Jewish settlers in the Old City",
+      "Jewish settlers in the West Bank",
+      "Jewish settlers in the West Bank settlements",
+      "Zionist",
+      "colonists",
+      "pioneers",
+      "settlers",
+      "settlers in the land of Israel"
+    ],
+    "Zoroaster": [
+      "Zoroaster"
+    ],
+    "Zoroastrian": [
+      "Avestan",
+      "Avestan language",
+      "Avestan liturgy",
+      "Avestan religion",
+      "Fire worship",
+      "Magi",
+      "Mazdaism",
+      "Parsean religion",
+      "Persian religion",
+      "ZR",
+      "Zorastrian",
+      "Zoroastrian",
+      "Zoroastrian liturgy",
+      "Zoroastrian tradition",
+      "Zoroastrianism"
+    ],
+    "Zoroastrianism": [
+      "Aryan religion",
+      "Avesta",
+      "Avesta tradition",
+      "Avestan religion",
+      "Fire religion",
+      "Fire worship",
+      "Gathic religion",
+      "Gathism",
+      "Magianism",
+      "Mazdaic religion",
+      "Mazdaism",
+      "Parsean faith",
+      "Parsean religion",
+      "Persian monotheism",
+      "Persian religion",
+      "Yazdânism",
+      "ZR",
+      "Zoroastrian",
+      "Zoroastrianism"
+    ],
+    "Zoroastrians": [
+      "Avesta",
+      "Avestan religion",
+      "Avestans",
+      "Farsis",
+      "Mazdaism",
+      "Parsean religion",
+      "Parsees",
+      "Parsees of Persia",
+      "ZP",
+      "Zoro",
+      "Zoroastrian community",
+      "Zoroastrian faith",
+      "Zoroastrian tradition",
+      "Zoroastrianism",
+      "Zoroastrians",
+      "Zoroastrians of Persia"
+    ],
+    "c. 626 – c. 539 BCE": [
+      "Ancient times",
+      "Antediluvian",
+      "Antediluvian epoch",
+      "Antediluvian era",
+      "Antediluvian times",
+      "Cenozoic",
+      "Early Bronze Age",
+      "Mesozoic",
+      "Neolithic",
+      "Neolithic era",
+      "Old Stone Age",
+      "Paleolithic",
+      "Paleolithic era",
+      "Paleozoic",
+      "Pleistocene",
+      "Pliocene",
+      "Prehistoric epoch",
+      "Prehistoric era",
+      "Prehistoric period",
+      "Prehistoric period (general)",
+      "Prehistoric times",
+      "Prehistoric times (general)",
+      "Stone Age",
+      "c. 626 – c. 539 BCE",
+      "neolithic age",
+      "prehistoric"
+    ],
+    "megillah": [
+      "megillah"
+    ],
+    "pre-Islamic": [
+      "non-islamic",
+      "pagan",
+      "pre-Islamic",
+      "pre-antique",
+      "pre-antiquity",
+      "pre-canaanite",
+      "pre-celtic",
+      "pre-christian",
+      "pre-christianic",
+      "pre-civilized",
+      "pre-germanic",
+      "pre-hellenistic",
+      "pre-historical",
+      "pre-iranian",
+      "pre-iranic",
+      "pre-islam",
+      "pre-judaic",
+      "pre-pagan",
+      "pre-roman",
+      "pre-romanian",
+      "prehistoric"
+    ],
+    "prophet": [
+      "Proph",
+      "Ps",
+      "divine guidance",
+      "divine inspiration",
+      "divine revelation",
+      "diviner",
+      "harbinger",
+      "harbinger of the future",
+      "oracle",
+      "prophet",
+      "prophetess",
+      "prophetic",
+      "prophetic message",
+      "revelator",
+      "seer",
+      "seer of divine inspiration",
+      "seer of prophecy",
+      "seer of times to come",
+      "seeress",
+      "spiritual guidance",
+      "spiritual guide",
+      "spiritual harbinger",
+      "spiritual inspiration",
+      "spiritual leader",
+      "spiritual messenger",
+      "spiritual oracle",
+      "spiritual seer",
+      "spiritual seeress"
+    ],
+    "the \"Akkadian Empire Inscription": [
+      "the \"Akkadian Empire Inscription"
+    ],
+    "the \"Annals of Ashurbanipal": [
+      "the \"Annals of Ashurbanipal"
+    ],
+    "the \"Book of Prophecy": [
+      "the \"Book of Prophecy"
+    ],
+    "the \"Code of Hammurabi": [
+      "Babylonian law",
+      "Babylonian law code",
+      "Babylonian legal code",
+      "Babylonian legal code from the Old Babylonian period",
+      "Babylonian legal code of Hammurabi",
+      "Babylonian legal code of the 18th century BCE",
+      "CTH",
+      "Code Hamm",
+      "Code of Hammurabi",
+      "Code of Hammurabi's reign",
+      "Code of Lipit-Ishtar",
+      "Code of Ur-Nammu",
+      "HC",
+      "Hammurabi's code",
+      "Lipit-Ishtar law code",
+      "Ur-Nammu's code",
+      "the \"Code of Hammurabi"
+    ],
+    "the \"Gathas of Zarathustra": [
+      "Avesta",
+      "Avesta Gathas",
+      "Avesta Hymns",
+      "Gathas",
+      "The Gathas",
+      "Yasna 40.1",
+      "Yasna 41.1",
+      "Yasna 42.1",
+      "Yasna 43.1",
+      "Yasna Haptane",
+      "ZH",
+      "Zoroastrian scripture",
+      "the \"Gathas of Zarathustra"
+    ],
+    "the \"Tower of Babel": [
+      "the \"Tower of Babel"
+    ],
+    "the \"Tower of Babel story": [
+      "the \"Tower of Babel story"
+    ],
+    "the \"Tower of Babel story \"": [
+      "the \"Tower of Babel story \""
+    ],
+    "the \"Tower of Babel story\"": [
+      "the \"Tower of Babel story\""
+    ],
+    "the Abbasid Caliphate": [
+      "Abbasid",
+      "Abbasid Caliphate",
+      "Abbasid Empire",
+      "Abbasid dynasty",
+      "Caliphate of Baghdad",
+      "IB",
+      "IBGD",
+      "Islamic Caliph",
+      "Islamic Caliphate",
+      "Islamic Caliphate of Baghdad",
+      "Islamic Empire",
+      "Islamic Golden",
+      "Islamic Golden Age",
+      "the Abbasid Caliphate"
+    ],
+    "the Abbasid Palace": [
+      "the Abbasid Palace"
+    ],
+    "the Achaemenid Empire": [
+      "Acha",
+      "Achaemenid",
+      "Achaemenid Empire",
+      "Achaemenid Empire (historical)",
+      "Achaemenid Empire under the first dynasty",
+      "Achaemenid Kingdom",
+      "Achaemenid civilization",
+      "Achaemenid culture",
+      "Achaemenid dynasty",
+      "Achaemenid state",
+      "Persia",
+      "Persian Empire",
+      "Persian Empire (ancient)",
+      "Persian Empire (historical)",
+      "Persian Empire (medieval)",
+      "Persian Empire (modern)",
+      "Persian Empire of Xerxes",
+      "Persian Empire under the first dynasty",
+      "Persian Kingdom",
+      "Persian empire under Cyrus the Great",
+      "Persian hegemony",
+      "Xerxes' Empire",
+      "ancient Persian Empire",
+      "the Achaemenid Empire"
+    ],
+    "the Achaemenid Empire's": [
+      "Achaemenid",
+      "Achaemenid Empire",
+      "Achaemenid States",
+      "Achaemenid dynasty",
+      "Achaemenid rulership",
+      "Persian",
+      "Persian Dominion",
+      "Persian Empire",
+      "Persian Empire (ancient)",
+      "Persian Empire (historical)",
+      "Persian Empire (in various contexts)",
+      "Persian Empire (legendary)",
+      "Persian Empire (modern)",
+      "Persian Empire (mythical)",
+      "Persian Empire (mythological)",
+      "Persian Empire of Xerxes",
+      "Persian Empire under Artaxerxes",
+      "Persian Empire under Cyrus the Great",
+      "Persian Empire under Darius I",
+      "Persian Kingdom",
+      "Xerxes' Empire",
+      "the Achaemenid Empire's"
+    ],
+    "the Akkadian Empire": [
+      "Akkadian Civilization",
+      "Akkadian Dynastic Period",
+      "Akkadian Empire",
+      "Akkadian Kingdom",
+      "Akkadian state",
+      "Babylonian Empire",
+      "Babylonian Empire (historical)",
+      "Empire of Mesopotamia",
+      "Empire of Sumer and Akkad",
+      "Empire of the Akkadians",
+      "OS Empire",
+      "Old Assyrian Empire",
+      "Old Babylonian Empire",
+      "Old Babylonian period",
+      "SA Empire",
+      "Sumerian Empire",
+      "Sumerian-Assyrian Empire",
+      "Sumerian-Babylonian Empire",
+      "the Akkadian Empire"
+    ],
+    "the Akkadian Empire's": [
+      "Akkadian Civilization",
+      "Akkadian Empire",
+      "Babylonian Empire",
+      "Empire of Mesopotamia",
+      "Empire of Sumer and Akkad",
+      "OS Empire",
+      "OSAE",
+      "Old Assyrian Empire",
+      "Old Babylonian Empire",
+      "Sumerian Empire",
+      "Sumero-Akkadian Empire",
+      "Ur III Dynasty",
+      "Ur-Nammu's Kingdom",
+      "the Akkadian Empire's"
+    ],
+    "the Ancient Church of the East": [
+      "ACoE",
+      "Assyrian",
+      "Assyrian Christian",
+      "Assyrian Christian Church",
+      "Assyrian Church",
+      "Assyrian Church of the Confessional",
+      "Assyrian Church of the East",
+      "Assyrian Church of the East (ACOE)",
+      "Chaldean",
+      "Chaldean Catholic Church",
+      "East Syriac Church",
+      "East Syrian",
+      "East Syrian Church",
+      "Nest",
+      "Nestorian",
+      "Nestorian Church",
+      "the Ancient Church of the East"
+    ],
+    "the Ancient City": [
+      "the Ancient City"
+    ],
+    "the Apocryphal Book of Jonah": [
+      "the Apocryphal Book of Jonah"
+    ],
+    "the Arabian Peninsula": [
+      "AR",
+      "ARA",
+      "Arabia",
+      "Arabian Ahmar",
+      "Arabian Ahmar Highlands",
+      "Arabian Fujairah",
+      "Arabian Fujayra",
+      "Arabian Gulf",
+      "Arabian Gulf region",
+      "Arabian Jabal",
+      "Arabian Jabal Al Akhdar (Arabic for \"Green Mountain\")",
+      "Arabian Jebel",
+      "Arabian Jebel Al Akhdar",
+      "Arabian Najd",
+      "Arabian Najibah",
+      "Arabian Peninsula",
+      "Arabian Sea region",
+      "Arabian Tihama",
+      "Arabian Wadi",
+      "Arabian Yemen",
+      "Arabian archipelago",
+      "Arabian coast",
+      "Arabian coastland",
+      "Arabian desert",
+      "Arabian highlands",
+      "Arabian hinterland",
+      "Arabian hinterlands",
+      "Arabian interior",
+      "Arabian interior plateau",
+      "Arabian interior region",
+      "Arabian land",
+      "Arabian mountains",
+      "Arabian plateau",
+      "Arabian plateau region",
+      "Arabian region",
+      "Arabian steppe",
+      "the Arabian Peninsula"
+    ],
+    "the Ark of the Covenant": [
+      "The Ark",
+      "The Ark of God",
+      "The Ark of the",
+      "The Ark of the Covenant's Deposit",
+      "The Ark of the Covenant's Secret",
+      "The Ark of the Covenant's Secret of Life",
+      "The Ark of the Covenant's Tabernacle",
+      "The Ark of the Covenant's contents",
+      "The Ark of the Covenant's sacred objects",
+      "The Ark of the Law",
+      "The Ark of the Lawgiver",
+      "The Ark of the Prophets",
+      "The Ark of the Testimony",
+      "The Golden Arches",
+      "The Golden Ark",
+      "The Holy Ark",
+      "The Shechem Ark",
+      "The Shechem Box",
+      "The Shechem Chest",
+      "The Tabernacle",
+      "The Tabernacle of the Testimony",
+      "The Tabernacle's Arks",
+      "The Tabernacle's Chest",
+      "The Tabernacle's Chest of Testimony",
+      "The Tabernacle's Holy Box",
+      "The Tabernacle's Treasure",
+      "the Ark of the Covenant"
+    ],
+    "the Assyrian Christian Church": [
+      "ASSY",
+      "Assyrian Apostolic Church",
+      "Assyrian Christian Church of the East",
+      "Assyrian Church",
+      "Assyrian Church of the Assumption",
+      "Assyrian Church of the Assyrian Nation",
+      "Assyrian Church of the Assyrian People",
+      "Assyrian Church of the East",
+      "Assyrian Church of the East Assyrian Apostolic Church",
+      "Assyrian Church of the East Assyrian Church",
+      "Assyrian Church of the East Catholic Church",
+      "Assyrian Church of the East Syriac Catholic Church",
+      "Assyrian Church of the East Syriac Orthodox Church",
+      "ESC",
+      "ESCO",
+      "East Syrian Church",
+      "the Assyrian Christian Church"
+    ],
+    "the Assyrian Church of the East Patriarchate": [
+      "AOE",
+      "AOE Church",
+      "Assyrian Apostolic Church",
+      "Assyrian Assyrian",
+      "Assyrian Christian",
+      "Assyrian Christian Church",
+      "Assyrian Church",
+      "Assyrian Church of the East",
+      "Assyrian Patriarchate",
+      "Assyrian people",
+      "ESC",
+      "East Syrian Church",
+      "Eastern Orthodox Assyrians",
+      "the Assyrian Church of the East Patriarchate"
+    ],
+    "the Assyrian Church of the West": [
+      "Assyrian Apostolic Church",
+      "Assyrian Christian Church",
+      "Assyrian Church of the East",
+      "Assyrian Church of the Modern Era",
+      "Assyrian Church of the West",
+      "ESC",
+      "ESCW",
+      "East Syrian Church",
+      "the Assyrian Church of the West"
+    ],
+    "the Assyrian Empire": [
+      "Achaemenid Assyria (historical)",
+      "Achaemenid Assyria (in modern usage)",
+      "Achaemenid Empire (historical)",
+      "Akkadian Empire",
+      "Ancient Assyria",
+      "Assurians",
+      "Assyria",
+      "Assyrian Empire (in contemporary usage)",
+      "Assyrian Empire (in historical contexts)",
+      "Assyrian Kingdom",
+      "Assyrian Old Kingdom",
+      "Babylonian Empire",
+      "Babylonian Empire (historically considered a predecessor)",
+      "Chaldean Empire",
+      "Chaldean Empire (historically considered a successor state)",
+      "Empire of Ashur",
+      "Empire of Ashurbanipal",
+      "Empire of Nineveh",
+      "Empire of Tiglath-Pileser",
+      "Neo-Assyrian Empire",
+      "Neo-Assyrian Empire (post-911 BCE)",
+      "OS",
+      "OSIA",
+      "Old Assyrian",
+      "Old Assyrian Empire",
+      "the Assyrian Empire"
+    ],
+    "the Assyrian Empire's": [
+      "Akkadian Empire",
+      "Akkadian language",
+      "Akkadians",
+      "Arbela",
+      "Assur",
+      "Assurion",
+      "Assurion Empire",
+      "Assurionians",
+      "Assuris",
+      "Assyria",
+      "Assyrian Kingdom",
+      "Assyrian language",
+      "Assyrian nation",
+      "Assyrian nation state",
+      "Assyrian people",
+      "Assyrian people's land",
+      "Assyrian people's state",
+      "Babylon",
+      "Babylonian Empire",
+      "Babylonian-Assyrian Empire",
+      "Babylonians",
+      "Calah",
+      "Chaldeans",
+      "Empire of Ashur",
+      "Empire of Asshur",
+      "Empire of Nineveh",
+      "Neo-Assyrian Empire",
+      "Nineveh",
+      "OS",
+      "OS Assy",
+      "OS Assyria",
+      "OS Empire",
+      "OS Kingdom",
+      "Old Assyrian",
+      "Old Assyrian Empire",
+      "Old Assyrian Kingdom",
+      "Old Assyrian civilization",
+      "Old Assyrian civilization of Mesopotamia",
+      "Old Assyrian culture",
+      "Old Assyrian religion",
+      "Old-Assyrian Empire",
+      "Sumerian language",
+      "the Assyrian Empire's"
+    ],
+    "the Assyrian Genocide": [
+      "AG",
+      "AGC",
+      "ASSY",
+      "the Assyrian Genocide",
+      "the Assyrian Genocide of 1914-1918",
+      "the Assyrian Genocide of World War I",
+      "the Assyrian Holocaust",
+      "the Assyrian Massacre of 1914-1918",
+      "the Assyrian massacre",
+      "the genocide against the Assyrians",
+      "the genocide of the Assyrian Christian minority",
+      "the genocide of the Assyrian Christian population",
+      "the genocide of the Assyrian minority",
+      "the genocide of the Assyrian nation",
+      "the genocide of the Assyrian nation of Mesopotamia",
+      "the genocide of the Assyrian people",
+      "the genocide of the Assyrians",
+      "the genocide of the ancient Assyrians"
+    ],
+    "the Babylonian Empire": [
+      "Akkad",
+      "Akkadian Empire",
+      "Akkadian language",
+      "Ancient Mesopotamia",
+      "Assyrian Empire",
+      "BAB",
+      "Babil",
+      "Babylon",
+      "Babylonian Empire",
+      "Babylonian civilization",
+      "Babylonian culture",
+      "Babylonian language",
+      "Babylonian law code",
+      "Babylonian mythology",
+      "Babylonian religion",
+      "Babylonian society",
+      "Babylonian-Assyrian Empire",
+      "Chaldean Empire",
+      "Mesopotamian Empire",
+      "Old Babylon",
+      "Old Babylonian Empire",
+      "Old Babylonian period",
+      "Sumer",
+      "the Babylonian Empire"
+    ],
+    "the Babylonian Empire's": [
+      "the Babylonian Empire's"
+    ],
+    "the Book of Chronicles": [
+      "the Book of Chronicles"
+    ],
+    "the Book of Daniel": [
+      "the Book of Daniel"
+    ],
+    "the Book of Daniel contains": [
+      "the Book of Daniel contains"
+    ],
+    "the Book of Daniel in the": [
+      "the Book of Daniel in the"
+    ],
+    "the Book of Daniel in the Bible": [
+      "Book of Daniel",
+      "Book of the Prophets",
+      "Book of the Twelve",
+      "Dan",
+      "The Book of Daniel",
+      "The Book of the Antiquities of the Jews",
+      "The Book of the Apocrypha",
+      "The Book of the Belshazzar Prophecy",
+      "The Book of the Chronicles",
+      "The Book of the Danielic",
+      "The Book of the Danielic Epistles",
+      "The Book of the Intercession",
+      "The Book of the Kings",
+      "The Book of the Law of God",
+      "The Book of the Maccabees",
+      "The Book of the Prophets",
+      "the Book of Daniel in the Bible"
+    ],
+    "the Book of Daniel in the Hebrew Bible": [
+      "Book of Daniel",
+      "Book of the Antiquities of the Jews",
+      "Book of the Belshazzar Prophecy",
+      "Book of the Chronicles",
+      "Book of the Danielic Epistles",
+      "Book of the Interpreters",
+      "Book of the Law",
+      "Book of the Maccabees",
+      "Book of the Prophets",
+      "Book of the Psalms",
+      "Book of the Twelve",
+      "Dan. (short for \"Book of Daniel\")",
+      "Jewish prophet books",
+      "The Book of Daniel",
+      "The Book of Psalms",
+      "The Book of the Belshazzar Prophecy",
+      "The Book of the Chronicles",
+      "The Book of the Danielic Epistles",
+      "The Book of the Interpreters",
+      "The Book of the Jewish Prophet Daniel",
+      "The Book of the Law",
+      "The Book of the Maccabees",
+      "The Book of the Prophets",
+      "The Book of the Twelve",
+      "apocryphal books of the Hebrew Bible",
+      "biblical law and prophecy books",
+      "biblical prophet books",
+      "prophetic books of the Old Testament",
+      "the Book of Daniel in the Hebrew Bible",
+      "the Book of the Apocrypha (though not"
+    ],
+    "the Book of Deuteronomy": [
+      "Book of Deuteronomy",
+      "D",
+      "Deut",
+      "Deutero-",
+      "Deuteronomy",
+      "Deuteronomy's Book",
+      "Dt",
+      "Duet",
+      "Pentateuch",
+      "The Deuteronomic Code",
+      "The Deuteronomistic History",
+      "The Law of Israel",
+      "The Law of Moses",
+      "The Law of the Lord",
+      "The Pentateuch",
+      "The Pentateuchal Books",
+      "The Second Book of Moses",
+      "Torah",
+      "the Book of Deuteronomy"
+    ],
+    "the Book of Esdras": [
+      "Esdras",
+      "Ezra's Book",
+      "Ezra's Scroll",
+      "Ezra-Nehemiah",
+      "The Book of Ezra",
+      "The Book of Ezra-Nehemiah",
+      "The Book of the Chronicles",
+      "The Book of the Exiles",
+      "The Book of the Nehemiah Scroll",
+      "The Book of the Pentateuch",
+      "The Book of the Twelve Prophets",
+      "the Book of Esdras"
+    ],
+    "the Book of Esdras 2": [
+      "ES 2",
+      "Ezra's Book",
+      "Ezra's writings",
+      "The Book of Ezra",
+      "The Book of Ezra-Nehemiah",
+      "The Book of Nehemiah",
+      "The Book of the Exiles",
+      "The Book of the Nehemiah Scroll",
+      "The Second Book of Ezra",
+      "the Book of Esdras 2"
+    ],
+    "the Book of Esdras 3": [
+      "Eze",
+      "Ezra",
+      "Ezra's Book",
+      "Ezra's writings",
+      "The Book of Esdras",
+      "The Book of Ezra",
+      "The Book of Ezra-Nehemiah",
+      "The Book of the Exiles",
+      "The Book of the Four Books",
+      "The Book of the Nehemiah Scroll",
+      "The Book of the Prophets",
+      "The Four Books of Ezra-Nehemiah",
+      "the Book of Esdras 3"
+    ],
+    "the Book of Esther": [
+      "the Book of Esther"
+    ],
+    "the Book of Exodus": [
+      "the Book of Exodus"
+    ],
+    "the Book of Ezra": [
+      "the Book of Ezra"
+    ],
+    "the Book of Ezra/Nehemiah": [
+      "E-N",
+      "Ezra-Neh",
+      "Ezra-Nehemiah",
+      "Ezra-Nehemiah's Book",
+      "Ezra-Nehemiah's Canon",
+      "Ezra-Nehemiah's Scroll",
+      "Old Testament",
+      "The Book of Ezra and Nehemiah",
+      "The Book of the Prophets",
+      "The Book of the Restoration",
+      "The Chronicles of Ezra and Nehemiah",
+      "The Chronicles of the Restoration",
+      "The Law of Moses",
+      "The Law of the Lord",
+      "The Prophets",
+      "the Book of Ezra/Nehemiah"
+    ],
+    "the Book of Genesis": [
+      "the Book of Genesis"
+    ],
+    "the Book of Habakkuk": [
+      "the Book of Habakkuk"
+    ],
+    "the Book of Jeremiah": [
+      "the Book of Jeremiah"
+    ],
+    "the Book of Jeremiah addresses": [
+      "the Book of Jeremiah addresses"
+    ],
+    "the Book of Jonah": [
+      "the Book of Jonah"
+    ],
+    "the Book of Jonah describes Jonah's": [
+      "Book of Jonah",
+      "Hebrew Bible: Book of Jonah",
+      "J",
+      "Jewish Talmud: Tractate Yonah",
+      "Jonah",
+      "Jonah and the Whale",
+      "Jonah's Escape",
+      "Jonah's Mission",
+      "Jonah's Story",
+      "Jonah's Voyage",
+      "Old Testament: Jonah",
+      "The Call of Jonah",
+      "The Great Fish Story",
+      "The Jonah Narrative",
+      "The Prophet Jonah",
+      "The Story of Jonah",
+      "The Whale's Story",
+      "the Book of Jonah describes Jonah's"
+    ],
+    "the Book of Jonah emphasizes God's": [
+      "Book of Jonah",
+      "JON",
+      "Jonah's Story",
+      "The Book of Jonah",
+      "The Call of Jonah",
+      "The Great Fish Story",
+      "The Jonah Narrative",
+      "The Prophet Jonah",
+      "The Prophet Jonah's Message",
+      "The Prophet Jonah's Story",
+      "The Whale's Story",
+      "Whale's Story",
+      "the Book of Jonah emphasizes God's"
+    ],
+    "the Book of Judges": [
+      "the Book of Judges"
+    ],
+    "the Book of Kings": [
+      "the Book of Kings"
+    ],
+    "the Book of Malachi": [
+      "the Book of Malachi"
+    ],
+    "the Book of Nahum": [
+      "the Book of Nahum"
+    ],
+    "the Book of Nahum emphasizes God's": [
+      "Nah",
+      "Nahum's book",
+      "Nahum's book of denunciation",
+      "Nahum's book of prophecy",
+      "Nahum's divine judgment",
+      "Nahum's divine reproof",
+      "Nahum's divine warning",
+      "Nahum's epistle",
+      "Nahum's judgment",
+      "Nahum's message",
+      "Nahum's prophecy",
+      "Nahum's prophecy in the Bible",
+      "Nahum's prophecy of judgment",
+      "The Book of Nahum",
+      "The Nahum prophecy",
+      "The Nahum text",
+      "the Book of Nahum emphasizes God's"
+    ],
+    "the Book of Nehemiah": [
+      "the Book of Nehemiah"
+    ],
+    "the Book of Proverbs": [
+      "the Book of Proverbs"
+    ],
+    "the Book of Proverbs 7": [
+      "the Book of Proverbs 7"
+    ],
+    "the Book of Revelation": [
+      "the Book of Revelation"
+    ],
+    "the Book of Revelation and the Book of Ezekiel": [
+      "Apocalypse",
+      "Book of Revelation",
+      "Book of Revelation of Saint John",
+      "Book of Revelation of the Apocalypse",
+      "Book of Revelation of the Last Things",
+      "Rev",
+      "Rev. Jn",
+      "Revelation",
+      "RoR",
+      "The Apocalypse",
+      "The Apocalypse of John",
+      "The Apocalypse of Saint John",
+      "The Book of Revelation",
+      "The Book of Revelation of Jesus Christ",
+      "The Book of the Apocalypse",
+      "The Book of the Four",
+      "The Book of the Four Beasts",
+      "The Book of the Four Horsemen",
+      "The Book of the Four Kings",
+      "The Book of the Four Living Creatures",
+      "The Book of the Four Seals",
+      "The Book of the Four Visions",
+      "The Book of the Four Winds",
+      "The Book of the Last Judgment",
+      "The Book of the Last Things",
+      "The Book of the Revelation of John",
+      "The Great Apocalypse",
+      "The Revelation",
+      "The Revelation of John",
+      "the Book of Revelation and the Book of Ezekiel"
+    ],
+    "the Book of Revelation in the New Testament of the Christian Bible": [
+      "The Apocalypse",
+      "The Apocalypse of John",
+      "The Apocalypse of Saint John",
+      "The Apocalypse of St. John",
+      "The Book of Revelation",
+      "The Book of Revelation in the New Testament",
+      "The Book of the Apocalypse",
+      "The Book of the Last Days",
+      "The Book of the Last Judgment",
+      "The Book of the Last Prophecy",
+      "The Book of the Revelation",
+      "The Book of the Revelation of John",
+      "The Great Apocalypse",
+      "The Last Judgment",
+      "The Revelation of Jesus Christ",
+      "The Revelation of Saint John",
+      "the Book of Revelation in the New Testament of the Christian Bible"
+    ],
+    "the Book of Samuel": [
+      "the Book of Samuel"
+    ],
+    "the Book of the Nahum/Nahum's Hammond Collection": [
+      "Book of Nahum",
+      "Nahum's Book",
+      "Nahum's Book of Prophecy",
+      "Nahum's Book of Psalms",
+      "Nahum's Book of Salvation",
+      "Nahum's Commentary",
+      "Nahum's Commentary on the Book of Nahum",
+      "Nahum's Hymn",
+      "Nahum's Hymn Book",
+      "Nahum's Hymns",
+      "Nahum's Minor Prophets",
+      "Nahum's Prophecy",
+      "Nahum's Psalms",
+      "Nahum's Text",
+      "The Nahum Text",
+      "the Book of the Nahum/Nahum's Hammond Collection"
+    ],
+    "the Book of the Prophet Hosea": [
+      "HO",
+      "HOS",
+      "Hosea's",
+      "Hosea's Book",
+      "The Book of Hosea",
+      "The Book of Israel's Punishment",
+      "The Book of Judgement",
+      "The Book of the Covenant",
+      "The Book of the Reprobate",
+      "The Prophetic Book of Hosea",
+      "the Book of the Prophet Hosea"
+    ],
+    "the Book of the Prophet Hosea describes Hosea": [
+      "HB",
+      "Hos",
+      "Hosea's message",
+      "Hosea's prophecy",
+      "the Book of the Prophet Hosea describes Hosea",
+      "the book of Hosea",
+      "the book of Hosea's Israel",
+      "the book of Hosea's Israelites",
+      "the book of Hosea's call",
+      "the book of Hosea's covenant",
+      "the book of Hosea's judgment",
+      "the book of Hosea's message",
+      "the book of Hosea's prophecy",
+      "the book of Hosea's repentance",
+      "the book of Hosea's teachings",
+      "the book of Hosea's visions",
+      "the prophet Hosea's book"
+    ],
+    "the Book of the prophet": [
+      "the Book of the prophet"
+    ],
+    "the Books of the Old Testament": [
+      "Books of the Law",
+      "Books of the Old Testament",
+      "Christian Old Testament",
+      "Hebrew Bible",
+      "Hebrew Canon",
+      "Hebrew Scriptures",
+      "Hebrew Scriptures (Jewish)",
+      "Hebrew Scriptures (plural)",
+      "Jewish Bible",
+      "Jewish scriptures",
+      "Law of Moses",
+      "O.T",
+      "OT",
+      "Old Testament",
+      "Old Testament Books",
+      "Old Testament canon",
+      "Old Testaments (plural)",
+      "Pentateuch",
+      "Prophets and Poets",
+      "Tanakh",
+      "Torah",
+      "canonical collection",
+      "canonical scriptures",
+      "holy books",
+      "religious texts",
+      "sacred texts",
+      "sacred writings",
+      "scripture",
+      "the Books of the Old Testament"
+    ],
+    "the Bronze Age": [
+      "B.B.A",
+      "Bronze Age",
+      "Bronze Age civilization",
+      "Bronze Age civilization period",
+      "Bronze Age culture",
+      "Bronze Age era",
+      "Bronze Age period",
+      "Bronze Age society",
+      "Bronze Age society period",
+      "Chalcolithic period",
+      "Copper Age",
+      "Neolithic period",
+      "the Bronze Age",
+      "the Bronze Age civilization",
+      "the Bronze Age civilization period",
+      "the Bronze Age culture",
+      "the Bronze Age era",
+      "the Bronze Age period",
+      "the Bronze Age society",
+      "the Bronze Period",
+      "the Chalcolithic Age",
+      "the Copper Age",
+      "the Neolithic Age"
+    ],
+    "the Byzantine Empire": [
+      "the Byzantine Empire"
+    ],
+    "the Chaldean Catholic Church": [
+      "ACC",
+      "Assyrian",
+      "Assyrian Christian Church",
+      "Assyrian Church",
+      "Assyrian Church of the East",
+      "Chaldean Catholic",
+      "Chaldean Catholic Church",
+      "the Chaldean Catholic Church"
+    ],
+    "the Chaldean Orthodox Church": [
+      "Assyrian Christian Church",
+      "Assyrian Christian Church of the East",
+      "Assyrian Church of the East",
+      "Assyrian Church of the East (ACOE)",
+      "Assyrian Church of the East (ASH)",
+      "Assyrian Church of the Highlands and Islands",
+      "Assyrian nation",
+      "Assyrian people",
+      "Assyrian people's church",
+      "Chaldean Catholic Church",
+      "the Chaldean Orthodox Church"
+    ],
+    "the Christian Church": [
+      "the Christian Church"
+    ],
+    "the Christian Old Testament": [
+      "Christian Old Testament",
+      "Hebrew Bible",
+      "Hebrew Canon",
+      "Hebrew Scriptures",
+      "Jewish Bible",
+      "Jewish Scriptures",
+      "Law of Moses",
+      "O.T",
+      "OT",
+      "Old Covenant",
+      "Old Testament",
+      "Old Testament canon",
+      "Pentateuch",
+      "Tanakh",
+      "Tanakh (תַּנָּחָךְ, plural: תַּנָּחֵים, \"the Tanakhs\")",
+      "the Christian Old Testament"
+    ],
+    "the Church of the Holy Wisdom (Hagia Sophia": [
+      "CHS",
+      "Constantinople Cathedral",
+      "Hagia Sophia",
+      "St. Sophia",
+      "The Ancient Church",
+      "The Blue Mosque",
+      "The Blue Mosque (after its most recent restoration)",
+      "The Byzantine Cathedral",
+      "The Divine Church",
+      "The Great Church",
+      "The Holy Wisdom",
+      "The Imperial Cathedral",
+      "the Church of the Holy Wisdom (Hagia Sophia"
+    ],
+    "the Coptic Orthodox Church": [
+      "Coptic",
+      "Coptic Catholic Church",
+      "Coptic Christians",
+      "Coptic Orthodox Church",
+      "Coptic Orthodox Church of Egypt",
+      "Coptic Orthodox Church of St. Anthony the Great",
+      "Coptic Orthodox Church of St. George",
+      "Coptic Orthodox Church of St. John the Baptist",
+      "Coptic Orthodox Church of St. Mark in Alexandria",
+      "Coptic Orthodox Church of St. Mary",
+      "Coptic Orthodox Church of the Assumption",
+      "Coptic Orthodox Church of the Holy Apostles",
+      "Coptic Orthodox Church of the Holy Spirit",
+      "Coptic Orthodox Church of the Incarnation",
+      "Coptic Orthodox Church of the Trinity",
+      "Coptic Orthodox Diocese",
+      "Coptic Orthodox Patriarchate",
+      "Copts",
+      "EO",
+      "EO (Greek Orthodox)",
+      "Egyptians",
+      "Egyptians of the Orthodox Church",
+      "the Coptic Orthodox Church"
+    ],
+    "the Dead Sea": [
+      "the Dead Sea"
+    ],
+    "the Dead Sea Scrolls": [
+      "the Dead Sea Scrolls"
+    ],
+    "the Early Dynastic Period": [
+      "the Early Dynastic Period"
+    ],
+    "the Eastern Mediterranean": [
+      "Aegean",
+      "Aegean Basin",
+      "Aegean Region",
+      "Aegean Sea",
+      "Aegean Waters",
+      "Eastern Mediterranean",
+      "Eastern Mediterranean Basin",
+      "Eastern Mediterranean Region",
+      "Eastern Mediterranean Sea",
+      "Eastern Sea",
+      "Eastern Sea Region",
+      "Eastern Waters",
+      "Levantine",
+      "Levantine Region",
+      "Levantine Sea",
+      "Levantine Waters",
+      "Mediterranean",
+      "Mediterranean Sea",
+      "the Eastern Mediterranean"
+    ],
+    "the Eastern Roman Empire": [
+      "Byz",
+      "Byzantine Empire",
+      "Byzantines",
+      "Byzantium",
+      "Constantinople",
+      "Constantinopolitans",
+      "E.R.E",
+      "Eastern Roman",
+      "Eastern Roman Empire",
+      "Romain",
+      "Romaina",
+      "Romaine",
+      "Roman Empire (especially in historical contexts)",
+      "Romana",
+      "Romania",
+      "Romanus",
+      "the Eastern Roman Empire"
+    ],
+    "the Egyptian Empire": [
+      "Ancient Egypt",
+      "Egpyt",
+      "Egy",
+      "Egyp",
+      "Egypt",
+      "Egyptian civilization",
+      "Egyptology",
+      "Graeco-Roman Egypt",
+      "Hyksos period",
+      "Middle Kingdom",
+      "Misraim",
+      "Misri",
+      "Misriach",
+      "Misriah",
+      "New Kingdom",
+      "Nile civilization",
+      "Old Egypt",
+      "Old Kingdom",
+      "Pharaohs",
+      "Pharaonic Egypt",
+      "the Egyptian Empire"
+    ],
+    "the Epic of Gilgamesh": [
+      "EPG",
+      "EPIC",
+      "Gilgamesh Epic",
+      "The Babylonian Epic of Gilgamesh",
+      "The Epic of Gilgamesh Tablet I",
+      "The Epic of Gilgamesh Tablet II",
+      "The Epic of Gilgamesh Tablet III",
+      "The Epic of Gilgamesh Tablet IV",
+      "The Epic of Gilgamesh and Enkidu",
+      "The Epic of Gilgamesh in Babylonian",
+      "The Epic of the Hero King",
+      "The Epic of the King of Uruk",
+      "The Gilgamesh Epic",
+      "The Gilgamesh Epic Text",
+      "the Epic of Gilgamesh"
+    ],
+    "the Euphrates River": [
+      "Arvand Rud",
+      "Euphrates River",
+      "FCR",
+      "Fertile Crescent",
+      "Hulwan",
+      "Jazirah",
+      "Mesopotamia",
+      "Mesopotamian River",
+      "Shara",
+      "Shara al-Jazira",
+      "Shatt al-Arab",
+      "Tigris",
+      "Tigris River",
+      "Tigris and Euphrates River",
+      "the Euphrates River"
+    ],
+    "the Fertile Crescent": [
+      "ANR",
+      "Akk",
+      "Akkadian Empire",
+      "Ancient Near East",
+      "Ancient Near East Region",
+      "Ancient Near Region",
+      "Ancient Orient",
+      "Assyria",
+      "Babylon",
+      "Canaan",
+      "Chaldea",
+      "Chaldean Empire",
+      "Ebla",
+      "FNCR",
+      "Fertile Crescent",
+      "Fertile Crescent Region",
+      "Mesopotamia",
+      "Sumer",
+      "Ur",
+      "the Fertile Crescent"
+    ],
+    "the First Temple": [
+      "the First Temple"
+    ],
+    "the Garden of Eden": [
+      "the Garden of Eden"
+    ],
+    "the Giza Plateau": [
+      "the Giza Plateau"
+    ],
+    "the Great Flood": [
+      "the Great Flood"
+    ],
+    "the Great Jewish Exile": [
+      "the Great Jewish Exile"
+    ],
+    "the Great Pyramid of": [
+      "the Great Pyramid of"
+    ],
+    "the Great Pyramid of Khufu": [
+      "Cheops",
+      "Giza Pyramid",
+      "Great Pyramid of Giza",
+      "Kef",
+      "Khafre",
+      "Khufu Pyramid",
+      "Kufu",
+      "Menkaure",
+      "Pyramid of Cheops",
+      "Pyramid of Giza",
+      "Pyramid of Khafre",
+      "Pyramid of Khufu",
+      "Pyramid of Menkaure",
+      "Pyramid of the Fourth King",
+      "Pyramid of the Great Builder",
+      "Pyramid of the Sun",
+      "Pyramid of the Sun God",
+      "Pyramid of the Sun God Ra-Khepri",
+      "Pyramid of the Sun and Moon",
+      "ancient Egyptian pyramids",
+      "monumental tomb",
+      "pyramidion",
+      "royal pyramid",
+      "royal tomb",
+      "the Great Pyramid of Khufu"
+    ],
+    "the Great Temple": [
+      "the Great Temple"
+    ],
+    "the Great Tribulation": [
+      "GT",
+      "GTR",
+      "GTT",
+      "The Final Judgment",
+      "The Great Apostasy",
+      "The Great Harlotry",
+      "The Great Judgment",
+      "The Great Persecution",
+      "The Great Times",
+      "The Great Times of Sorrows",
+      "The Great Times of Trouble",
+      "The Great Tribulation Period",
+      "The Great Wrath",
+      "The Last Days",
+      "The Last Days of the World",
+      "The Tribulation",
+      "the Great Tribulation"
+    ],
+    "the Great Ziggurat": [
+      "the Great Ziggurat"
+    ],
+    "the Hanging Gardens": [
+      "the Hanging Gardens"
+    ],
+    "the Hanging Gardens of Babylon": [
+      "the Hanging Gardens of Babylon"
+    ],
+    "the Hattusas Archaeological Site": [
+      "the Hattusas Archaeological Site"
+    ],
+    "the Hattusas Necropolis": [
+      "the Hattusas Necropolis"
+    ],
+    "the Hattusas Stela": [
+      "the Hattusas Stela"
+    ],
+    "the Hattusas Temple": [
+      "the Hattusas Temple"
+    ],
+    "the Hebrew Bible (Old Testament": [
+      "Christian Old Testament",
+      "Hebrew Bible",
+      "Hebrew Canon",
+      "Hebrew Scriptures",
+      "Hebrew Scriptures (Old Testament)",
+      "Hebrew Scriptures (Old)",
+      "Hebrew Scriptures (Tanach)",
+      "Hebrew Scriptures (Tanakh)",
+      "Hebrew Scriptures (in a more specific context)",
+      "Jewish Bible",
+      "Jewish Scriptures",
+      "O.T",
+      "OT",
+      "Old Testament",
+      "Old Testament canon",
+      "Tanakh",
+      "the Hebrew Bible (Old Testament"
+    ],
+    "the Hittite Empire": [
+      "Anatolian Empire",
+      "Anatolian Kingdom",
+      "Hitties",
+      "Hittite Alliance",
+      "Hittite Alliance (historical)",
+      "Hittite Confederacy",
+      "Hittite Confederacy (historical)",
+      "Hittite Confederacy (mythical)",
+      "Hittite Confederacy (political entity)",
+      "Hittite Empire",
+      "Hittite Kingdom",
+      "Hittite Kingdoms",
+      "Hittite Kingdoms (historical)",
+      "Hittite Kingdoms (mythical)",
+      "Hittite Kingdoms (plural)",
+      "Hittite League",
+      "Hittite civilization",
+      "Hittites",
+      "Hittites (historical dynasty)",
+      "Hittites (historical empire)",
+      "Hittites (historical state)",
+      "Hittites (historical)",
+      "Hittites (mythical)",
+      "Hittites (mythological nation)",
+      "Hittites (mythological people)",
+      "Hittites (mythological)",
+      "Hittites (plural)",
+      "Hittites (proper noun)",
+      "the Hittite Empire"
+    ],
+    "the Hittite Laws": [
+      "the Hittite Laws"
+    ],
+    "the Hittite Royal Annals": [
+      "the Hittite Royal Annals"
+    ],
+    "the Holy City": [
+      "the Holy City"
+    ],
+    "the Holy Land": [
+      "the Holy Land"
+    ],
+    "the House of Wisdom": [
+      "the House of Wisdom"
+    ],
+    "the Ishtar Gate": [
+      "Babylonian Gate",
+      "Babylonian Gate of Ishtar",
+      "Gate of Ishtar",
+      "Hittite Gate",
+      "I.G",
+      "Ishtar Enchiridion",
+      "Ishtar Gate",
+      "Ishtar Passage",
+      "Ishtar Portico",
+      "Ishtar Threshold",
+      "Ishtar's Gate",
+      "the Ishtar Gate"
+    ],
+    "the Ishtar Gate Processional Way": [
+      "the Ishtar Gate Processional Way"
+    ],
+    "the Ishtar Tower": [
+      "the Ishtar Tower"
+    ],
+    "the Jerusalem Temple": [
+      "Al-Aqsa Mosque and Temple Mount",
+      "Holy of Holies",
+      "JTS",
+      "JU",
+      "JUW",
+      "Solomon's Temple",
+      "Temple Mount",
+      "The First Temple",
+      "The Holy Place",
+      "The Second Temple",
+      "The Temple Mount",
+      "The Temple of David",
+      "The Temple of Joshua",
+      "The Temple of Solomon",
+      "The ancient Jewish holy place",
+      "The ancient Jewish sanctuary",
+      "The ancient Jewish sanctuary complex",
+      "The ancient Jewish temple",
+      "The ancient Jewish temple complex",
+      "The ancient Jewish temple site",
+      "The site of the First and Second Temples",
+      "WTC",
+      "Western Wall",
+      "the Jerusalem Temple"
+    ],
+    "the Jewish Kingdom": [
+      "the Jewish Kingdom"
+    ],
+    "the Jewish Kingdom of Judah": [
+      "Ancient Israel",
+      "Biblical Israel",
+      "Israel",
+      "Jud",
+      "Judah",
+      "Judea",
+      "Kingdom of Israel",
+      "Kingdom of Judah",
+      "The Kingdom of Israel (in historical contexts)",
+      "The Kingdom of Judah",
+      "The Kingdom of the Ten Tribes",
+      "The Land of Israel",
+      "The Land of Judah",
+      "The Southern Kingdom",
+      "YKJ",
+      "Yehuda",
+      "the Jewish Kingdom of Judah"
+    ],
+    "the Jewish Rebellion": [
+      "the Jewish Rebellion"
+    ],
+    "the Jewish Revolt": [
+      "First Jewish Revolt",
+      "Jewish insurrection",
+      "Jewish insurrection of 66-73 CE",
+      "Jewish rebellion",
+      "Jewish rebellion against Rome",
+      "Jewish rebellion against the Romans in Judea",
+      "Jewish rebellion of 70 CE",
+      "Jewish revolt",
+      "Jewish revolt against Rome",
+      "Jewish revolt against the Romans",
+      "Jewish revolt of 66-73",
+      "Jewish revolt of 66-73 CE",
+      "Jewish revolt of 70",
+      "Jewish revolt of 70 CE",
+      "Jewish revolt of the First Jewish-Roman War",
+      "Jewish revolt of the Jewish War",
+      "Jewish uprising",
+      "Jewish war",
+      "Judean revolt",
+      "the Jewish Revolt"
+    ],
+    "the Jewish Uprising": [
+      "the Jewish Uprising"
+    ],
+    "the Judean Desert": [
+      "Arava Plain",
+      "DSD",
+      "Dead Sea",
+      "Dead Sea Scrolls",
+      "Dead Sea Scrolls site",
+      "JD",
+      "Judean Desert",
+      "Qumran Caves",
+      "Wadi El Wali",
+      "Wadi Murabba'at",
+      "Wadi Qumran",
+      "ancient desert",
+      "arid region",
+      "arid wasteland",
+      "barren land",
+      "desert landscape",
+      "rocky terrain",
+      "the Judean Desert",
+      "wilderness"
+    ],
+    "the Judean Torah": [
+      "Hebrew Bible",
+      "Hebrew Law",
+      "Hebrew Scriptures",
+      "Jewish Bible",
+      "Jewish Law",
+      "Jewish Scriptures",
+      "Law of Moses",
+      "OT",
+      "Old Testament",
+      "Pentateuch",
+      "Tanach",
+      "Tanakh",
+      "The Hebrew Bible",
+      "The Hebrew Scriptures",
+      "The Jewish Scriptures",
+      "The Law",
+      "The Law of Moses",
+      "The Old Testament",
+      "The Pentateuch",
+      "The Tanakh",
+      "The Torah",
+      "Tora",
+      "Torah",
+      "the Judean Torah"
+    ],
+    "the Justinianic Basilica Cistern": [
+      "the Justinianic Basilica Cistern"
+    ],
+    "the Kingdom of Israel": [
+      "the Kingdom of Israel"
+    ],
+    "the Kingdom of Judah": [
+      "Judah",
+      "Judea",
+      "Kingdom of Judah",
+      "Yehuda",
+      "Yehudah",
+      "the Kingdom of Judah"
+    ],
+    "the Land of Israel": [
+      "Biblical land",
+      "Biblical land of Israel",
+      "Canaan",
+      "Holy City",
+      "Holy Land",
+      "Israel",
+      "J Palestine",
+      "JU",
+      "JWs",
+      "Jewish homeland",
+      "Jordan",
+      "Judea",
+      "Land of Israel",
+      "Palestine",
+      "Sacred Land",
+      "Samaria",
+      "West Bank",
+      "Zion",
+      "the Land of Israel"
+    ],
+    "the Levantine Basin": [
+      "Anatolian plateau",
+      "Eastern Anatolia",
+      "Eastern Anatolian region",
+      "Eastern Mediterranean",
+      "Eastern Mediterranean region",
+      "Levant",
+      "Levantine area",
+      "Levantine region",
+      "Middle East",
+      "Middle East region",
+      "Near East",
+      "Near East region",
+      "the Levantine Basin"
+    ],
+    "the Maccabean Revolt": [
+      "JWR",
+      "Jewish War",
+      "Jewish insurrection",
+      "Jewish insurrection against Seleucid rule",
+      "Jewish rebellion",
+      "Jewish revolt",
+      "Jewish revolt against Antiochus IV",
+      "Jewish revolt against Greek rule",
+      "Jewish uprising against Ptolemy V Epiphanes",
+      "Jewish war of independence",
+      "Jewish war of liberation",
+      "Maccabean Revolt",
+      "Maccabean uprising",
+      "The Hasmonean Revolt",
+      "The Jewish Rebellion",
+      "The Jewish Uprising",
+      "The Jewish War",
+      "The Jewish War of Independence",
+      "The Maccabean Rebellion",
+      "The Revolt of the Jews",
+      "the Maccabean Revolt"
+    ],
+    "the Medo-Persian Empire": [
+      "A.P.E",
+      "A.P.E. (Achaemenid)",
+      "A.P.E. (Ancient Persian Empire)",
+      "Achaemenid",
+      "Achaemenid (from Achaemenid Empire)",
+      "Achaemenid Empire",
+      "Achaemenid Persia",
+      "Achaemenid Persia (from Achaemenid Empire)",
+      "Medean Empire",
+      "Median Empire",
+      "Median Empire (historical)",
+      "Persian",
+      "Persian Empire",
+      "Persian Empire (ancient name)",
+      "Persian Empire (ancient)",
+      "Persian Empire (antiquity)",
+      "Persian Empire (historical)",
+      "Persian Empire (medieval)",
+      "Persian Empire under Cyrus the Great",
+      "Persian Empire under Cyrus the Great (historical)",
+      "Persian Kingdom",
+      "Persian Kingdom (historical)",
+      "Persian Kingdom of Lydia",
+      "the Medo-Persian Empire"
+    ],
+    "the Middle Assyrian Empire": [
+      "Akkadian Empire",
+      "Ancient Assyria",
+      "Assur",
+      "Assurians",
+      "Assyrian Empire",
+      "Assyrian civilization",
+      "Assyrian heartland",
+      "Assyrian kingdom",
+      "Assyrian nation",
+      "Assyrian people",
+      "Imperial Assyria",
+      "Imperial Assyrians",
+      "OA",
+      "OA Empire",
+      "Old Assyrian",
+      "Old Assyrian Empire",
+      "Old Assyrian civilization",
+      "Old Assyrian state",
+      "Old-Assyrian",
+      "the Middle Assyrian Empire"
+    ],
+    "the Middle East": [
+      "the Middle East"
+    ],
+    "the Mongol Empire": [
+      "Golden Horde",
+      "Khaganate",
+      "Khaganate of the Mongols",
+      "MONG",
+      "Mong. (short for Mongol)",
+      "Mongol",
+      "Mongol Conquests",
+      "Mongol Empire (official name)",
+      "Mongol Empire (official)",
+      "Mongol Empire of Genghis Khan",
+      "Mongol Empire of the Great Khan",
+      "Mongol Empire of the Steppe",
+      "Mongol State",
+      "Mongols",
+      "Tartar",
+      "Tatar",
+      "Tatar Empire",
+      "Xiong Yuan",
+      "the Mongol Empire"
+    ],
+    "the Mosaic Law": [
+      "Halacha",
+      "Halakha",
+      "Hebrew law",
+      "J. Law",
+      "Jewish canon law",
+      "Jewish civil law",
+      "Jewish law",
+      "Jewish religious law",
+      "Jewish religious statutes",
+      "Jewish statutes",
+      "Jewish tradition",
+      "Mosaic code",
+      "Mosaic law",
+      "OT Law",
+      "Old Testament law",
+      "Rabbinic law",
+      "Talmudic law",
+      "Tora",
+      "Torah",
+      "Torah law",
+      "the Mosaic Law"
+    ],
+    "the Near East": [
+      "the Near East"
+    ],
+    "the Neo-Assyrian Empire": [
+      "Assyrian Empire",
+      "Empire of Ashurbanapyl",
+      "Empire of Ashurbanipal",
+      "Empire of Sargon II",
+      "Empire of Tiglath-Pileser III",
+      "Empire of the Mighty Conqueror",
+      "Neo-Assyrian Empire",
+      "Neo-Assyrian civilization",
+      "Neo-Assyrian empire (historical)",
+      "Neo-Assyrian empire (mythological)",
+      "Neo-Assyrian empire of Ashurbanipal",
+      "Neo-Assyrian empire of Sargon II",
+      "Neo-Assyrian empire of Tiglath-Pileser III",
+      "Neo-Assyrian empire of the 9th century BC",
+      "Neo-Assyrian empire under Ashurbanipal",
+      "Neo-Assyrian empire under Tiglath",
+      "Neo-Assyrian kingdom",
+      "Neo-Assyrian kingdom (historical)",
+      "Neo-Assyrian kingdom (mythical)",
+      "Neo-Assyrian military empire",
+      "Neo-Assyrian military power",
+      "Neo-Assyrian period",
+      "Neo-Assyrian period (historical)",
+      "Neo-Assyrian state",
+      "Old Assyrian Empire",
+      "the Neo-Assyrian Empire"
+    ],
+    "the Nile Delta": [
+      "the Nile Delta"
+    ],
+    "the Nile River": [
+      "the Nile River"
+    ],
+    "the Nile Valley": [
+      "the Nile Valley"
+    ],
+    "the Nineveh Governorate": [
+      "Al-Mosul",
+      "Historical: Nineveh, Niniveh, Nisibin, Mosul",
+      "Modern: Mosul Governorate, NGA",
+      "Mosul",
+      "Mosul Governorate",
+      "NGA",
+      "Nawa",
+      "Ninawa",
+      "Ninawa Governorate",
+      "Nineveh",
+      "Nineveh Governorate",
+      "Nineveh Province",
+      "Niniveh",
+      "Nisibin",
+      "the Nineveh Governorate"
+    ],
+    "the Nineveh Plain": [
+      "the Nineveh Plain"
+    ],
+    "the Old Assyrian Empire": [
+      "Assyrians",
+      "OS",
+      "OS Civilization",
+      "OS Empire",
+      "OS Kingdom",
+      "OS State",
+      "Old Assyrian Empire",
+      "Old Assyrian civilization",
+      "Old Assyrian civilization of the early Bronze Age",
+      "Old Assyrian civilization of the first millennium BCE",
+      "Old Assyrian civilization of the late Bronze Age",
+      "Old Assyrian civilization of the second millennium BCE",
+      "Old Assyrian civilization of the third millennium BCE",
+      "Old Assyrian empire of the Late Bronze Age",
+      "Old Assyrian kingdom",
+      "Old Assyrian people",
+      "Old Assyrian state",
+      "Old Assyrians",
+      "the Old Assyrian Empire"
+    ],
+    "the Old City": [
+      "the Old City"
+    ],
+    "the Old Testament": [
+      "Hebrew Bible",
+      "Hebrew Bible (in full: \"Biblia Hebraica\" in Latin)",
+      "Hebrew Scriptures",
+      "Hebrew Scriptures (in full: \"Tanach\" in Hebrew)",
+      "Hebrew Scriptures (in plural)",
+      "Hebrew canon",
+      "Jewish Scriptures",
+      "Law of Moses",
+      "OT",
+      "Old Covenant",
+      "Old Testament",
+      "Old Testaments (plural)",
+      "Pentateuch",
+      "Tanakh",
+      "canonical scripture",
+      "canonical text",
+      "divine scripture",
+      "holy book",
+      "holy writ",
+      "religious text",
+      "sacred scripture",
+      "sacred text",
+      "scripture",
+      "scripture canon",
+      "the Old Testament"
+    ],
+    "the Old Testament of the Bible": [
+      "Christian Old Testament",
+      "Hebrew Bible",
+      "Hebrew Bible (in full: \"Biblia Hebraica\" in Latin)",
+      "Hebrew Scriptures",
+      "Hebrew Scriptures (in Jewish tradition)",
+      "Jewish Scriptures",
+      "Law of Moses",
+      "O.T",
+      "OT",
+      "Old Covenant",
+      "Old Testament",
+      "Pentateuch",
+      "Tanakh",
+      "The Hebrew Bible",
+      "The Hebrew Bible (in full)",
+      "The Hebrew Scriptures",
+      "The Law of Moses",
+      "The Old Testament",
+      "The Pentateuch",
+      "The Prophets and Writings",
+      "the Old Testament of the Bible"
+    ],
+    "the Old Testament of the Christian Bible": [
+      "Christian Old Testament",
+      "Hebrew Bible",
+      "Hebrew Scriptures",
+      "Jewish Bible",
+      "Jewish Scriptures",
+      "Law of Moses",
+      "O.T",
+      "OT",
+      "Old Covenant",
+      "Old Testament",
+      "Old Testament canon",
+      "Pentateuch",
+      "Tanakh",
+      "Tanakh (תַּנָּחָךְ, plural: תַּנָּחֵים, \"the Ten Commandments\")",
+      "The Hebrew Bible",
+      "The Hebrew Scriptures",
+      "The Law",
+      "The Old Testament",
+      "The Old Testament Books",
+      "The Pentateuch",
+      "the Old Testament of the Christian Bible"
+    ],
+    "the Parthian Empire": [
+      "Arsacid Empire",
+      "Arsacid Empire of Persia",
+      "Arsacid Kingdom of Persia",
+      "Arsacid Persia",
+      "Arsacid civilization",
+      "Arsacid confederacy",
+      "Arsacid dynasty",
+      "Arsacid dynasty of Persia",
+      "Arsacid realm",
+      "Arsacid rulers",
+      "Pahlavi dynasty",
+      "Parthia",
+      "Parthia the Great",
+      "Parthian Empire",
+      "Parthian Kingdom",
+      "Parthian Kingdom of Persia",
+      "Parthian Persia",
+      "Parthian civilization",
+      "Parthian civilization state",
+      "Parthian confederacy",
+      "Parthian confidetals",
+      "Parthian culture",
+      "Parthian dynasty",
+      "Parthian empire of the Medes",
+      "Parthian empire proper",
+      "Parthian rulers",
+      "Parthian rulership",
+      "Parthian state",
+      "Sassanid Empire (after the Parthian period)",
+      "Sassanid dynasty",
+      "the Parthian Empire"
+    ],
+    "the Pergamon Altar": [
+      "Grecian Pantheon (for Greek Pantheon)",
+      "Greek (for Greek)",
+      "Greek Monument",
+      "Greek Pantheon",
+      "Greek Pantheon Museum",
+      "Greek Sanctuary",
+      "Greek Sanctuary Artifacts",
+      "Greek Shrine",
+      "Greek Temple",
+      "Greek Temple Museum",
+      "Hellenistic Artifacts",
+      "Hellenistic Artifacts Exhibition",
+      "Perg. (for Pergamon)",
+      "Pergamon Altar",
+      "Pergamon Altar of Zeus",
+      "Pergamon Altar of Zeus and Athena",
+      "Pergamon Mosaic",
+      "Pergamon Mosaic Floor",
+      "Pergamon Museum Artifact",
+      "Pergamon Museum Treasure",
+      "Pergamon Panorama",
+      "Pergamon Panorama Room",
+      "Pergamon Statue",
+      "the Pergamon Altar"
+    ],
+    "the Pergamon Mosaic Floor": [
+      "the Pergamon Mosaic Floor"
+    ],
+    "the Pergamon Museum": [
+      "the Pergamon Museum"
+    ],
+    "the Pergamon Museums": [
+      "GRCM (Greek and Roman Cultures)",
+      "GRO (Greek and Roman Antiquities)",
+      "Museum of Antiquities",
+      "Museum of Greek and Roman Antiquities",
+      "Museum of Greek and Roman Art",
+      "Museum of the Ancient Orient",
+      "Museum of the Ancient World",
+      "Museum of the Berlin State Museums",
+      "Museum of the Greek and Roman Empires",
+      "Museum of the Hittites",
+      "Museum of the Hittites and Mycenaeans",
+      "Museum of the Pantheon of Gods",
+      "Pergamon Museum",
+      "Pergamon Museums",
+      "the Pergamon Museums"
+    ],
+    "the Pergamon Palace": [
+      "the Pergamon Palace"
+    ],
+    "the Persepolis Fortification System": [
+      "PFS",
+      "Persepolis Bastion System",
+      "Persepolis Citadel",
+      "Persepolis Enclosure",
+      "Persepolis Fortification",
+      "Persepolis Fortification System",
+      "Persepolis Gate System",
+      "Persepolis Structure",
+      "Persepolis Walls",
+      "Persepolis Walls and Gate System",
+      "Persepolis gates",
+      "Persian Gate System",
+      "Persian Imperial City System",
+      "Persian imperial city",
+      "the Persepolis Fortification System"
+    ],
+    "the Persian Empire": [
+      "the Persian Empire"
+    ],
+    "the Plaza of the Pillars": [
+      "the Plaza of the Pillars"
+    ],
+    "the Ptolemaic Kingdom": [
+      "Egypt under Ptolemy",
+      "Pto. (for Ptolemy)",
+      "Ptolemaic Egypt",
+      "Ptolemaic Egypt under Ptolemy",
+      "Ptolemaic Empire",
+      "Ptolemaic civilization",
+      "Ptolemaic dynasty",
+      "Ptolemaic dynasty in Egypt",
+      "Ptolemaic era",
+      "Ptolemaic era in Egypt",
+      "Ptolemaic kingdom",
+      "Ptolemaic kingdom in Egypt",
+      "Ptolemaic period",
+      "Ptolemaic period in Egypt",
+      "Ptolemaic rule",
+      "Ptolemaic rule in Egypt",
+      "Ptolemaic society",
+      "Ptolemaic state",
+      "Ptolemaic state in Egypt",
+      "the Ptolemaic Kingdom"
+    ],
+    "the Punic Wars": [
+      "African Wars",
+      "Carthaginian Campaigns",
+      "Carthaginian Conflict",
+      "Carthaginian Wars",
+      "First Great War",
+      "First Punic Conflict",
+      "First Punic War",
+      "Hannibalic Wars",
+      "P.C.W",
+      "PCW",
+      "Punic Conflict",
+      "Punic Wars",
+      "Second Great War",
+      "Second Punic War",
+      "Sicilian Wars",
+      "the Punic Wars"
+    ],
+    "the Qumran Caves": [
+      "the Qumran Caves"
+    ],
+    "the Restoration of the Kingdom of Judah": [
+      "the Restoration of the Kingdom of Judah"
+    ],
+    "the Royal Gate": [
+      "the Royal Gate"
+    ],
+    "the Royal Road": [
+      "the Royal Road"
+    ],
+    "the Royal Tomb": [
+      "the Royal Tomb"
+    ],
+    "the Royal Tomb of Ashurbanipal": [
+      "the Royal Tomb of Ashurbanipal"
+    ],
+    "the Sassanid Empire": [
+      "Persian Empire",
+      "Persian Empire (ancient)",
+      "Persian Empire (historical)",
+      "Persian Empire of Persia",
+      "Persian Empire of Sassan",
+      "Persian Kingdom",
+      "Persian Sassanid",
+      "Persian Sassanids",
+      "Persian dynasty",
+      "Sass",
+      "Sassan",
+      "Sassanian Empire",
+      "Sassanid",
+      "Sassanid Dynasty",
+      "Sassanid Empire",
+      "Sassanid Empire (historical)",
+      "Sassanid Kingdom",
+      "Sassanid Kingdom (historical)",
+      "Sassanid state",
+      "ancient Persian Empire",
+      "the Sassanid Empire"
+    ],
+    "the Second Temple": [
+      "Hasmonean era",
+      "Hasmonean period",
+      "Hasmonean temple",
+      "Hellenistic Judaism",
+      "Herod's temple",
+      "Herodian religion",
+      "Jerusalem Temple",
+      "Jewish Temple in Jerusalem",
+      "Jewish diaspora",
+      "Judean Temple",
+      "Lysias temple",
+      "Second Temple Christianity",
+      "Second Temple Judaism",
+      "Second Temple period",
+      "Second Temple period temple",
+      "Second Temple sects",
+      "T.C. (for \"the Second Temple\")",
+      "T.S.T. (for \"the Second Temple period\")",
+      "Temple of Antiochus IV",
+      "Temple of Lysias",
+      "Temple of Solomon",
+      "Temple of the Great Hyrax",
+      "Temple of the Hasmoneans",
+      "Temple of the Jews",
+      "Temple of the Jews in Jerusalem",
+      "Temple of the Maccabees",
+      "the Second Temple"
+    ],
+    "the Second Temple Dynasty": [
+      "the Second Temple Dynasty"
+    ],
+    "the Second Temple era": [
+      "2TC",
+      "2TE",
+      "2nd Temple",
+      "Second Temple",
+      "Second Temple Christianity",
+      "Second Temple Judaism",
+      "Second Temple era",
+      "Second Temple period",
+      "the Second Temple era"
+    ],
+    "the Seleucid Empire": [
+      "ASR",
+      "Antediluvian Empire",
+      "Antigonus II Gonatas",
+      "Antigonus Kingdom of Macedonia and Syria",
+      "Antioch",
+      "Antiochus Empire",
+      "Antiochus III",
+      "Antiochus III the Great",
+      "Antiochus IV Epiphanes",
+      "Antiochus the Great",
+      "Antiochus the Last",
+      "Hellenistic Empire",
+      "Hellenistic Kingdom",
+      "Hellenistic Kingdom of Syria",
+      "Seleucid Dynasty",
+      "Seleucid Empire",
+      "Seleucid Kingdom",
+      "Seleucid Kingdom of Syria",
+      "Seleucid Republic",
+      "Seleucid Republic of Asia",
+      "Syria",
+      "Syrian Confederacy",
+      "Syrian Empire",
+      "the Seleucid Empire"
+    ],
+    "the Seljuk Turks": [
+      "Anatolian Turks",
+      "Muslim Turks",
+      "Oghuz Turks",
+      "Oghuz confederacy",
+      "Persianized Turks",
+      "Sel",
+      "Seldjuk",
+      "Seljuk",
+      "Seljuk Caliphate",
+      "Seljuk Empire",
+      "Seljuk Turks",
+      "Seljukians",
+      "Seljukids",
+      "Seljuks",
+      "Turcomans",
+      "Turkic people",
+      "Turkic tribes",
+      "Turkmen",
+      "ZS",
+      "Zengid Dynasty",
+      "Zengids",
+      "the Seljuk Turks"
+    ],
+    "the Seven Wonders of Ancient Iraq": [
+      "the Seven Wonders of Ancient Iraq"
+    ],
+    "the Southern Kingdom": [
+      "the Southern Kingdom"
+    ],
+    "the Step Pyramid": [
+      "the Step Pyramid"
+    ],
+    "the Stone Pillars": [
+      "Ancient Monuments",
+      "Ancient Pillars",
+      "Ancient Structures",
+      "Monuments of Time",
+      "Prehistoric Monoliths",
+      "Prehistoric Monuments",
+      "Stone Monuments",
+      "The Ancient Monuments",
+      "The Ancient Pillars",
+      "The Ancient Pillars of Time",
+      "The Prehistoric Monoliths",
+      "The Prehistoric Monuments",
+      "The Stone Monuments",
+      "The Timeless Pillars",
+      "Timeless Landmarks",
+      "Timeless Monuments",
+      "the Stone Pillars"
+    ],
+    "the Stone Pillars of Babylon": [
+      "the Stone Pillars of Babylon"
+    ],
+    "the Tablets of Law": [
+      "the Tablets of Law"
+    ],
+    "the Temple Courtyard": [
+      "the Temple Courtyard"
+    ],
+    "the Temple Mount": [
+      "Al Haram",
+      "Al Haram Mosque",
+      "Al-Aqsa",
+      "Al-Aqsa Mosque and Dome of the Rock",
+      "Al-Quds Mosque",
+      "City of David",
+      "Haram",
+      "Haram Mosque",
+      "Mount of Olives",
+      "Temple Mount",
+      "Temple Mount Mosque",
+      "WTC",
+      "Western Wall",
+      "the Temple Mount"
+    ],
+    "the Temple of Bel": [
+      "the Temple of Bel"
+    ],
+    "the Temple of Ishtar": [
+      "Akkadian gods",
+      "Aphrodite",
+      "Astarte",
+      "Astarte Hyriphorus",
+      "Attis",
+      "Baal",
+      "Eshmun",
+      "Eshnunna",
+      "Goddess of fertility and love",
+      "Goddess of fertility and war",
+      "Goddesses of love and war",
+      "Hathor",
+      "Hecate",
+      "Hestia",
+      "IT",
+      "ITT",
+      "Inanna",
+      "Inanna's Gate",
+      "Inanna-Ishtar",
+      "Ishtar",
+      "Ishtar Gate",
+      "Isidora",
+      "Mesopotamian deities",
+      "Semiramis",
+      "Semitic goddesses",
+      "Sumerian gods",
+      "Tammuz",
+      "the Temple of Ishtar"
+    ],
+    "the Temple of Marduk": [
+      "Babylonian god temple",
+      "Babylonian god's temple",
+      "Babylonian shrine",
+      "Babylonian temple",
+      "Babylonian temple of Marduk",
+      "Babylonian ziggurat",
+      "MTM",
+      "Marduk's sanctuary",
+      "Marduk's shrine",
+      "Marduk's temple",
+      "Ziggurat of Babylon",
+      "Ziggurat of Marduk",
+      "Ziggurat of the god Marduk",
+      "Ziggurat of the gods",
+      "temple of Marduk",
+      "the Temple of Marduk"
+    ],
+    "the Temple of the Sun": [
+      "the Temple of the Sun"
+    ],
+    "the Ten Plagues": [
+      "the Ten Plagues"
+    ],
+    "the Third Punic War": [
+      "Berber War",
+      "Carthaginian War",
+      "Carthaginian War III",
+      "PCW",
+      "Phoenician War",
+      "Punic War III",
+      "Punic Wars",
+      "Punic Wars (often used in historical contexts)",
+      "Third Carthaginian War",
+      "Third Punic Conflict",
+      "Third Punic War",
+      "Third Punic War (the most common)",
+      "War of Carthage Against Rome",
+      "War of Independence by Carthage",
+      "War of Phoenician Independence",
+      "War of the Berbers",
+      "War of the Carthaginian Independence",
+      "War of the Carthaginian Republic",
+      "War of the Carthaginians Against Rome",
+      "War of the Phoenician War",
+      "War of the Punic Wars (a common abbreviation)",
+      "War of the Third Republic (historical context)",
+      "the Third Punic War"
+    ],
+    "the Tigris River": [
+      "the Tigris River"
+    ],
+    "the Tower of Babel": [
+      "the Tower of Babel"
+    ],
+    "the Tree of the Knowledge of Good and Evil": [
+      "the Tree of the Knowledge of Good and Evil"
+    ],
+    "the Umayyad Caliphate": [
+      "the Umayyad Caliphate"
+    ],
+    "the Western Wall Tunnel": [
+      "the Western Wall Tunnel"
+    ],
+    "the White Nile": [
+      "the White Nile"
+    ],
+    "Çatalhöyük": [
+      "Çatalhöyük"
+    ]
+  },
+  "entity_clusters": [
+    [
+      "\"The Iliad"
+    ],
+    [
+      "1 Samuel"
+    ],
+    [
+      "Achaemenid",
+      "Achaemenid Empire: Established",
+      "Eastern Mediterranean",
+      "Egypt",
+      "Egyptian",
+      "Iran",
+      "Levant",
+      "North Africa",
+      "Persia",
+      "Persian",
+      "The Achaemenid Empire",
+      "Upper Egypt",
+      "Western Asia",
+      "the Achaemenid Empire",
+      "the Achaemenid Empire's"
+    ],
+    [
+      "Aeneas"
+    ],
+    [
+      "Aeneas the Poet"
+    ],
+    [
+      "Aeneid"
+    ],
+    [
+      "Aeschylus"
+    ],
+    [
+      "Afroasiatic"
+    ],
+    [
+      "Akhenaten"
+    ],
+    [
+      "Akhetaten"
+    ],
+    [
+      "Akkadian",
+      "Arabia",
+      "Arabian Peninsula",
+      "Aramaic",
+      "Ashurbanipal",
+      "Assyria",
+      "Assyrian",
+      "Assyrian Christian",
+      "Assyrian Christians",
+      "Assyrian Empire",
+      "Assyrian Neo-Aramaic",
+      "Assyrians",
+      "Babel",
+      "Babylon",
+      "Babylonia",
+      "Babylonian",
+      "Babylonians",
+      "Chaldean",
+      "Chaldean Catholic Church",
+      "Chaldeans",
+      "Christian Assyrian",
+      "Epic of Gilgamesh",
+      "Euphrates River",
+      "Gilgamesh",
+      "Iraq",
+      "Iraqi",
+      "Israel",
+      "Israelite",
+      "Israelites",
+      "Jerusalem",
+      "Judea",
+      "Kingdom of Israel",
+      "Mesopotamia",
+      "Mesopotamian",
+      "Mesopotamian River",
+      "Mosul",
+      "Neo-Assyrian",
+      "Neo-Assyrian Empire",
+      "Roman-Jewish",
+      "Samaria",
+      "Sumer",
+      "Sumerian",
+      "Sumerians",
+      "Syriac",
+      "The Arabian Peninsula",
+      "The Assyrian Empire",
+      "The Assyrian Empire's",
+      "the Akkadian Empire",
+      "the Akkadian Empire's",
+      "the Ancient Church of the East",
+      "the Arabian Peninsula",
+      "the Assyrian Christian Church",
+      "the Assyrian Church of the East Patriarchate",
+      "the Assyrian Empire",
+      "the Assyrian Empire's",
+      "the Babylonian Empire",
+      "the Eastern Mediterranean",
+      "the Epic of Gilgamesh",
+      "the Euphrates River",
+      "the Fertile Crescent",
+      "the First Temple",
+      "the Holy Land",
+      "the Jerusalem Temple",
+      "the Jewish Kingdom of Judah",
+      "the Kingdom of Israel",
+      "the Kingdom of Judah",
+      "the Land of Israel",
+      "the Levantine Basin",
+      "the Middle Assyrian Empire",
+      "the Neo-Assyrian Empire",
+      "the Nineveh Governorate",
+      "the Old Assyrian Empire",
+      "the Second Temple",
+      "the Southern Kingdom",
+      "the Temple Mount"
+    ],
+    [
+      "Akkadians"
+    ],
+    [
+      "Anatolia"
+    ],
+    [
+      "Anatolian"
+    ],
+    [
+      "Antichrist"
+    ],
+    [
+      "Antioch",
+      "Antiochus III",
+      "Seleucid",
+      "Seleucid Empire",
+      "the Seleucid Empire"
+    ],
+    [
+      "Antiochus IV Epiphanes"
+    ],
+    [
+      "Anu, Enlil, Enki"
+    ],
+    [
+      "Apocalypse"
+    ],
+    [
+      "Arab"
+    ],
+    [
+      "Arabian"
+    ],
+    [
+      "Arabs"
+    ],
+    [
+      "Armenia"
+    ],
+    [
+      "Armenian"
+    ],
+    [
+      "Armenians"
+    ],
+    [
+      "Assyrian Church",
+      "the Assyrian Church of the West"
+    ],
+    [
+      "BC"
+    ],
+    [
+      "Baal",
+      "Ishtar",
+      "Melqart",
+      "the Temple of Ishtar"
+    ],
+    [
+      "Baghdad"
+    ],
+    [
+      "Belshazzar",
+      "King Nebuchadnezzar"
+    ],
+    [
+      "Bible"
+    ],
+    [
+      "Caesar"
+    ],
+    [
+      "Canaanites"
+    ],
+    [
+      "Carthage",
+      "Carthaginian",
+      "Punic"
+    ],
+    [
+      "Chapter): God's"
+    ],
+    [
+      "Christianity"
+    ],
+    [
+      "Conquest"
+    ],
+    [
+      "Coptic",
+      "Coptic Orthodox Church",
+      "The Coptic Orthodox Church",
+      "the Coptic Orthodox Church"
+    ],
+    [
+      "Coptic Orthodox"
+    ],
+    [
+      "Ctesiphon"
+    ],
+    [
+      "Cultural and Historical Significance"
+    ],
+    [
+      "Cypriot"
+    ],
+    [
+      "Cyropaedia"
+    ],
+    [
+      "Cyrus"
+    ],
+    [
+      "Cyrus the Great"
+    ],
+    [
+      "Dagon"
+    ],
+    [
+      "Daniel 9:24-27"
+    ],
+    [
+      "Deuteronomy"
+    ],
+    [
+      "Diodorus Siculus"
+    ],
+    [
+      "East"
+    ],
+    [
+      "Eastern"
+    ],
+    [
+      "Eastern Africa"
+    ],
+    [
+      "Eastern Christian"
+    ],
+    [
+      "Eastern Orthodoxy"
+    ],
+    [
+      "Eastern Turkic"
+    ],
+    [
+      "Ebers Papyrus"
+    ],
+    [
+      "Edom"
+    ],
+    [
+      "Egyptians",
+      "the Egyptian Empire"
+    ],
+    [
+      "Enki",
+      "Enlil"
+    ],
+    [
+      "Enuma Anu Enlil"
+    ],
+    [
+      "Enuma Elish"
+    ],
+    [
+      "Ephesus"
+    ],
+    [
+      "Epic of Aeneas"
+    ],
+    [
+      "Etemenanki"
+    ],
+    [
+      "Ethiopia"
+    ],
+    [
+      "Euphrates"
+    ],
+    [
+      "Euripides"
+    ],
+    [
+      "Eve"
+    ],
+    [
+      "Exodus"
+    ],
+    [
+      "Exodus 8:7"
+    ],
+    [
+      "Exodus 9:3"
+    ],
+    [
+      "Ezekiel"
+    ],
+    [
+      "Ezra"
+    ],
+    [
+      "Galatia"
+    ],
+    [
+      "Galatian"
+    ],
+    [
+      "Galatians"
+    ],
+    [
+      "Gathas"
+    ],
+    [
+      "Genesis"
+    ],
+    [
+      "Genesis 1-6"
+    ],
+    [
+      "God"
+    ],
+    [
+      "Great Ancient Nations"
+    ],
+    [
+      "Greek"
+    ],
+    [
+      "Habakkuk"
+    ],
+    [
+      "Hadad"
+    ],
+    [
+      "Haggai",
+      "Haggai, Zechariah"
+    ],
+    [
+      "Hammurabi"
+    ],
+    [
+      "Hanging Gardens"
+    ],
+    [
+      "Hannibal"
+    ],
+    [
+      "Hattusas"
+    ],
+    [
+      "Hattusas Bull Gate"
+    ],
+    [
+      "Hebrew",
+      "Mosaic Law",
+      "Old Testament",
+      "Rabbinic Judaism",
+      "Talmud",
+      "Talmudic Rabbis",
+      "Torah",
+      "the Book of Daniel",
+      "the Book of Daniel in the Bible",
+      "the Book of Daniel in the Hebrew Bible",
+      "the Book of Deuteronomy",
+      "the Book of Ezra/Nehemiah",
+      "the Books of the Old Testament",
+      "the Christian Old Testament",
+      "the Hebrew Bible (Old Testament",
+      "the Judean Torah",
+      "the Mosaic Law",
+      "the Old Testament",
+      "the Old Testament of the Bible",
+      "the Old Testament of the Christian Bible"
+    ],
+    [
+      "Heinrich Schliemann"
+    ],
+    [
+      "Herodotus"
+    ],
+    [
+      "Hittite"
+    ],
+    [
+      "Hittite Laws"
+    ],
+    [
+      "Hittites"
+    ],
+    [
+      "Horus"
+    ],
+    [
+      "Hosea"
+    ],
+    [
+      "Hosea 12-14"
+    ],
+    [
+      "Hosea 13-14",
+      "the Book of the Prophet Hosea",
+      "the Book of the Prophet Hosea describes Hosea"
+    ],
+    [
+      "Hosea 14:2-3"
+    ],
+    [
+      "Hosea 1:1-2"
+    ],
+    [
+      "Hosea 2:20-23"
+    ],
+    [
+      "Hosea 3:1-6"
+    ],
+    [
+      "Iliad"
+    ],
+    [
+      "Inanna",
+      "Ishtar Gate"
+    ],
+    [
+      "Isaiah"
+    ],
+    [
+      "Isis"
+    ],
+    [
+      "Istanbul"
+    ],
+    [
+      "Jehoiachin"
+    ],
+    [
+      "Jehoiakim"
+    ],
+    [
+      "Jehu"
+    ],
+    [
+      "Jeremiah"
+    ],
+    [
+      "Jericho"
+    ],
+    [
+      "Jesus"
+    ],
+    [
+      "Jezebel"
+    ],
+    [
+      "Jonah"
+    ],
+    [
+      "Judaism"
+    ],
+    [
+      "Judean"
+    ],
+    [
+      "Justinian"
+    ],
+    [
+      "Khan el-Khalili"
+    ],
+    [
+      "King Ashurbanipal"
+    ],
+    [
+      "King Jezebel"
+    ],
+    [
+      "King Nabonidus"
+    ],
+    [
+      "King Nebuchadnezzar II"
+    ],
+    [
+      "Kingdom"
+    ],
+    [
+      "Kirkuk"
+    ],
+    [
+      "Kurdish"
+    ],
+    [
+      "Kurds"
+    ],
+    [
+      "Kyrgyz"
+    ],
+    [
+      "Luwian"
+    ],
+    [
+      "Luxor"
+    ],
+    [
+      "Maccabees"
+    ],
+    [
+      "Marduk"
+    ],
+    [
+      "Masada"
+    ],
+    [
+      "Medes"
+    ],
+    [
+      "Mesoamerica"
+    ],
+    [
+      "Mesoamerican"
+    ],
+    [
+      "Metamorphoses"
+    ],
+    [
+      "Middle Eastern"
+    ],
+    [
+      "Miletus"
+    ],
+    [
+      "Nabonidus"
+    ],
+    [
+      "Nabopolassar"
+    ],
+    [
+      "Naram-Sin",
+      "Song of Naram-Sin"
+    ],
+    [
+      "Near East"
+    ],
+    [
+      "Near Eastern"
+    ],
+    [
+      "Nebuchadnezzar"
+    ],
+    [
+      "Nebuchadnezzar II"
+    ],
+    [
+      "Nefertiti"
+    ],
+    [
+      "Nehemiah"
+    ],
+    [
+      "Neo-Aramaic"
+    ],
+    [
+      "Nevi'im"
+    ],
+    [
+      "Nile"
+    ],
+    [
+      "Nile River"
+    ],
+    [
+      "Nimrud"
+    ],
+    [
+      "Nineveh"
+    ],
+    [
+      "Nippur"
+    ],
+    [
+      "North African"
+    ],
+    [
+      "Northwest Semitic"
+    ],
+    [
+      "Nubia"
+    ],
+    [
+      "Nubian"
+    ],
+    [
+      "Obadiah"
+    ],
+    [
+      "Orthodox Judaism"
+    ],
+    [
+      "Osiris"
+    ],
+    [
+      "Osiris Festival"
+    ],
+    [
+      "Ottoman"
+    ],
+    [
+      "Ovid"
+    ],
+    [
+      "Palestine"
+    ],
+    [
+      "Parthian"
+    ],
+    [
+      "Parthian Empire"
+    ],
+    [
+      "Pergamon"
+    ],
+    [
+      "Pergamon Mosaic Floor"
+    ],
+    [
+      "Persepolis"
+    ],
+    [
+      "Persians",
+      "Zoroastrian",
+      "Zoroastrianism"
+    ],
+    [
+      "Pharaoh Akhenaten"
+    ],
+    [
+      "Phoenician"
+    ],
+    [
+      "Phoenicians"
+    ],
+    [
+      "Proverbs"
+    ],
+    [
+      "Purim"
+    ],
+    [
+      "Reformation"
+    ],
+    [
+      "Restoration"
+    ],
+    [
+      "Rome"
+    ],
+    [
+      "Samuel 5:5-7"
+    ],
+    [
+      "Sargon"
+    ],
+    [
+      "Seleucia"
+    ],
+    [
+      "Semitic"
+    ],
+    [
+      "Septuagint"
+    ],
+    [
+      "Seven Trumpets"
+    ],
+    [
+      "Shinar"
+    ],
+    [
+      "Solomon"
+    ],
+    [
+      "Sophocles"
+    ],
+    [
+      "Southern Kingdom"
+    ],
+    [
+      "Sphinx"
+    ],
+    [
+      "St. Athanasius"
+    ],
+    [
+      "Talmudic"
+    ],
+    [
+      "Temple"
+    ],
+    [
+      "Templo"
+    ],
+    [
+      "Tertullian"
+    ],
+    [
+      "The Epic of Gilgamesh"
+    ],
+    [
+      "The Histories"
+    ],
+    [
+      "The Odyssey"
+    ],
+    [
+      "Thebes"
+    ],
+    [
+      "Tigris"
+    ],
+    [
+      "Tigris River"
+    ],
+    [
+      "Tigris-Euphrates"
+    ],
+    [
+      "Trinity"
+    ],
+    [
+      "Troy"
+    ],
+    [
+      "Tunnels of the Wall"
+    ],
+    [
+      "Turkic"
+    ],
+    [
+      "Turkmen"
+    ],
+    [
+      "Ugaritic"
+    ],
+    [
+      "Utu"
+    ],
+    [
+      "Virgil"
+    ],
+    [
+      "Western"
+    ],
+    [
+      "Western Christianity"
+    ],
+    [
+      "Writings"
+    ],
+    [
+      "Xenophon"
+    ],
+    [
+      "Zagros"
+    ],
+    [
+      "Ziggurat"
+    ],
+    [
+      "Zionism"
+    ],
+    [
+      "Zionist"
+    ],
+    [
+      "Zoroaster"
+    ],
+    [
+      "Zoroastrians"
+    ],
+    [
+      "c. 626 – c. 539 BCE"
+    ],
+    [
+      "megillah"
+    ],
+    [
+      "pre-Islamic"
+    ],
+    [
+      "prophet"
+    ],
+    [
+      "the \"Akkadian Empire Inscription"
+    ],
+    [
+      "the \"Annals of Ashurbanipal"
+    ],
+    [
+      "the \"Book of Prophecy"
+    ],
+    [
+      "the \"Code of Hammurabi"
+    ],
+    [
+      "the \"Gathas of Zarathustra"
+    ],
+    [
+      "the \"Tower of Babel"
+    ],
+    [
+      "the \"Tower of Babel story"
+    ],
+    [
+      "the \"Tower of Babel story \""
+    ],
+    [
+      "the \"Tower of Babel story\""
+    ],
+    [
+      "the Abbasid Caliphate"
+    ],
+    [
+      "the Abbasid Palace"
+    ],
+    [
+      "the Ancient City"
+    ],
+    [
+      "the Apocryphal Book of Jonah"
+    ],
+    [
+      "the Ark of the Covenant"
+    ],
+    [
+      "the Assyrian Genocide"
+    ],
+    [
+      "the Babylonian Empire's"
+    ],
+    [
+      "the Book of Chronicles"
+    ],
+    [
+      "the Book of Daniel contains"
+    ],
+    [
+      "the Book of Daniel in the"
+    ],
+    [
+      "the Book of Esdras",
+      "the Book of Esdras 2",
+      "the Book of Esdras 3"
+    ],
+    [
+      "the Book of Esther"
+    ],
+    [
+      "the Book of Exodus"
+    ],
+    [
+      "the Book of Ezra"
+    ],
+    [
+      "the Book of Genesis"
+    ],
+    [
+      "the Book of Habakkuk"
+    ],
+    [
+      "the Book of Jeremiah"
+    ],
+    [
+      "the Book of Jeremiah addresses"
+    ],
+    [
+      "the Book of Jonah",
+      "the Book of Jonah emphasizes God's"
+    ],
+    [
+      "the Book of Jonah describes Jonah's"
+    ],
+    [
+      "the Book of Judges"
+    ],
+    [
+      "the Book of Kings"
+    ],
+    [
+      "the Book of Malachi"
+    ],
+    [
+      "the Book of Nahum",
+      "the Book of Nahum emphasizes God's"
+    ],
+    [
+      "the Book of Nehemiah"
+    ],
+    [
+      "the Book of Proverbs"
+    ],
+    [
+      "the Book of Proverbs 7"
+    ],
+    [
+      "the Book of Revelation",
+      "the Book of Revelation in the New Testament of the Christian Bible"
+    ],
+    [
+      "the Book of Revelation and the Book of Ezekiel"
+    ],
+    [
+      "the Book of Samuel"
+    ],
+    [
+      "the Book of the Nahum/Nahum's Hammond Collection"
+    ],
+    [
+      "the Book of the prophet"
+    ],
+    [
+      "the Bronze Age"
+    ],
+    [
+      "the Byzantine Empire"
+    ],
+    [
+      "the Chaldean Catholic Church"
+    ],
+    [
+      "the Chaldean Orthodox Church"
+    ],
+    [
+      "the Christian Church"
+    ],
+    [
+      "the Church of the Holy Wisdom (Hagia Sophia"
+    ],
+    [
+      "the Dead Sea"
+    ],
+    [
+      "the Dead Sea Scrolls"
+    ],
+    [
+      "the Early Dynastic Period"
+    ],
+    [
+      "the Eastern Roman Empire"
+    ],
+    [
+      "the Garden of Eden"
+    ],
+    [
+      "the Giza Plateau"
+    ],
+    [
+      "the Great Flood"
+    ],
+    [
+      "the Great Jewish Exile"
+    ],
+    [
+      "the Great Pyramid of"
+    ],
+    [
+      "the Great Pyramid of Khufu"
+    ],
+    [
+      "the Great Temple"
+    ],
+    [
+      "the Great Tribulation"
+    ],
+    [
+      "the Great Ziggurat"
+    ],
+    [
+      "the Hanging Gardens"
+    ],
+    [
+      "the Hanging Gardens of Babylon"
+    ],
+    [
+      "the Hattusas Archaeological Site"
+    ],
+    [
+      "the Hattusas Necropolis"
+    ],
+    [
+      "the Hattusas Stela"
+    ],
+    [
+      "the Hattusas Temple"
+    ],
+    [
+      "the Hittite Empire"
+    ],
+    [
+      "the Hittite Laws"
+    ],
+    [
+      "the Hittite Royal Annals"
+    ],
+    [
+      "the Holy City"
+    ],
+    [
+      "the House of Wisdom"
+    ],
+    [
+      "the Ishtar Gate"
+    ],
+    [
+      "the Ishtar Gate Processional Way"
+    ],
+    [
+      "the Ishtar Tower"
+    ],
+    [
+      "the Jewish Kingdom"
+    ],
+    [
+      "the Jewish Rebellion"
+    ],
+    [
+      "the Jewish Revolt"
+    ],
+    [
+      "the Jewish Uprising"
+    ],
+    [
+      "the Judean Desert"
+    ],
+    [
+      "the Justinianic Basilica Cistern"
+    ],
+    [
+      "the Maccabean Revolt"
+    ],
+    [
+      "the Medo-Persian Empire"
+    ],
+    [
+      "the Middle East"
+    ],
+    [
+      "the Mongol Empire"
+    ],
+    [
+      "the Near East"
+    ],
+    [
+      "the Nile Delta"
+    ],
+    [
+      "the Nile River"
+    ],
+    [
+      "the Nile Valley"
+    ],
+    [
+      "the Nineveh Plain"
+    ],
+    [
+      "the Old City"
+    ],
+    [
+      "the Parthian Empire"
+    ],
+    [
+      "the Pergamon Altar"
+    ],
+    [
+      "the Pergamon Mosaic Floor"
+    ],
+    [
+      "the Pergamon Museum"
+    ],
+    [
+      "the Pergamon Museums"
+    ],
+    [
+      "the Pergamon Palace"
+    ],
+    [
+      "the Persepolis Fortification System"
+    ],
+    [
+      "the Persian Empire"
+    ],
+    [
+      "the Plaza of the Pillars"
+    ],
+    [
+      "the Ptolemaic Kingdom"
+    ],
+    [
+      "the Punic Wars"
+    ],
+    [
+      "the Qumran Caves"
+    ],
+    [
+      "the Restoration of the Kingdom of Judah"
+    ],
+    [
+      "the Royal Gate"
+    ],
+    [
+      "the Royal Road"
+    ],
+    [
+      "the Royal Tomb"
+    ],
+    [
+      "the Royal Tomb of Ashurbanipal"
+    ],
+    [
+      "the Sassanid Empire"
+    ],
+    [
+      "the Second Temple Dynasty"
+    ],
+    [
+      "the Second Temple era"
+    ],
+    [
+      "the Seljuk Turks"
+    ],
+    [
+      "the Seven Wonders of Ancient Iraq"
+    ],
+    [
+      "the Step Pyramid"
+    ],
+    [
+      "the Stone Pillars"
+    ],
+    [
+      "the Stone Pillars of Babylon"
+    ],
+    [
+      "the Tablets of Law"
+    ],
+    [
+      "the Temple Courtyard"
+    ],
+    [
+      "the Temple of Bel"
+    ],
+    [
+      "the Temple of Marduk"
+    ],
+    [
+      "the Temple of the Sun"
+    ],
+    [
+      "the Ten Plagues"
+    ],
+    [
+      "the Third Punic War"
+    ],
+    [
+      "the Tigris River"
+    ],
+    [
+      "the Tower of Babel"
+    ],
+    [
+      "the Tree of the Knowledge of Good and Evil"
+    ],
+    [
+      "the Umayyad Caliphate"
+    ],
+    [
+      "the Western Wall Tunnel"
+    ],
+    [
+      "the White Nile"
+    ],
+    [
+      "Çatalhöyük"
+    ]
+  ]
+}

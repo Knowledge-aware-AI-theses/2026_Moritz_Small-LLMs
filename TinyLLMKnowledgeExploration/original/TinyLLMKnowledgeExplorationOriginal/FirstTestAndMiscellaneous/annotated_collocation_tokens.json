@@ -1,0 +1,1592 @@
+[
+  {
+    "token": "for",
+    "pos": "ADP",
+    "degree": 2
+  },
+  {
+    "token": "society",
+    "pos": "NOUN",
+    "degree": 6
+  },
+  {
+    "token": "sir",
+    "pos": "NOUN",
+    "degree": 10
+  },
+  {
+    "token": "president",
+    "pos": "NOUN",
+    "degree": 10
+  },
+  {
+    "token": "isaac",
+    "pos": "PROPN",
+    "degree": 12
+  },
+  {
+    "token": "first",
+    "pos": "ADV",
+    "degree": 12
+  },
+  {
+    "token": "appoint",
+    "pos": "VERB",
+    "degree": 12
+  },
+  {
+    "token": "black",
+    "pos": "ADJ",
+    "degree": 14
+  },
+  {
+    "token": "pioneer",
+    "pos": "NOUN",
+    "degree": 14
+  },
+  {
+    "token": "vector",
+    "pos": "NOUN",
+    "degree": 14
+  },
+  {
+    "token": "anticipate",
+    "pos": "VERB",
+    "degree": 14
+  },
+  {
+    "token": "speed",
+    "pos": "NOUN",
+    "degree": 14
+  },
+  {
+    "token": "knight",
+    "pos": "NOUN",
+    "degree": 14
+  },
+  {
+    "token": "sound",
+    "pos": "VERB",
+    "degree": 14
+  },
+  {
+    "token": "accuracy",
+    "pos": "NOUN",
+    "degree": 14
+  },
+  {
+    "token": "security",
+    "pos": "NOUN",
+    "degree": 14
+  },
+  {
+    "token": "british",
+    "pos": "ADJ",
+    "degree": 14
+  },
+  {
+    "token": "coinage",
+    "pos": "NOUN",
+    "degree": 14
+  },
+  {
+    "token": "january",
+    "pos": "PROPN",
+    "degree": 16
+  },
+  {
+    "token": "h\u00e4nchen",
+    "pos": "ADV",
+    "degree": 16
+  },
+  {
+    "token": "parliament",
+    "pos": "NOUN",
+    "degree": 16
+  },
+  {
+    "token": "notion",
+    "pos": "NOUN",
+    "degree": 16
+  },
+  {
+    "token": "fluid",
+    "pos": "NOUN",
+    "degree": 16
+  },
+  {
+    "token": "key",
+    "pos": "ADJ",
+    "degree": 16
+  },
+  {
+    "token": "figure",
+    "pos": "NOUN",
+    "degree": 16
+  },
+  {
+    "token": "revolution",
+    "pos": "NOUN",
+    "degree": 16
+  },
+  {
+    "token": "time",
+    "pos": "NOUN",
+    "degree": 16
+  },
+  {
+    "token": "over",
+    "pos": "ADV",
+    "degree": 16
+  },
+  {
+    "token": "calculate",
+    "pos": "VERB",
+    "degree": 16
+  },
+  {
+    "token": "wave",
+    "pos": "NOUN",
+    "degree": 16
+  },
+  {
+    "token": "particle",
+    "pos": "NOUN",
+    "degree": 16
+  },
+  {
+    "token": "duality",
+    "pos": "NOUN",
+    "degree": 16
+  },
+  {
+    "token": "calculation",
+    "pos": "NOUN",
+    "degree": 16
+  },
+  {
+    "token": "mathematic",
+    "pos": "ADJ",
+    "degree": 16
+  },
+  {
+    "token": "tunnel",
+    "pos": "NOUN",
+    "degree": 16
+  },
+  {
+    "token": "experiment",
+    "pos": "NOUN",
+    "degree": 16
+  },
+  {
+    "token": "wind",
+    "pos": "NOUN",
+    "degree": 16
+  },
+  {
+    "token": "trajectory",
+    "pos": "NOUN",
+    "degree": 16
+  },
+  {
+    "token": "queen",
+    "pos": "PROPN",
+    "degree": 16
+  },
+  {
+    "token": "anne",
+    "pos": "PROPN",
+    "degree": 16
+  },
+  {
+    "token": "spend",
+    "pos": "VERB",
+    "degree": 16
+  },
+  {
+    "token": "formula",
+    "pos": "NOUN",
+    "degree": 16
+  },
+  {
+    "token": "number",
+    "pos": "NOUN",
+    "degree": 16
+  },
+  {
+    "token": "unorthodox",
+    "pos": "ADJ",
+    "degree": 16
+  },
+  {
+    "token": "cote",
+    "pos": "VERB",
+    "degree": 16
+  },
+  {
+    "token": "increase",
+    "pos": "NOUN",
+    "degree": 16
+  },
+  {
+    "token": "second",
+    "pos": "ADJ",
+    "degree": 16
+  },
+  {
+    "token": "who",
+    "pos": "PRON",
+    "degree": 16
+  },
+  {
+    "token": "refuse",
+    "pos": "VERB",
+    "degree": 16
+  },
+  {
+    "token": "take",
+    "pos": "VERB",
+    "degree": 16
+  },
+  {
+    "token": "december",
+    "pos": "PROPN",
+    "degree": 18
+  },
+  {
+    "token": "inference",
+    "pos": "NOUN",
+    "degree": 18
+  },
+  {
+    "token": "theorise",
+    "pos": "VERB",
+    "degree": 18
+  },
+  {
+    "token": "goos",
+    "pos": "PROPN",
+    "degree": 18
+  },
+  {
+    "token": "regression",
+    "pos": "NOUN",
+    "degree": 18
+  },
+  {
+    "token": "formulation",
+    "pos": "NOUN",
+    "degree": 18
+  },
+  {
+    "token": "formal",
+    "pos": "ADJ",
+    "degree": 18
+  },
+  {
+    "token": "basis",
+    "pos": "NOUN",
+    "degree": 18
+  },
+  {
+    "token": "term",
+    "pos": "NOUN",
+    "degree": 18
+  },
+  {
+    "token": "life",
+    "pos": "NOUN",
+    "degree": 18
+  },
+  {
+    "token": "london",
+    "pos": "PROPN",
+    "degree": 18
+  },
+  {
+    "token": "warden",
+    "pos": "VERB",
+    "degree": 18
+  },
+  {
+    "token": "master",
+    "pos": "NOUN",
+    "degree": 18
+  },
+  {
+    "token": "mint",
+    "pos": "PROPN",
+    "degree": 18
+  },
+  {
+    "token": "build",
+    "pos": "VERB",
+    "degree": 18
+  },
+  {
+    "token": "approximate",
+    "pos": "ADJ",
+    "degree": 18
+  },
+  {
+    "token": "root",
+    "pos": "NOUN",
+    "degree": 18
+  },
+  {
+    "token": "function",
+    "pos": "NOUN",
+    "degree": 18
+  },
+  {
+    "token": "fellow",
+    "pos": "NOUN",
+    "degree": 18
+  },
+  {
+    "token": "refine",
+    "pos": "VERB",
+    "degree": 18
+  },
+  {
+    "token": "demonstrate",
+    "pos": "VERB",
+    "degree": 18
+  },
+  {
+    "token": "spectrum",
+    "pos": "VERB",
+    "degree": 18
+  },
+  {
+    "token": "dedicate",
+    "pos": "VERB",
+    "degree": 18
+  },
+  {
+    "token": "much",
+    "pos": "ADJ",
+    "degree": 18
+  },
+  {
+    "token": "alchemy",
+    "pos": "ADV",
+    "degree": 18
+  },
+  {
+    "token": "biblical",
+    "pos": "ADJ",
+    "degree": 18
+  },
+  {
+    "token": "influential",
+    "pos": "ADJ",
+    "degree": 18
+  },
+  {
+    "token": "bring",
+    "pos": "VERB",
+    "degree": 18
+  },
+  {
+    "token": "forth",
+    "pos": "ADV",
+    "degree": 18
+  },
+  {
+    "token": "relativity",
+    "pos": "NOUN",
+    "degree": 18
+  },
+  {
+    "token": "use",
+    "pos": "NOUN",
+    "degree": 18
+  },
+  {
+    "token": "description",
+    "pos": "NOUN",
+    "degree": 18
+  },
+  {
+    "token": "day",
+    "pos": "NOUN",
+    "degree": 18
+  },
+  {
+    "token": "beyond",
+    "pos": "ADP",
+    "degree": 18
+  },
+  {
+    "token": "explain",
+    "pos": "VERB",
+    "degree": 18
+  },
+  {
+    "token": "magnus",
+    "pos": "PROPN",
+    "degree": 18
+  },
+  {
+    "token": "theoretical",
+    "pos": "ADJ",
+    "degree": 18
+  },
+  {
+    "token": "year",
+    "pos": "NOUN",
+    "degree": 18
+  },
+  {
+    "token": "reflect",
+    "pos": "VERB",
+    "degree": 18
+  },
+  {
+    "token": "transformation",
+    "pos": "NOUN",
+    "degree": 18
+  },
+  {
+    "token": "classify",
+    "pos": "VERB",
+    "degree": 18
+  },
+  {
+    "token": "visible",
+    "pos": "ADJ",
+    "degree": 18
+  },
+  {
+    "token": "faculty",
+    "pos": "NOUN",
+    "degree": 18
+  },
+  {
+    "token": "chronology",
+    "pos": "NOUN",
+    "degree": 18
+  },
+  {
+    "token": "state",
+    "pos": "NOUN",
+    "degree": 18
+  },
+  {
+    "token": "b\u00e9zout",
+    "pos": "NOUN",
+    "degree": 18
+  },
+  {
+    "token": "holy",
+    "pos": "PROPN",
+    "degree": 18
+  },
+  {
+    "token": "order",
+    "pos": "NOUN",
+    "degree": 18
+  },
+  {
+    "token": "church",
+    "pos": "NOUN",
+    "degree": 18
+  },
+  {
+    "token": "england",
+    "pos": "PROPN",
+    "degree": 18
+  },
+  {
+    "token": "unlike",
+    "pos": "ADP",
+    "degree": 18
+  },
+  {
+    "token": "describe",
+    "pos": "VERB",
+    "degree": 18
+  },
+  {
+    "token": "precursor",
+    "pos": "NOUN",
+    "degree": 18
+  },
+  {
+    "token": "tide",
+    "pos": "NOUN",
+    "degree": 18
+  },
+  {
+    "token": "comet",
+    "pos": "NOUN",
+    "degree": 18
+  },
+  {
+    "token": "precession",
+    "pos": "NOUN",
+    "degree": 18
+  },
+  {
+    "token": "equinox",
+    "pos": "PROPN",
+    "degree": 18
+  },
+  {
+    "token": "numerical",
+    "pos": "PROPN",
+    "degree": 18
+  },
+  {
+    "token": "integration",
+    "pos": "NOUN",
+    "degree": 18
+  },
+  {
+    "token": "any",
+    "pos": "PRON",
+    "degree": 18
+  },
+  {
+    "token": "real",
+    "pos": "ADJ",
+    "degree": 18
+  },
+  {
+    "token": "puiseux",
+    "pos": "NOUN",
+    "degree": 18
+  },
+  {
+    "token": "series",
+    "pos": "PROPN",
+    "degree": 18
+  },
+  {
+    "token": "christian",
+    "pos": "PROPN",
+    "degree": 18
+  },
+  {
+    "token": "college",
+    "pos": "NOUN",
+    "degree": 18
+  },
+  {
+    "token": "lucasian",
+    "pos": "ADJ",
+    "degree": 18
+  },
+  {
+    "token": "professor",
+    "pos": "PROPN",
+    "degree": 18
+  },
+  {
+    "token": "mathematics",
+    "pos": "PROPN",
+    "degree": 18
+  },
+  {
+    "token": "privately",
+    "pos": "ADV",
+    "degree": 18
+  },
+  {
+    "token": "reject",
+    "pos": "VERB",
+    "degree": 18
+  },
+  {
+    "token": "march",
+    "pos": "PROPN",
+    "degree": 20
+  },
+  {
+    "token": "same",
+    "pos": "ADJ",
+    "degree": 20
+  },
+  {
+    "token": "principle",
+    "pos": "NOUN",
+    "degree": 20
+  },
+  {
+    "token": "spheroid",
+    "pos": "NOUN",
+    "degree": 20
+  },
+  {
+    "token": "far",
+    "pos": "ADV",
+    "degree": 20
+  },
+  {
+    "token": "empirical",
+    "pos": "ADJ",
+    "degree": 20
+  },
+  {
+    "token": "cooling",
+    "pos": "VERB",
+    "degree": 20
+  },
+  {
+    "token": "field",
+    "pos": "NOUN",
+    "degree": 20
+  },
+  {
+    "token": "variation",
+    "pos": "NOUN",
+    "degree": 20
+  },
+  {
+    "token": "devise",
+    "pos": "VERB",
+    "degree": 20
+  },
+  {
+    "token": "convective",
+    "pos": "NOUN",
+    "degree": 20
+  },
+  {
+    "token": "brief",
+    "pos": "ADJ",
+    "degree": 20
+  },
+  {
+    "token": "decade",
+    "pos": "NOUN",
+    "degree": 20
+  },
+  {
+    "token": "inventor",
+    "pos": "NOUN",
+    "degree": 20
+  },
+  {
+    "token": "before",
+    "pos": "ADP",
+    "degree": 20
+  },
+  {
+    "token": "consider",
+    "pos": "VERB",
+    "degree": 20
+  },
+  {
+    "token": "universal",
+    "pos": "ADJ",
+    "degree": 20
+  },
+  {
+    "token": "gravitation",
+    "pos": "NOUN",
+    "degree": 20
+  },
+  {
+    "token": "it",
+    "pos": "PRON",
+    "degree": 20
+  },
+  {
+    "token": "supersede",
+    "pos": "VERB",
+    "degree": 20
+  },
+  {
+    "token": "object",
+    "pos": "VERB",
+    "degree": 20
+  },
+  {
+    "token": "celestial",
+    "pos": "NOUN",
+    "degree": 20
+  },
+  {
+    "token": "sophisticated",
+    "pos": "ADJ",
+    "degree": 20
+  },
+  {
+    "token": "separate",
+    "pos": "ADJ",
+    "degree": 20
+  },
+  {
+    "token": "collect",
+    "pos": "VERB",
+    "degree": 20
+  },
+  {
+    "token": "achieve",
+    "pos": "VERB",
+    "degree": 20
+  },
+  {
+    "token": "gravity",
+    "pos": "NOUN",
+    "degree": 20
+  },
+  {
+    "token": "derive",
+    "pos": "VERB",
+    "degree": 20
+  },
+  {
+    "token": "kepler",
+    "pos": "PROPN",
+    "degree": 20
+  },
+  {
+    "token": "great",
+    "pos": "ADJ",
+    "degree": 20
+  },
+  {
+    "token": "unification",
+    "pos": "NOUN",
+    "degree": 20
+  },
+  {
+    "token": "physics",
+    "pos": "NOUN",
+    "degree": 20
+  },
+  {
+    "token": "establish",
+    "pos": "VERB",
+    "degree": 20
+  },
+  {
+    "token": "classical",
+    "pos": "ADJ",
+    "degree": 20
+  },
+  {
+    "token": "superiority",
+    "pos": "NOUN",
+    "degree": 20
+  },
+  {
+    "token": "laser",
+    "pos": "NOUN",
+    "degree": 20
+  },
+  {
+    "token": "furthermore",
+    "pos": "ADV",
+    "degree": 20
+  },
+  {
+    "token": "polar",
+    "pos": "ADJ",
+    "degree": 20
+  },
+  {
+    "token": "its",
+    "pos": "PRON",
+    "degree": 20
+  },
+  {
+    "token": "analytic",
+    "pos": "ADJ",
+    "degree": 20
+  },
+  {
+    "token": "electricity",
+    "pos": "NOUN",
+    "degree": 20
+  },
+  {
+    "token": "addition",
+    "pos": "NOUN",
+    "degree": 20
+  },
+  {
+    "token": "creation",
+    "pos": "NOUN",
+    "degree": 20
+  },
+  {
+    "token": "extensive",
+    "pos": "ADJ",
+    "degree": 20
+  },
+  {
+    "token": "telescope",
+    "pos": "PROPN",
+    "degree": 20
+  },
+  {
+    "token": "cremona",
+    "pos": "PROPN",
+    "degree": 20
+  },
+  {
+    "token": "cubic",
+    "pos": "ADJ",
+    "degree": 20
+  },
+  {
+    "token": "planetary",
+    "pos": "ADJ",
+    "degree": 20
+  },
+  {
+    "token": "could",
+    "pos": "AUX",
+    "degree": 20
+  },
+  {
+    "token": "analysis",
+    "pos": "NOUN",
+    "degree": 20
+  },
+  {
+    "token": "last",
+    "pos": "ADJ",
+    "degree": 20
+  },
+  {
+    "token": "phenomenon",
+    "pos": "NOUN",
+    "degree": 20
+  },
+  {
+    "token": "eradicate",
+    "pos": "VERB",
+    "degree": 20
+  },
+  {
+    "token": "doubt",
+    "pos": "VERB",
+    "degree": 20
+  },
+  {
+    "token": "about",
+    "pos": "ADV",
+    "degree": 20
+  },
+  {
+    "token": "devout",
+    "pos": "ADV",
+    "degree": 20
+  },
+  {
+    "token": "physicist",
+    "pos": "PROPN",
+    "degree": 22
+  },
+  {
+    "token": "oblate",
+    "pos": "VERB",
+    "degree": 22
+  },
+  {
+    "token": "confirm",
+    "pos": "VERB",
+    "degree": 22
+  },
+  {
+    "token": "initiate",
+    "pos": "VERB",
+    "degree": 22
+  },
+  {
+    "token": "author",
+    "pos": "NOUN",
+    "degree": 22
+  },
+  {
+    "token": "optick",
+    "pos": "ADJ",
+    "degree": 22
+  },
+  {
+    "token": "multiple",
+    "pos": "NOUN",
+    "degree": 22
+  },
+  {
+    "token": "whig",
+    "pos": "PROPN",
+    "degree": 22
+  },
+  {
+    "token": "party",
+    "pos": "NOUN",
+    "degree": 22
+  },
+  {
+    "token": "though",
+    "pos": "SCONJ",
+    "degree": 22
+  },
+  {
+    "token": "enlightenment",
+    "pos": "PROPN",
+    "degree": 22
+  },
+  {
+    "token": "follow",
+    "pos": "VERB",
+    "degree": 22
+  },
+  {
+    "token": "dominant",
+    "pos": "ADJ",
+    "degree": 22
+  },
+  {
+    "token": "viewpoint",
+    "pos": "NOUN",
+    "degree": 22
+  },
+  {
+    "token": "century",
+    "pos": "NOUN",
+    "degree": 22
+  },
+  {
+    "token": "naturalis",
+    "pos": "VERB",
+    "degree": 22
+  },
+  {
+    "token": "white",
+    "pos": "ADJ",
+    "degree": 22
+  },
+  {
+    "token": "principles",
+    "pos": "NOUN",
+    "degree": 22
+  },
+  {
+    "token": "his",
+    "pos": "PRON",
+    "degree": 22
+  },
+  {
+    "token": "integral",
+    "pos": "ADJ",
+    "degree": 22
+  },
+  {
+    "token": "tunable",
+    "pos": "NOUN",
+    "degree": 22
+  },
+  {
+    "token": "coordinate",
+    "pos": "VERB",
+    "degree": 22
+  },
+  {
+    "token": "generalise",
+    "pos": "VERB",
+    "degree": 22
+  },
+  {
+    "token": "curve",
+    "pos": "NOUN",
+    "degree": 22
+  },
+  {
+    "token": "plane",
+    "pos": "NOUN",
+    "degree": 22
+  },
+  {
+    "token": "binomial",
+    "pos": "ADJ",
+    "degree": 22
+  },
+  {
+    "token": "after",
+    "pos": "ADP",
+    "degree": 22
+  },
+  {
+    "token": "problem",
+    "pos": "NOUN",
+    "degree": 22
+  },
+  {
+    "token": "politically",
+    "pos": "ADV",
+    "degree": 22
+  },
+  {
+    "token": "personally",
+    "pos": "ADV",
+    "degree": 22
+  },
+  {
+    "token": "tie",
+    "pos": "NOUN",
+    "degree": 22
+  },
+  {
+    "token": "solve",
+    "pos": "VERB",
+    "degree": 22
+  },
+  {
+    "token": "become",
+    "pos": "VERB",
+    "degree": 22
+  },
+  {
+    "token": "at",
+    "pos": "ADP",
+    "degree": 22
+  },
+  {
+    "token": "doctrine",
+    "pos": "NOUN",
+    "degree": 22
+  },
+  {
+    "token": "english",
+    "pos": "PROPN",
+    "degree": 24
+  },
+  {
+    "token": "polymath",
+    "pos": "PROPN",
+    "degree": 24
+  },
+  {
+    "token": "astronomer",
+    "pos": "NOUN",
+    "degree": 24
+  },
+  {
+    "token": "alchemist",
+    "pos": "NOUN",
+    "degree": 24
+  },
+  {
+    "token": "theologian",
+    "pos": "PROPN",
+    "degree": 24
+  },
+  {
+    "token": "beam",
+    "pos": "NOUN",
+    "degree": 24
+  },
+  {
+    "token": "expander",
+    "pos": "NOUN",
+    "degree": 24
+  },
+  {
+    "token": "array",
+    "pos": "VERB",
+    "degree": 24
+  },
+  {
+    "token": "would",
+    "pos": "AUX",
+    "degree": 24
+  },
+  {
+    "token": "base",
+    "pos": "NOUN",
+    "degree": 24
+  },
+  {
+    "token": "observation",
+    "pos": "NOUN",
+    "degree": 24
+  },
+  {
+    "token": "contribution",
+    "pos": "NOUN",
+    "degree": 24
+  },
+  {
+    "token": "share",
+    "pos": "NOUN",
+    "degree": 24
+  },
+  {
+    "token": "gottfried",
+    "pos": "VERB",
+    "degree": 24
+  },
+  {
+    "token": "infinitesimal",
+    "pos": "NOUN",
+    "degree": 24
+  },
+  {
+    "token": "philosophi\u00e6",
+    "pos": "PROPN",
+    "degree": 24
+  },
+  {
+    "token": "mathematica",
+    "pos": "PROPN",
+    "degree": 24
+  },
+  {
+    "token": "remain",
+    "pos": "VERB",
+    "degree": 24
+  },
+  {
+    "token": "unpublished",
+    "pos": "ADJ",
+    "degree": 24
+  },
+  {
+    "token": "long",
+    "pos": "ADV",
+    "degree": 24
+  },
+  {
+    "token": "natural",
+    "pos": "ADJ",
+    "degree": 24
+  },
+  {
+    "token": "philosophy",
+    "pos": "NOUN",
+    "degree": 24
+  },
+  {
+    "token": "seminal",
+    "pos": "ADJ",
+    "degree": 24
+  },
+  {
+    "token": "european",
+    "pos": "PROPN",
+    "degree": 24
+  },
+  {
+    "token": "scientist",
+    "pos": "PROPN",
+    "degree": 24
+  },
+  {
+    "token": "development",
+    "pos": "NOUN",
+    "degree": 24
+  },
+  {
+    "token": "condamine",
+    "pos": "NOUN",
+    "degree": 24
+  },
+  {
+    "token": "convince",
+    "pos": "NOUN",
+    "degree": 24
+  },
+  {
+    "token": "death",
+    "pos": "NOUN",
+    "degree": 24
+  },
+  {
+    "token": "alexis",
+    "pos": "VERB",
+    "degree": 24
+  },
+  {
+    "token": "solar",
+    "pos": "ADJ",
+    "degree": 24
+  },
+  {
+    "token": "heliocentricity",
+    "pos": "NOUN",
+    "degree": 24
+  },
+  {
+    "token": "royal",
+    "pos": "PROPN",
+    "degree": 24
+  },
+  {
+    "token": "active",
+    "pos": "ADJ",
+    "degree": 26
+  },
+  {
+    "token": "geodetic",
+    "pos": "ADJ",
+    "degree": 26
+  },
+  {
+    "token": "optic",
+    "pos": "PROPN",
+    "degree": 26
+  },
+  {
+    "token": "credit",
+    "pos": "NOUN",
+    "degree": 26
+  },
+  {
+    "token": "with",
+    "pos": "ADP",
+    "degree": 26
+  },
+  {
+    "token": "german",
+    "pos": "NOUN",
+    "degree": 26
+  },
+  {
+    "token": "wilhelm",
+    "pos": "PROPN",
+    "degree": 26
+  },
+  {
+    "token": "method",
+    "pos": "NOUN",
+    "degree": 26
+  },
+  {
+    "token": "those",
+    "pos": "PRON",
+    "degree": 26
+  },
+  {
+    "token": "area",
+    "pos": "NOUN",
+    "degree": 26
+  },
+  {
+    "token": "light",
+    "pos": "NOUN",
+    "degree": 26
+  },
+  {
+    "token": "charles",
+    "pos": "PROPN",
+    "degree": 26
+  },
+  {
+    "token": "marie",
+    "pos": "PROPN",
+    "degree": 26
+  },
+  {
+    "token": "de",
+    "pos": "X",
+    "degree": 26
+  },
+  {
+    "token": "la",
+    "pos": "INTJ",
+    "degree": 26
+  },
+  {
+    "token": "measurement",
+    "pos": "NOUN",
+    "degree": 26
+  },
+  {
+    "token": "clairaut",
+    "pos": "PROPN",
+    "degree": 26
+  },
+  {
+    "token": "age",
+    "pos": "NOUN",
+    "degree": 26
+  },
+  {
+    "token": "university",
+    "pos": "NOUN",
+    "degree": 26
+  },
+  {
+    "token": "heat",
+    "pos": "NOUN",
+    "degree": 28
+  },
+  {
+    "token": "transfer",
+    "pos": "NOUN",
+    "degree": 28
+  },
+  {
+    "token": "science",
+    "pos": "NOUN",
+    "degree": 28
+  },
+  {
+    "token": "newtonian",
+    "pos": "PROPN",
+    "degree": 28
+  },
+  {
+    "token": "theory",
+    "pos": "NOUN",
+    "degree": 30
+  },
+  {
+    "token": "three",
+    "pos": "NUM",
+    "degree": 30
+  },
+  {
+    "token": "contribute",
+    "pos": "VERB",
+    "degree": 32
+  },
+  {
+    "token": "colour",
+    "pos": "NOUN",
+    "degree": 32
+  },
+  {
+    "token": "originate",
+    "pos": "VERB",
+    "degree": 32
+  },
+  {
+    "token": "modern",
+    "pos": "ADJ",
+    "degree": 32
+  },
+  {
+    "token": "effect",
+    "pos": "NOUN",
+    "degree": 32
+  },
+  {
+    "token": "member",
+    "pos": "NOUN",
+    "degree": 32
+  },
+  {
+    "token": "but",
+    "pos": "CCONJ",
+    "degree": 32
+  },
+  {
+    "token": "a",
+    "pos": "PRON",
+    "degree": 34
+  },
+  {
+    "token": "mechanic",
+    "pos": "NOUN",
+    "degree": 34
+  },
+  {
+    "token": "into",
+    "pos": "ADP",
+    "degree": 34
+  },
+  {
+    "token": "theorem",
+    "pos": "PROPN",
+    "degree": 34
+  },
+  {
+    "token": "account",
+    "pos": "VERB",
+    "degree": 34
+  },
+  {
+    "token": "trinity",
+    "pos": "NOUN",
+    "degree": 34
+  },
+  {
+    "token": "leibniz",
+    "pos": "NOUN",
+    "degree": 36
+  },
+  {
+    "token": "book",
+    "pos": "PROPN",
+    "degree": 36
+  },
+  {
+    "token": "publish",
+    "pos": "VERB",
+    "degree": 36
+  },
+  {
+    "token": "body",
+    "pos": "NOUN",
+    "degree": 36
+  },
+  {
+    "token": "earth",
+    "pos": "NOUN",
+    "degree": 36
+  },
+  {
+    "token": "two",
+    "pos": "NUM",
+    "degree": 36
+  },
+  {
+    "token": "cambridge",
+    "pos": "PROPN",
+    "degree": 36
+  },
+  {
+    "token": "until",
+    "pos": "ADP",
+    "degree": 38
+  },
+  {
+    "token": "form",
+    "pos": "NOUN",
+    "degree": 38
+  },
+  {
+    "token": "principia",
+    "pos": "NOUN",
+    "degree": 40
+  },
+  {
+    "token": "prism",
+    "pos": "NOUN",
+    "degree": 40
+  },
+  {
+    "token": "motion",
+    "pos": "NOUN",
+    "degree": 40
+  },
+  {
+    "token": "early",
+    "pos": "ADV",
+    "degree": 40
+  },
+  {
+    "token": "later",
+    "pos": "ADV",
+    "degree": 40
+  },
+  {
+    "token": "scientific",
+    "pos": "ADJ",
+    "degree": 42
+  },
+  {
+    "token": "other",
+    "pos": "ADJ",
+    "degree": 42
+  },
+  {
+    "token": "mathematician",
+    "pos": "PROPN",
+    "degree": 44
+  },
+  {
+    "token": "develop",
+    "pos": "VERB",
+    "degree": 44
+  },
+  {
+    "token": "law",
+    "pos": "NOUN",
+    "degree": 46
+  },
+  {
+    "token": "system",
+    "pos": "NOUN",
+    "degree": 46
+  },
+  {
+    "token": "study",
+    "pos": "NOUN",
+    "degree": 46
+  },
+  {
+    "token": "introduce",
+    "pos": "VERB",
+    "degree": 46
+  },
+  {
+    "token": "mathematical",
+    "pos": "PROPN",
+    "degree": 48
+  },
+  {
+    "token": "calculus",
+    "pos": "PROPN",
+    "degree": 48
+  },
+  {
+    "token": "which",
+    "pos": "PRON",
+    "degree": 48
+  },
+  {
+    "token": "serve",
+    "pos": "VERB",
+    "degree": 50
+  },
+  {
+    "token": "make",
+    "pos": "VERB",
+    "degree": 50
+  },
+  {
+    "token": "that",
+    "pos": "SCONJ",
+    "degree": 52
+  },
+  {
+    "token": "on",
+    "pos": "ADP",
+    "degree": 52
+  },
+  {
+    "token": "formulate",
+    "pos": "VERB",
+    "degree": 54
+  },
+  {
+    "token": "an",
+    "pos": "PRON",
+    "degree": 56
+  },
+  {
+    "token": "work",
+    "pos": "VERB",
+    "degree": 58
+  },
+  {
+    "token": "by",
+    "pos": "ADP",
+    "degree": 60
+  },
+  {
+    "token": "most",
+    "pos": "ADV",
+    "degree": 66
+  },
+  {
+    "token": "as",
+    "pos": "ADP",
+    "degree": 68
+  },
+  {
+    "token": "also",
+    "pos": "ADV",
+    "degree": 68
+  }
+]

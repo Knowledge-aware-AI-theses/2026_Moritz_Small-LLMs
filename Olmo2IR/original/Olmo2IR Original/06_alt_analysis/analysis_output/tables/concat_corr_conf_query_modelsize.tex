@@ -1,0 +1,15 @@
+\begin{table}[htbp]
+\centering
+\small
+\caption{NLI on concatenated sentences: confidence vs. entailment per query, per model size}\label{tab:concat_corr_conf_query_modelsize}
+\begin{tabular}{lrrrrrr}
+\toprule
+View & Model Size & N & Pearson r & Pearson p & Spearman rho & Spearman p \\
+\midrule
+Concat & 1 & 78310 & -0.031 & $<$0.001 & 0.017 & $<$0.001 \\
+Concat & 7 & 31340 & 0.212 & $<$0.001 & 0.234 & $<$0.001 \\
+Concat & 13 & 41375 & 0.248 & $<$0.001 & 0.253 & $<$0.001 \\
+Concat & 32 & 50510 & 0.254 & $<$0.001 & 0.272 & $<$0.001 \\
+\bottomrule
+\end{tabular}
+\end{table}

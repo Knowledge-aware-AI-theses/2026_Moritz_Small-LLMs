@@ -1,0 +1,20 @@
+\begin{table}[htbp]
+\centering
+\small
+\begin{tabular}{lllrrrrr}
+\toprule
+Retrieval & scenario & excluded & rho & ci\_low & ci\_high & N & d\_rho \\
+\midrule
+K-gram & all datasets & - & -0.104 & -0.118 & -0.090 & 32617 & 0.000 \\
+K-gram & without most negative: 1BT (rho -0.27, N=11930) & 1BT & 0.028 & 0.014 & 0.042 & 20687 & 0.132 \\
+K-gram & without ALL 4 negative datasets (selection-biased, see text) & 1BL, 1BT, 1BTBBTL, 32BDE & 0.035 & 0.021 & 0.048 & 18836 & 0.139 \\
+K-gram & dataset-stratified (score ranked within each dataset) & - & -0.095 & -0.109 & -0.083 & 32617 & 0.009 \\
+TFIDF & all datasets & - & -0.105 & -0.120 & -0.091 & 32293 & 0.000 \\
+TFIDF & without most negative: 1BT (rho -0.27, N=11847) & 1BT & 0.035 & 0.018 & 0.052 & 20446 & 0.140 \\
+TFIDF & without ALL 5 negative datasets (selection-biased, see text) & 1BL, 1BT, 1BTBBTL, 32BDE, 7BTBBTE & 0.045 & 0.029 & 0.063 & 17973 & 0.150 \\
+TFIDF & dataset-stratified (score ranked within each dataset) & - & -0.097 & -0.110 & -0.083 & 32293 & 0.008 \\
+\bottomrule
+\end{tabular}
+\caption{Spearman correlation of retrieval score and entailment when single or all negatively correlated datasets are excluded (query-cluster bootstrap 95\% CI).}
+\label{tab:sparse_corr_without_datasets}
+\end{table}

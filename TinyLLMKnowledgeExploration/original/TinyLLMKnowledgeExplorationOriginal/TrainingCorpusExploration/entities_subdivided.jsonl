@@ -1,0 +1,80 @@
+{"topic": "Science", "popularity": "Famous", "entity": "Albert Einstein", "cores": ["Albert Einstein"]}
+{"topic": "Science", "popularity": "Famous", "entity": "Isaac Newton", "cores": ["Isaac Newton"]}
+{"topic": "Science", "popularity": "Famous", "entity": "Charles Darwin", "cores": ["Charles Darwin"]}
+{"topic": "Science", "popularity": "Famous", "entity": "Marie Curie", "cores": ["Marie Curie"]}
+{"topic": "Science", "popularity": "Famous", "entity": "NASA", "cores": ["NASA"]}
+{"topic": "Science", "popularity": "Famous", "entity": "Hubble Space Telescope", "cores": ["Hubble Space Telescope"]}
+{"topic": "Science", "popularity": "Famous", "entity": "Large Hadron Collider", "cores": ["Large Hadron Collider"]}
+{"topic": "Science", "popularity": "Famous", "entity": "SpaceX", "cores": ["SpaceX"]}
+{"topic": "Science", "popularity": "Famous", "entity": "Stephen Hawking", "cores": ["Stephen Hawking"]}
+{"topic": "Science", "popularity": "Famous", "entity": "Quantum Mechanics", "cores": ["Quantum Mechanics"]}
+{"topic": "Science", "popularity": "LongTail", "entity": "CRISPR-Cas9 Gene Editing System", "cores": ["CRISPR-Cas9 Gene Editing System"]}
+{"topic": "Science", "popularity": "LongTail", "entity": "DeepMind\u2019s AlphaFold", "cores": ["DeepMind\u2019s AlphaFold", "AlphaFold", "DeepMind"]}
+{"topic": "Science", "popularity": "LongTail", "entity": "LIGO (Laser Interferometer Gravitational-Wave Observatory)", "cores": ["LIGO", "Laser Interferometer Gravitational-Wave Observatory", "LIGO (Laser Interferometer Gravitational-Wave Observatory)"]}
+{"topic": "Science", "popularity": "LongTail", "entity": "Event Horizon Telescope (EHT)", "cores": ["Event Horizon Telescope (EHT)", "EHT", "Event Horizon Telescope"]}
+{"topic": "Science", "popularity": "LongTail", "entity": "Blue Brain Project", "cores": ["Blue Brain Project"]}
+{"topic": "Science", "popularity": "LongTail", "entity": "CERN NA62 Experiment", "cores": ["CERN NA62 Experiment", "CERN"]}
+{"topic": "Science", "popularity": "LongTail", "entity": "Kepler-186f Exoplanet", "cores": ["Kepler-186f Exoplanet", "Exoplanet"]}
+{"topic": "Science", "popularity": "LongTail", "entity": "D-Wave Quantum Computer", "cores": ["D-Wave Quantum Computer"]}
+{"topic": "Science", "popularity": "LongTail", "entity": "Rosalind Franklin DNA Photo 51", "cores": ["Rosalind Franklin", "Rosalind Franklin DNA Photo 51"]}
+{"topic": "Science", "popularity": "LongTail", "entity": "Deep Underground Neutrino Experiment (DUNE)", "cores": ["Deep Underground Neutrino Experiment (DUNE)", "DUNE", "Deep Underground Neutrino Experiment"]}
+{"topic": "Entertainment", "popularity": "Famous", "entity": "The Beatles", "cores": ["The Beatles"]}
+{"topic": "Entertainment", "popularity": "Famous", "entity": "Taylor Swift", "cores": ["Taylor Swift"]}
+{"topic": "Entertainment", "popularity": "Famous", "entity": "Marvel Studios", "cores": ["Marvel Studios"]}
+{"topic": "Entertainment", "popularity": "Famous", "entity": "Disney", "cores": ["Disney"]}
+{"topic": "Entertainment", "popularity": "Famous", "entity": "Netflix", "cores": ["Netflix"]}
+{"topic": "Entertainment", "popularity": "Famous", "entity": "Harry Potter", "cores": ["Harry Potter"]}
+{"topic": "Entertainment", "popularity": "Famous", "entity": "Star Wars", "cores": ["Star Wars"]}
+{"topic": "Entertainment", "popularity": "Famous", "entity": "The Lord of the Rings", "cores": ["Rings", "The Lord of the Rings"]}
+{"topic": "Entertainment", "popularity": "Famous", "entity": "Beyonc\u00e9", "cores": ["Beyonc\u00e9"]}
+{"topic": "Entertainment", "popularity": "Famous", "entity": "Leonardo DiCaprio", "cores": ["Leonardo DiCaprio"]}
+{"topic": "Entertainment", "popularity": "LongTail", "entity": "Der Steppenwolf by Hermann Hesse", "cores": ["Der Steppenwolf", "Hermann Hesse", "Der Steppenwolf by Hermann Hesse"]}
+{"topic": "Entertainment", "popularity": "LongTail", "entity": "Studio Ghibli\u2019s Whisper of the Heart", "cores": ["Studio Ghibli\u2019s Whisper of the Heart", "Studio Ghibli", "Whisper of the Heart"]}
+{"topic": "Entertainment", "popularity": "LongTail", "entity": "Crime and Punishment by Fjodor Michailowitsch Dostojewski", "cores": ["Crime and Punishment by Fjodor Michailowitsch Dostojewski", "Fjodor Michailowitsch Dostojewski", "Crime and Punishment"]}
+{"topic": "Entertainment", "popularity": "LongTail", "entity": "Outer Wilds (video game)", "cores": ["Outer Wilds (video game)", "video game", "Outer Wilds"]}
+{"topic": "Entertainment", "popularity": "LongTail", "entity": "Dwarf Fortress", "cores": ["Dwarf Fortress"]}
+{"topic": "Entertainment", "popularity": "LongTail", "entity": "The Man from Earth (2007 film)", "cores": ["2007", "2007 film", "The Man from Earth (2007 film)", "The Man from Earth"]}
+{"topic": "Entertainment", "popularity": "LongTail", "entity": "The Tatami Galaxy (anime series)", "cores": ["The Tatami Galaxy (anime series)", "The Tatami Galaxy", "anime series"]}
+{"topic": "Entertainment", "popularity": "LongTail", "entity": "Disco Elysium (indie RPG)", "cores": ["RPG", "Disco Elysium", "indie RPG", "Disco Elysium (indie RPG)"]}
+{"topic": "Entertainment", "popularity": "LongTail", "entity": "Jinjer", "cores": ["Jinjer"]}
+{"topic": "Entertainment", "popularity": "LongTail", "entity": "Meshuggah", "cores": ["Meshuggah"]}
+{"topic": "CultureHistory", "popularity": "Famous", "entity": "The Roman Empire", "cores": ["The Roman Empire"]}
+{"topic": "CultureHistory", "popularity": "Famous", "entity": "Ancient Egypt", "cores": ["Ancient Egypt", "Egypt"]}
+{"topic": "CultureHistory", "popularity": "Famous", "entity": "The Great Wall of China", "cores": ["China", "The Great Wall of China"]}
+{"topic": "CultureHistory", "popularity": "Famous", "entity": "The Renaissance", "cores": ["Renaissance", "The Renaissance"]}
+{"topic": "CultureHistory", "popularity": "Famous", "entity": "World War II", "cores": ["World War II"]}
+{"topic": "CultureHistory", "popularity": "Famous", "entity": "The United Nations", "cores": ["The United Nations"]}
+{"topic": "CultureHistory", "popularity": "Famous", "entity": "The Mona Lisa", "cores": ["The Mona Lisa"]}
+{"topic": "CultureHistory", "popularity": "Famous", "entity": "The Pyramids of Giza", "cores": ["The Pyramids of Giza"]}
+{"topic": "CultureHistory", "popularity": "Famous", "entity": "The French Revolution", "cores": ["The French Revolution"]}
+{"topic": "CultureHistory", "popularity": "Famous", "entity": "The Colosseum", "cores": ["Colosseum", "The Colosseum"]}
+{"topic": "CultureHistory", "popularity": "LongTail", "entity": "The Antikythera Mechanism", "cores": ["The Antikythera Mechanism"]}
+{"topic": "CultureHistory", "popularity": "LongTail", "entity": "G\u00f6bekli Tepe", "cores": ["G\u00f6bekli Tepe"]}
+{"topic": "CultureHistory", "popularity": "LongTail", "entity": "The Voynich Manuscript", "cores": ["The Voynich Manuscript"]}
+{"topic": "CultureHistory", "popularity": "LongTail", "entity": "The Library of Ashurbanipal", "cores": ["The Library of Ashurbanipal"]}
+{"topic": "CultureHistory", "popularity": "LongTail", "entity": "\u00c7atalh\u00f6y\u00fck Settlement", "cores": ["\u00c7atalh\u00f6y\u00fck Settlement"]}
+{"topic": "CultureHistory", "popularity": "LongTail", "entity": "The Doggerland Submerged Plain", "cores": ["The Doggerland Submerged Plain"]}
+{"topic": "CultureHistory", "popularity": "LongTail", "entity": "The Vinland Map", "cores": ["The Vinland Map"]}
+{"topic": "CultureHistory", "popularity": "LongTail", "entity": "The Herculaneum Papyri", "cores": ["The Herculaneum Papyri"]}
+{"topic": "CultureHistory", "popularity": "LongTail", "entity": "Tokugawa Shogunate", "cores": ["Tokugawa Shogunate"]}
+{"topic": "CultureHistory", "popularity": "LongTail", "entity": "Hanseatic League", "cores": ["Hanseatic League"]}
+{"topic": "Concepts", "popularity": "Famous", "entity": "Airplane", "cores": ["Airplane"]}
+{"topic": "Concepts", "popularity": "Famous", "entity": "Pizza", "cores": ["Pizza"]}
+{"topic": "Concepts", "popularity": "Famous", "entity": "Tomato", "cores": ["Tomato"]}
+{"topic": "Concepts", "popularity": "Famous", "entity": "Computer", "cores": ["Computer"]}
+{"topic": "Concepts", "popularity": "Famous", "entity": "Music", "cores": ["Music"]}
+{"topic": "Concepts", "popularity": "Famous", "entity": "Mountain", "cores": ["Mountain"]}
+{"topic": "Concepts", "popularity": "Famous", "entity": "City", "cores": ["City"]}
+{"topic": "Concepts", "popularity": "Famous", "entity": "Book", "cores": ["Book"]}
+{"topic": "Concepts", "popularity": "Famous", "entity": "Car", "cores": ["Car"]}
+{"topic": "Concepts", "popularity": "Famous", "entity": "Tree", "cores": ["Tree"]}
+{"topic": "Concepts", "popularity": "LongTail", "entity": "Autonomous Vehicle", "cores": ["Autonomous Vehicle"]}
+{"topic": "Concepts", "popularity": "LongTail", "entity": "Renewable Energy", "cores": ["Renewable Energy"]}
+{"topic": "Concepts", "popularity": "LongTail", "entity": "Urban Farming", "cores": ["Urban Farming"]}
+{"topic": "Concepts", "popularity": "LongTail", "entity": "Jet Stream", "cores": ["Jet Stream"]}
+{"topic": "Concepts", "popularity": "LongTail", "entity": "Digital Currency", "cores": ["Digital Currency", "Digital"]}
+{"topic": "Concepts", "popularity": "LongTail", "entity": "Climate Migration", "cores": ["Climate Migration"]}
+{"topic": "Concepts", "popularity": "LongTail", "entity": "Gentrification", "cores": ["Gentrification"]}
+{"topic": "Concepts", "popularity": "LongTail", "entity": "Cultural Globalization", "cores": ["Cultural Globalization"]}
+{"topic": "Concepts", "popularity": "LongTail", "entity": "Food Preservation", "cores": ["Food Preservation"]}
+{"topic": "Concepts", "popularity": "LongTail", "entity": "Genetic Modification", "cores": ["Genetic Modification"]}

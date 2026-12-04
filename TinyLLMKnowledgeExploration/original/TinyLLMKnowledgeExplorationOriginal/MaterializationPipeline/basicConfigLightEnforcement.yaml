@@ -1,0 +1,133 @@
+pipeline:
+  seed_entity: "Babylon"
+  output_dir: "subcrawl_output"
+  scratch_dir: "scratch1B"
+  nodes:
+    no_db_dedup:
+      model_name: null
+      workers: 1
+      use_api: false
+      resources:
+        gpus_per_worker: 0
+        cpus_per_worker: 1
+        batch_size: 100
+        timeout_seconds: 5
+
+    light_enforced_fact_gen:
+      model_name: "allenai/OLMo-2-0425-1B-Instruct"
+      workers: 1
+      use_api: false
+      use_vllm: true
+      resources:
+        gpus_per_worker: 1
+        cpus_per_worker: 1
+        batch_size: 32
+        timeout_seconds: 5
+
+    language_filter:
+      model_name: null
+      workers: 1
+      use_api: false
+      resources:
+        gpus_per_worker: 0
+        cpus_per_worker: 1
+        batch_size: 100
+        timeout_seconds: 5
+    
+    immediate_hallucination_filter:
+      model_name: null
+      workers: 1
+      use_api: false
+      resources:
+        gpus_per_worker: 0
+        cpus_per_worker: 1
+        batch_size: 100
+        timeout_seconds: 5
+
+    agnostic_ner_spacy:
+      # maybe this model works better
+      #model_name: "allenai/OLMo-2-0325-32B-Instruct" #"allenai/Olmo-3.1-32B-Instruct"
+      #model_name: "en_core_web_trf"
+      model_name: "en_core_web_lg"
+      is_spacy_model: true
+      workers: 1
+      use_api: false
+      resources:
+        gpus_per_worker: 0 
+        cpus_per_worker: 1
+        batch_size: 100
+        timeout_seconds: 5
+
+    #relatedness:
+    #  model_name: "allenai/OLMo-2-0425-1B-Instruct"
+    #  workers: 1
+    #  use_api: false
+    #  resources:
+    #    gpus_per_worker: 1 
+    #    cpus_per_worker: 1
+    #    batch_size: 1
+    #    timeout_seconds: 5
+    relatedness_exp:
+      #model_name: "allenai/OLMo-2-0425-1B-Instruct"
+      model_name: "allenai/OLMo-2-0325-32B-Instruct"
+      workers: 1
+      use_api: false
+      use_vllm: true
+      resources:
+        gpus_per_worker: 2 
+        cpus_per_worker: 1
+        batch_size: 32
+        timeout_seconds: 5
+
+    #depth_filter:
+    #  model_name: null
+    #  workers: 1
+    #  use_api: false
+    #  resources:
+    #    gpus_per_worker: 0
+    #    cpus_per_worker: 1
+    #    batch_size: 100
+    #    timeout_seconds: 5
+
+    #dedup:
+    #  model_name: null
+    #  workers: 1
+    #  use_api: false
+    #  db: "dedup_db"
+    #  max_db_size_gb: 25
+    #  resources:
+    #    gpus_per_worker: 0
+    #    cpus_per_worker: 1
+    #    batch_size: 100
+    #    timeout_seconds: 5
+    
+    write_back:
+      model_name: null
+      workers: 1
+      use_api: false
+      #output_dir: "light_enforced_facts"
+      output_dir: "facts"
+      resources:
+        gpus_per_worker: 0
+        cpus_per_worker: 1
+        batch_size: 100
+        timeout_seconds: 5
+
+  edges:
+    - from: no_db_dedup
+      to: light_enforced_fact_gen
+    - from: light_enforced_fact_gen
+      to: language_filter
+    - from: language_filter
+      to: immediate_hallucination_filter
+    - from: immediate_hallucination_filter
+      to: agnostic_ner_spacy
+    - from: agnostic_ner_spacy
+      to: write_back
+    - from: agnostic_ner_spacy
+      to: relatedness_exp
+    - from: relatedness_exp
+      to: no_db_dedup
+    #  to: depth_filter
+    #- from: depth_filter
+    #  to: no_db_dedup

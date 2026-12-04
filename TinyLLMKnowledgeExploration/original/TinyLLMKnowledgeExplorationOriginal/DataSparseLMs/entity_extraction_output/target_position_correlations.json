@@ -1,0 +1,39 @@
+{
+  "metadata": {
+    "total_probes_analyzed": 5107393,
+    "mean_relative_position": 0.42632605009366464,
+    "std_relative_position": 0.2973121798395657
+  },
+  "correlations_metric_vs_relative_target_position": {
+    "mrr": {
+      "pearson_r": 0.019816405928813844,
+      "pearson_pvalue": 0.0,
+      "spearman_r": 0.04103276272031411,
+      "spearman_pvalue": 0.0
+    },
+    "mean_rank": {
+      "pearson_r": -0.06587292958692488,
+      "pearson_pvalue": 0.0,
+      "spearman_r": -0.0904156601260311,
+      "spearman_pvalue": 0.0
+    },
+    "median_rank": {
+      "pearson_r": -0.05635216059318806,
+      "pearson_pvalue": 0.0,
+      "spearman_r": -0.06663702681707363,
+      "spearman_pvalue": 0.0
+    },
+    "pll_score": {
+      "pearson_r": 0.07693058015491677,
+      "pearson_pvalue": 0.0,
+      "spearman_r": 0.09067866706044769,
+      "spearman_pvalue": 0.0
+    },
+    "n_tokens_scored": {
+      "pearson_r": -0.061557912314720506,
+      "pearson_pvalue": 0.0,
+      "spearman_r": -0.060440061777395956,
+      "spearman_pvalue": 0.0
+    }
+  }
+}

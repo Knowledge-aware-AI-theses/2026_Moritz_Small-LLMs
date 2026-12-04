@@ -1,0 +1,16 @@
+\begin{table}[htbp]
+\centering
+\small
+\begin{tabular}{lrrrlrl}
+\toprule
+Retrieval & pairs & agreement & kappa & kappa 95\% CI & kappa (linear) & kappa lin. 95\% CI \\
+\midrule
+K-gram & 32502 & 0.932 & 0.599 & [0.586, 0.614] & 0.600 & [0.586, 0.614] \\
+TFIDF & 32194 & 0.934 & 0.612 & [0.593, 0.628] & 0.612 & [0.594, 0.628] \\
+Semantic & 608302 & 0.894 & 0.589 & [0.587, 0.592] & 0.598 & [0.595, 0.601] \\
+Semantic whole corpus & 606630 & 0.899 & 0.583 & [0.579, 0.586] & 0.589 & [0.586, 0.593] \\
+\bottomrule
+\end{tabular}
+\caption{Agreement between Qwen3-32B and Gemma 4 on pairs parsed by both models: raw agreement and Cohen's $\kappa$ (unweighted and linearly weighted), with query-cluster bootstrap 95\% CI.}
+\label{tab:kappa_qwen_gemma}
+\end{table}

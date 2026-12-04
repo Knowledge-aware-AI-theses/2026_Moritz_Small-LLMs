@@ -1,0 +1,17 @@
+\begin{table}[htbp]
+\centering
+\small
+\begin{tabular}{lrrrrrr}
+\toprule
+ & with\_match & ge2 & ge3 & queries & empty\_\% & NLI\_parsed\_\% \\
+Retrieval &  &  &  &  &  &  \\
+\midrule
+K-gram & 24240 & 6759 & 1618 & 205951 & 88.230 & 100.000 \\
+TFIDF & 24010 & 6690 & 1593 & 205951 & 88.340 & 100.000 \\
+Semantic & 205758 & 205050 & 201085 & 205951 & 0.090 & 100.000 \\
+Semantic whole corpus & 205951 & 205951 & 205951 & 205949 & -0.000 & 99.990 \\
+\bottomrule
+\end{tabular}
+\caption{Queries with at least one retrieved match per retrieval method (common query set).}
+\label{tab:sparse_coverage}
+\end{table}

@@ -1,0 +1,832 @@
+{
+  "Car": [
+    {
+      "Car": {
+        "total_occurrences": 1063217,
+        "agg_score": 1063217.0
+      }
+    }
+  ],
+  "Albert Einstein": [
+    {
+      "Albert Einstein": {
+        "total_occurrences": 3533,
+        "agg_score": 3531.8
+      }
+    }
+  ],
+  "Computer": [
+    {
+      "Computer": {
+        "total_occurrences": 32816,
+        "agg_score": 32814.0
+      }
+    }
+  ],
+  "Digital Currency": [
+    {
+      "Digital Currency": {
+        "total_occurrences": 123,
+        "agg_score": 121.1875
+      }
+    },
+    {
+      "Digital": {
+        "total_occurrences": 41901,
+        "agg_score": 41898.76923076923
+      }
+    }
+  ],
+  "The Lord of the Rings": [
+    {
+      "Rings": {
+        "total_occurrences": 7816,
+        "agg_score": 7816.0
+      }
+    },
+    {
+      "The Lord of the Rings": {
+        "total_occurrences": 4231,
+        "agg_score": 4209.095238095238
+      }
+    }
+  ],
+  "The Man from Earth (2007 film)": [
+    {
+      "2007": {
+        "total_occurrences": 484929,
+        "agg_score": 484929.0
+      }
+    },
+    {
+      "2007 film": {
+        "total_occurrences": 3959,
+        "agg_score": 3959.0
+      }
+    },
+    {
+      "The Man from Earth (2007 film)": {
+        "total_occurrences": 0,
+        "agg_score": 0.0
+      }
+    },
+    {
+      "The Man from Earth": {
+        "total_occurrences": 56,
+        "agg_score": 53.97994227994228
+      }
+    }
+  ],
+  "Book": [
+    {
+      "Book": {
+        "total_occurrences": 139632,
+        "agg_score": 139632.0
+      }
+    }
+  ],
+  "Outer Wilds (video game)": [
+    {
+      "Outer Wilds (video game)": {
+        "total_occurrences": 0,
+        "agg_score": 0.0
+      }
+    },
+    {
+      "video game": {
+        "total_occurrences": 53080,
+        "agg_score": 52602.5
+      }
+    },
+    {
+      "Outer Wilds": {
+        "total_occurrences": 23,
+        "agg_score": 22.90909090909091
+      }
+    }
+  ],
+  "Music": [
+    {
+      "Music": {
+        "total_occurrences": 260854,
+        "agg_score": 260854.0
+      }
+    }
+  ],
+  "City": [
+    {
+      "City": {
+        "total_occurrences": 513208,
+        "agg_score": 513208.0
+      }
+    }
+  ],
+  "Tree": [
+    {
+      "Tree": {
+        "total_occurrences": 29656,
+        "agg_score": 29656.0
+      }
+    }
+  ],
+  "Ancient Egypt": [
+    {
+      "Ancient Egypt": {
+        "total_occurrences": 14134,
+        "agg_score": 13519.538461538463
+      }
+    },
+    {
+      "Egypt": {
+        "total_occurrences": 76049,
+        "agg_score": 76049.0
+      }
+    }
+  ],
+  "The Great Wall of China": [
+    {
+      "China": {
+        "total_occurrences": 189437,
+        "agg_score": 189437.0
+      }
+    },
+    {
+      "The Great Wall of China": {
+        "total_occurrences": 1159,
+        "agg_score": 1114.1138716356108
+      }
+    }
+  ],
+  "The French Revolution": [
+    {
+      "The French Revolution": {
+        "total_occurrences": 12622,
+        "agg_score": 12014.44703832752
+      }
+    }
+  ],
+  "World War II": [
+    {
+      "World War II": {
+        "total_occurrences": 245333,
+        "agg_score": 240597.5833333333
+      }
+    }
+  ],
+  "The Roman Empire": [
+    {
+      "The Roman Empire": {
+        "total_occurrences": 7640,
+        "agg_score": 7178.044354838709
+      }
+    }
+  ],
+  "Charles Darwin": [
+    {
+      "Charles Darwin": {
+        "total_occurrences": 3507,
+        "agg_score": 3502.4175824175823
+      }
+    }
+  ],
+  "The United Nations": [
+    {
+      "The United Nations": {
+        "total_occurrences": 41635,
+        "agg_score": 39558.914285714265
+      }
+    }
+  ],
+  "Mountain": [
+    {
+      "Mountain": {
+        "total_occurrences": 119390,
+        "agg_score": 119389.06666666664
+      }
+    }
+  ],
+  "The Renaissance": [
+    {
+      "Renaissance": {
+        "total_occurrences": 43610,
+        "agg_score": 43183.99090909092
+      }
+    },
+    {
+      "The Renaissance": {
+        "total_occurrences": 18399,
+        "agg_score": 17300.8
+      }
+    }
+  ],
+  "CERN NA62 Experiment": [
+    {
+      "CERN NA62 Experiment": {
+        "total_occurrences": 0,
+        "agg_score": 0.0
+      }
+    },
+    {
+      "CERN": {
+        "total_occurrences": 1711,
+        "agg_score": 1711.0
+      }
+    }
+  ],
+  "Airplane": [
+    {
+      "Airplane": {
+        "total_occurrences": 2317,
+        "agg_score": 2316.866666666667
+      }
+    }
+  ],
+  "NASA": [
+    {
+      "NASA": {
+        "total_occurrences": 16609,
+        "agg_score": 16609.0
+      }
+    }
+  ],
+  "Pizza": [
+    {
+      "Pizza": {
+        "total_occurrences": 4653,
+        "agg_score": 4653.0
+      }
+    }
+  ],
+  "Rosalind Franklin DNA Photo 51": [
+    {
+      "Rosalind Franklin": {
+        "total_occurrences": 294,
+        "agg_score": 293.94117647058823
+      }
+    },
+    {
+      "Rosalind Franklin DNA Photo 51": {
+        "total_occurrences": 0,
+        "agg_score": 0.0
+      }
+    }
+  ],
+  "Isaac Newton": [
+    {
+      "Isaac Newton": {
+        "total_occurrences": 2022,
+        "agg_score": 2021.0
+      }
+    }
+  ],
+  "The Voynich Manuscript": [
+    {
+      "The Voynich Manuscript": {
+        "total_occurrences": 62,
+        "agg_score": 58.86363636363635
+      }
+    }
+  ],
+  "Harry Potter": [
+    {
+      "Harry Potter": {
+        "total_occurrences": 3376,
+        "agg_score": 3369.8257575757575
+      }
+    }
+  ],
+  "Star Wars": [
+    {
+      "Star Wars": {
+        "total_occurrences": 5263,
+        "agg_score": 5262.823529411764
+      }
+    }
+  ],
+  "Marie Curie": [
+    {
+      "Marie Curie": {
+        "total_occurrences": 1528,
+        "agg_score": 1508.5363636363636
+      }
+    }
+  ],
+  "Tomato": [
+    {
+      "Tomato": {
+        "total_occurrences": 22842,
+        "agg_score": 22839.818181818184
+      }
+    }
+  ],
+  "Renewable Energy": [
+    {
+      "Renewable Energy": {
+        "total_occurrences": 2243,
+        "agg_score": 2215.0625
+      }
+    }
+  ],
+  "The Beatles": [
+    {
+      "The Beatles": {
+        "total_occurrences": 11187,
+        "agg_score": 10748.46147186147
+      }
+    }
+  ],
+  "Quantum Mechanics": [
+    {
+      "Quantum Mechanics": {
+        "total_occurrences": 475,
+        "agg_score": 462.2032085561497
+      }
+    }
+  ],
+  "LIGO (Laser Interferometer Gravitational-Wave Observatory)": [
+    {
+      "LIGO": {
+        "total_occurrences": 297,
+        "agg_score": 297.0
+      }
+    },
+    {
+      "Laser Interferometer Gravitational-Wave Observatory": {
+        "total_occurrences": 118,
+        "agg_score": 116.62745098039213
+      }
+    },
+    {
+      "LIGO (Laser Interferometer Gravitational-Wave Observatory)": {
+        "total_occurrences": 24,
+        "agg_score": 22.655172413793107
+      }
+    }
+  ],
+  "Disco Elysium (indie RPG)": [
+    {
+      "RPG": {
+        "total_occurrences": 5928,
+        "agg_score": 5928.0
+      }
+    },
+    {
+      "Disco Elysium": {
+        "total_occurrences": 23,
+        "agg_score": 23.0
+      }
+    },
+    {
+      "indie RPG": {
+        "total_occurrences": 32,
+        "agg_score": 32.0
+      }
+    },
+    {
+      "Disco Elysium (indie RPG)": {
+        "total_occurrences": 0,
+        "agg_score": 0.0
+      }
+    }
+  ],
+  "The Mona Lisa": [
+    {
+      "The Mona Lisa": {
+        "total_occurrences": 380,
+        "agg_score": 354.076923076923
+      }
+    }
+  ],
+  "Large Hadron Collider": [
+    {
+      "Large Hadron Collider": {
+        "total_occurrences": 520,
+        "agg_score": 519.9047619047619
+      }
+    }
+  ],
+  "Disney": [
+    {
+      "Disney": {
+        "total_occurrences": 30244,
+        "agg_score": 30243.636363636368
+      }
+    }
+  ],
+  "Event Horizon Telescope (EHT)": [
+    {
+      "Event Horizon Telescope (EHT)": {
+        "total_occurrences": 36,
+        "agg_score": 36.0
+      }
+    },
+    {
+      "EHT": {
+        "total_occurrences": 173,
+        "agg_score": 173.0
+      }
+    },
+    {
+      "Event Horizon Telescope": {
+        "total_occurrences": 91,
+        "agg_score": 91.0
+      }
+    }
+  ],
+  "Gentrification": [
+    {
+      "Gentrification": {
+        "total_occurrences": 2260,
+        "agg_score": 2114.3846153846157
+      }
+    }
+  ],
+  "Genetic Modification": [
+    {
+      "Genetic Modification": {
+        "total_occurrences": 627,
+        "agg_score": 568.8
+      }
+    }
+  ],
+  "Food Preservation": [
+    {
+      "Food Preservation": {
+        "total_occurrences": 61,
+        "agg_score": 58.320855614973254
+      }
+    }
+  ],
+  "SpaceX": [
+    {
+      "SpaceX": {
+        "total_occurrences": 2285,
+        "agg_score": 2186.5454545454545
+      }
+    }
+  ],
+  "Crime and Punishment by Fjodor Michailowitsch Dostojewski": [
+    {
+      "Crime and Punishment by Fjodor Michailowitsch Dostojewski": {
+        "total_occurrences": 0,
+        "agg_score": 0.0
+      }
+    },
+    {
+      "Fjodor Michailowitsch Dostojewski": {
+        "total_occurrences": 0,
+        "agg_score": 0.0
+      }
+    },
+    {
+      "Crime and Punishment": {
+        "total_occurrences": 713,
+        "agg_score": 689.7
+      }
+    }
+  ],
+  "Tokugawa Shogunate": [
+    {
+      "Tokugawa Shogunate": {
+        "total_occurrences": 2586,
+        "agg_score": 2464.2222222222226
+      }
+    }
+  ],
+  "Deep Underground Neutrino Experiment (DUNE)": [
+    {
+      "Deep Underground Neutrino Experiment (DUNE)": {
+        "total_occurrences": 30,
+        "agg_score": 29.72093023255814
+      }
+    },
+    {
+      "DUNE": {
+        "total_occurrences": 59,
+        "agg_score": 59.0
+      }
+    },
+    {
+      "Deep Underground Neutrino Experiment": {
+        "total_occurrences": 40,
+        "agg_score": 40.0
+      }
+    }
+  ],
+  "Stephen Hawking": [
+    {
+      "Stephen Hawking": {
+        "total_occurrences": 781,
+        "agg_score": 780.1607553366174
+      }
+    }
+  ],
+  "Jet Stream": [
+    {
+      "Jet Stream": {
+        "total_occurrences": 370,
+        "agg_score": 336.0473684210527
+      }
+    }
+  ],
+  "G\u00f6bekli Tepe": [
+    {
+      "G\u00f6bekli Tepe": {
+        "total_occurrences": 84,
+        "agg_score": 83.91666666666666
+      }
+    }
+  ],
+  "Leonardo DiCaprio": [
+    {
+      "Leonardo DiCaprio": {
+        "total_occurrences": 882,
+        "agg_score": 881.4705882352941
+      }
+    }
+  ],
+  "DeepMind\u2019s AlphaFold": [
+    {
+      "DeepMind\u2019s AlphaFold": {
+        "total_occurrences": 15,
+        "agg_score": 14.1
+      }
+    },
+    {
+      "AlphaFold": {
+        "total_occurrences": 57,
+        "agg_score": 57.0
+      }
+    },
+    {
+      "DeepMind": {
+        "total_occurrences": 209,
+        "agg_score": 209.0
+      }
+    }
+  ],
+  "Hubble Space Telescope": [
+    {
+      "Hubble Space Telescope": {
+        "total_occurrences": 1324,
+        "agg_score": 1323.3636363636365
+      }
+    }
+  ],
+  "Netflix": [
+    {
+      "Netflix": {
+        "total_occurrences": 16939,
+        "agg_score": 16939.0
+      }
+    }
+  ],
+  "Kepler-186f Exoplanet": [
+    {
+      "Kepler-186f Exoplanet": {
+        "total_occurrences": 0,
+        "agg_score": 0.0
+      }
+    },
+    {
+      "Exoplanet": {
+        "total_occurrences": 287,
+        "agg_score": 287.0
+      }
+    }
+  ],
+  "Meshuggah": [
+    {
+      "Meshuggah": {
+        "total_occurrences": 271,
+        "agg_score": 271.0
+      }
+    }
+  ],
+  "The Pyramids of Giza": [
+    {
+      "The Pyramids of Giza": {
+        "total_occurrences": 146,
+        "agg_score": 135.22307692307692
+      }
+    }
+  ],
+  "The Antikythera Mechanism": [
+    {
+      "The Antikythera Mechanism": {
+        "total_occurrences": 95,
+        "agg_score": 89.36
+      }
+    }
+  ],
+  "Cultural Globalization": [
+    {
+      "Cultural Globalization": {
+        "total_occurrences": 28,
+        "agg_score": 26.04545454545455
+      }
+    }
+  ],
+  "Der Steppenwolf by Hermann Hesse": [
+    {
+      "Der Steppenwolf": {
+        "total_occurrences": 61,
+        "agg_score": 57.93333333333332
+      }
+    },
+    {
+      "Hermann Hesse": {
+        "total_occurrences": 470,
+        "agg_score": 464.1907692307692
+      }
+    },
+    {
+      "Der Steppenwolf by Hermann Hesse": {
+        "total_occurrences": 10,
+        "agg_score": 9.0625
+      }
+    }
+  ],
+  "The Tatami Galaxy (anime series)": [
+    {
+      "The Tatami Galaxy (anime series)": {
+        "total_occurrences": 0,
+        "agg_score": 0.0
+      }
+    },
+    {
+      "The Tatami Galaxy": {
+        "total_occurrences": 24,
+        "agg_score": 24.0
+      }
+    },
+    {
+      "anime series": {
+        "total_occurrences": 5496,
+        "agg_score": 5462.886363636364
+      }
+    }
+  ],
+  "The Colosseum": [
+    {
+      "Colosseum": {
+        "total_occurrences": 1785,
+        "agg_score": 1785.0
+      }
+    },
+    {
+      "The Colosseum": {
+        "total_occurrences": 1313,
+        "agg_score": 1229.6217948717947
+      }
+    }
+  ],
+  "Taylor Swift": [
+    {
+      "Taylor Swift": {
+        "total_occurrences": 2176,
+        "agg_score": 2175.242424242424
+      }
+    }
+  ],
+  "Hanseatic League": [
+    {
+      "Hanseatic League": {
+        "total_occurrences": 831,
+        "agg_score": 829.125
+      }
+    }
+  ],
+  "Autonomous Vehicle": [
+    {
+      "Autonomous Vehicle": {
+        "total_occurrences": 78,
+        "agg_score": 76.55555555555556
+      }
+    }
+  ],
+  "Marvel Studios": [
+    {
+      "Marvel Studios": {
+        "total_occurrences": 803,
+        "agg_score": 802.4945054945056
+      }
+    }
+  ],
+  "Urban Farming": [
+    {
+      "Urban Farming": {
+        "total_occurrences": 36,
+        "agg_score": 34.69230769230769
+      }
+    }
+  ],
+  "Dwarf Fortress": [
+    {
+      "Dwarf Fortress": {
+        "total_occurrences": 38,
+        "agg_score": 38.0
+      }
+    }
+  ],
+  "Studio Ghibli\u2019s Whisper of the Heart": [
+    {
+      "Studio Ghibli\u2019s Whisper of the Heart": {
+        "total_occurrences": 6,
+        "agg_score": 5.666666666666666
+      }
+    },
+    {
+      "Studio Ghibli": {
+        "total_occurrences": 468,
+        "agg_score": 468.0
+      }
+    },
+    {
+      "Whisper of the Heart": {
+        "total_occurrences": 77,
+        "agg_score": 76.95
+      }
+    }
+  ],
+  "Beyonc\u00e9": [
+    {
+      "Beyonc\u00e9": {
+        "total_occurrences": 3188,
+        "agg_score": 3188.0
+      }
+    }
+  ],
+  "The Herculaneum Papyri": [
+    {
+      "The Herculaneum Papyri": {
+        "total_occurrences": 15,
+        "agg_score": 13.772727272727275
+      }
+    }
+  ],
+  "The Library of Ashurbanipal": [
+    {
+      "The Library of Ashurbanipal": {
+        "total_occurrences": 56,
+        "agg_score": 53.32455840455841
+      }
+    }
+  ],
+  "The Vinland Map": [
+    {
+      "The Vinland Map": {
+        "total_occurrences": 9,
+        "agg_score": 8.533333333333333
+      }
+    }
+  ],
+  "Blue Brain Project": [
+    {
+      "Blue Brain Project": {
+        "total_occurrences": 23,
+        "agg_score": 22.77777777777778
+      }
+    }
+  ],
+  "Climate Migration": [
+    {
+      "Climate Migration": {
+        "total_occurrences": 6,
+        "agg_score": 5.705882352941177
+      }
+    }
+  ],
+  "CRISPR-Cas9 Gene Editing System": [
+    {
+      "CRISPR-Cas9 Gene Editing System": {
+        "total_occurrences": 3,
+        "agg_score": 2.7096774193548385
+      }
+    }
+  ],
+  "Jinjer": [
+    {
+      "Jinjer": {
+        "total_occurrences": 33,
+        "agg_score": 32.81818181818182
+      }
+    }
+  ],
+  "\u00c7atalh\u00f6y\u00fck Settlement": [
+    {
+      "\u00c7atalh\u00f6y\u00fck Settlement": {
+        "total_occurrences": 2,
+        "agg_score": 1.9047619047619044
+      }
+    }
+  ],
+  "D-Wave Quantum Computer": [
+    {
+      "D-Wave Quantum Computer": {
+        "total_occurrences": 3,
+        "agg_score": 2.739130434782609
+      }
+    }
+  ]
+}

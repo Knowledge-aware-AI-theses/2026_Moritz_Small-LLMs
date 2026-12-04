@@ -1,0 +1,9 @@
+Retrieval,model,FILTERED_TOO_LONG,UNPARSED,parsed,pairs,unparsed %
+K-gram,Gemma 4,0,115,32502,32617,0.35
+K-gram,Qwen3-32B,0,0,32617,32617,0.0
+Semantic,Gemma 4,0,3591,608302,611893,0.59
+Semantic,Qwen3-32B,0,1,611892,611893,0.0
+Semantic whole corpus,Gemma 4,25,11191,606637,617853,1.82
+Semantic whole corpus,Qwen3-32B,24,8,617821,617853,0.01
+TFIDF,Gemma 4,0,99,32194,32293,0.31
+TFIDF,Qwen3-32B,0,0,32293,32293,0.0

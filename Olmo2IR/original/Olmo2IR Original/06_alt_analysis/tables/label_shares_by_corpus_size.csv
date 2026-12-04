@@ -1,0 +1,11 @@
+corpus,model,n,Contradiction % (Qwen),Neutral % (Qwen),Entailment % (Qwen),Contradiction % (Gemma),Neutral % (Gemma),Entailment % (Gemma)
+Wiki pilot,1B,82286,6.7,82.3,11.0,3.8,87.8,8.3
+Wiki pilot,7B,31114,4.7,79.3,16.1,2.8,88.2,9.0
+Wiki pilot,13B,41012,3.5,76.9,19.6,2.0,86.3,11.7
+Wiki pilot,32B,49973,3.7,76.5,19.8,2.4,84.4,13.2
+Wiki pilot,all,204385,5.0,79.3,15.7,3.0,86.7,10.3
+Whole corpus,1B,81432,6.8,83.5,9.7,3.2,90.3,6.4
+Whole corpus,7B,30745,4.3,81.0,14.7,2.3,89.5,8.2
+Whole corpus,13B,40294,3.3,77.8,19.0,1.6,86.3,12.1
+Whole corpus,32B,49255,3.3,78.0,18.7,1.9,85.6,12.5
+Whole corpus,all,201726,4.9,80.6,14.5,2.5,88.3,9.3

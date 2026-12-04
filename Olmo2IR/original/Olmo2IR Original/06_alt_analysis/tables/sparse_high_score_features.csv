@@ -1,0 +1,7 @@
+Retrieval,Entailment,q_cov,jaccard,number_conflict,missing_numbers,neg_mismatch,missing_entities,s_len_tok,q_len_tok,tripleCount,s_alpha_ratio
+K-gram,Contradiction,0.392,0.158,0.075,0.211,0.035,2.491,53.658,22.93,3.612,0.782
+K-gram,Entailment,0.583,0.245,0.014,0.062,0.071,1.619,48.966,18.812,3.639,0.792
+K-gram,Neutral,0.196,0.07,0.051,0.185,0.063,2.546,53.743,21.063,3.334,0.786
+TFIDF,Contradiction,0.38,0.155,0.075,0.164,0.044,2.531,51.841,22.996,3.771,0.782
+TFIDF,Entailment,0.584,0.242,0.014,0.05,0.068,1.632,49.677,18.905,3.58,0.793
+TFIDF,Neutral,0.2,0.072,0.053,0.189,0.065,2.585,53.728,21.218,3.349,0.785

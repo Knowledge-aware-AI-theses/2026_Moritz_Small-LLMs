@@ -1,0 +1,560 @@
+Module CUDA/12.8.0 loaded.
+Module GCCcore/13.3.0 loaded.
+Module Python/3.12.3 and 10 dependencies loaded.
+Environment activated
+ROOT = /data/cat/ws/komo978d-masterResearch/komo978d-LLMResearchProj-1775091602/komo978d-researchProj-1767578416
+HF_HOME = /data/cat/ws/komo978d-masterResearch/komo978d-LLMResearchProj-1775091602/komo978d-researchProj-1767578416/hf_home
+hub
+transformers
+xet
+/data/cat/ws/komo978d-masterResearch/komo978d-LLMResearchProj-1775091602/komo978d-researchProj-1767578416/materializationVenv/bin/python
+Python 3.12.3
+Running pipeline...
+[Pipeline] Multiprocessing start method set to 'spawn'.
+[Pipeline] Injecting seed entity into light_enforced_fact_gen...
+[Pipeline] Monitoring data processing flow...
+/data/cat/ws/komo978d-masterResearch/komo978d-LLMResearchProj-1775091602/komo978d-researchProj-1767578416/materializationVenv/lib/python3.12/site-packages/transformers/utils/hub.py:110: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.
+  warnings.warn(
+/data/cat/ws/komo978d-masterResearch/komo978d-LLMResearchProj-1775091602/komo978d-researchProj-1767578416/materializationVenv/lib/python3.12/site-packages/transformers/utils/hub.py:110: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.
+  warnings.warn(
+/data/cat/ws/komo978d-masterResearch/komo978d-LLMResearchProj-1775091602/komo978d-researchProj-1767578416/materializationVenv/lib/python3.12/site-packages/transformers/utils/hub.py:110: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.
+  warnings.warn(
+/data/cat/ws/komo978d-masterResearch/komo978d-LLMResearchProj-1775091602/komo978d-researchProj-1767578416/materializationVenv/lib/python3.12/site-packages/transformers/utils/hub.py:110: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.
+  warnings.warn(
+/data/cat/ws/komo978d-masterResearch/komo978d-LLMResearchProj-1775091602/komo978d-researchProj-1767578416/materializationVenv/lib/python3.12/site-packages/transformers/utils/hub.py:110: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.
+  warnings.warn(
+/data/cat/ws/komo978d-masterResearch/komo978d-LLMResearchProj-1775091602/komo978d-researchProj-1767578416/materializationVenv/lib/python3.12/site-packages/transformers/utils/hub.py:110: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.
+  warnings.warn(
+/data/cat/ws/komo978d-masterResearch/komo978d-LLMResearchProj-1775091602/komo978d-researchProj-1767578416/materializationVenv/lib/python3.12/site-packages/transformers/utils/hub.py:110: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.
+  warnings.warn(
+[no_db_dedup-Worker 0] Resources ready, entering processing loop
+[immediate_hallucination_filter-Worker 0] Resources ready, entering processing loop
+[language_filter-Worker 0] Resources ready, entering processing loop
+[write_back-Worker 0] Resources ready, entering processing loop
+[light_enforced_fact_gen-Worker 0] Loading allenai/OLMo-2-0425-1B-Instruct with vLLM on GPU: 0...
+INFO 06-17 13:51:41 [utils.py:233] non-default args: {'dtype': 'bfloat16', 'seed': 42, 'disable_log_stats': True, 'model': 'allenai/OLMo-2-0425-1B-Instruct'}
+`torch_dtype` is deprecated! Use `dtype` instead!
+INFO 06-17 13:51:43 [model.py:549] Resolved architecture: Olmo2ForCausalLM
+INFO 06-17 13:51:43 [model.py:1678] Using max model len 4096
+INFO 06-17 13:51:43 [scheduler.py:238] Chunked prefill is enabled with max_num_batched_tokens=16384.
+INFO 06-17 13:51:43 [vllm.py:790] Asynchronous scheduling is enabled.
+[agnostic_ner_spacy-Worker 0] Resources ready, entering processing loop
+[relatedness-Worker 0] Loading allenai/OLMo-2-0425-1B-Instruct on GPU(s): 0...
+[relatedness-Worker 0] GPU detected and assigned.
+[relatedness-Worker 0] Model device: cuda:0
+[relatedness-Worker 0] Resources ready, entering processing loop
+/data/cat/ws/komo978d-masterResearch/komo978d-LLMResearchProj-1775091602/komo978d-researchProj-1767578416/materializationVenv/lib/python3.12/site-packages/transformers/utils/hub.py:110: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.
+  warnings.warn(
+(EngineCore pid=1627074) INFO 06-17 13:52:54 [core.py:105] Initializing a V1 LLM engine (v0.19.1) with config: model='allenai/OLMo-2-0425-1B-Instruct', speculative_config=None, tokenizer='allenai/OLMo-2-0425-1B-Instruct', skip_tokenizer_init=False, tokenizer_mode=auto, revision=None, tokenizer_revision=None, trust_remote_code=False, dtype=torch.bfloat16, max_seq_len=4096, download_dir=None, load_format=auto, tensor_parallel_size=1, pipeline_parallel_size=1, data_parallel_size=1, decode_context_parallel_size=1, dcp_comm_backend=ag_rs, disable_custom_all_reduce=False, quantization=None, enforce_eager=False, enable_return_routed_experts=False, kv_cache_dtype=auto, device_config=cuda, structured_outputs_config=StructuredOutputsConfig(backend='auto', disable_any_whitespace=False, disable_additional_properties=False, reasoning_parser='', reasoning_parser_plugin='', enable_in_reasoning=False), observability_config=ObservabilityConfig(show_hidden_metrics_for_version=None, otlp_traces_endpoint=None, collect_detailed_traces=None, kv_cache_metrics=False, kv_cache_metrics_sample=0.01, cudagraph_metrics=False, enable_layerwise_nvtx_tracing=False, enable_mfu_metrics=False, enable_mm_processor_stats=False, enable_logging_iteration_details=False), seed=42, served_model_name=allenai/OLMo-2-0425-1B-Instruct, enable_prefix_caching=True, enable_chunked_prefill=True, pooler_config=None, compilation_config={'mode': <CompilationMode.VLLM_COMPILE: 3>, 'debug_dump_path': None, 'cache_dir': '', 'compile_cache_save_format': 'binary', 'backend': 'inductor', 'custom_ops': ['none'], 'splitting_ops': ['vllm::unified_attention', 'vllm::unified_attention_with_output', 'vllm::unified_mla_attention', 'vllm::unified_mla_attention_with_output', 'vllm::mamba_mixer2', 'vllm::mamba_mixer', 'vllm::short_conv', 'vllm::linear_attention', 'vllm::plamo2_mamba_mixer', 'vllm::gdn_attention_core', 'vllm::olmo_hybrid_gdn_full_forward', 'vllm::kda_attention', 'vllm::sparse_attn_indexer', 'vllm::rocm_aiter_sparse_attn_indexer', 'vllm::unified_kv_cache_update', 'vllm::unified_mla_kv_cache_update'], 'compile_mm_encoder': False, 'cudagraph_mm_encoder': False, 'encoder_cudagraph_token_budgets': [], 'encoder_cudagraph_max_images_per_batch': 0, 'compile_sizes': [], 'compile_ranges_endpoints': [16384], 'inductor_compile_config': {'enable_auto_functionalized_v2': False, 'size_asserts': False, 'alignment_asserts': False, 'scalar_asserts': False, 'combo_kernels': True, 'benchmark_combo_kernel': True}, 'inductor_passes': {}, 'cudagraph_mode': <CUDAGraphMode.FULL_AND_PIECEWISE: (2, 1)>, 'cudagraph_num_of_warmups': 1, 'cudagraph_capture_sizes': [1, 2, 4, 8, 16, 24, 32, 40, 48, 56, 64, 72, 80, 88, 96, 104, 112, 120, 128, 136, 144, 152, 160, 168, 176, 184, 192, 200, 208, 216, 224, 232, 240, 248, 256, 272, 288, 304, 320, 336, 352, 368, 384, 400, 416, 432, 448, 464, 480, 496, 512], 'cudagraph_copy_inputs': False, 'cudagraph_specialize_lora': True, 'use_inductor_graph_partition': False, 'pass_config': {'fuse_norm_quant': False, 'fuse_act_quant': False, 'fuse_attn_quant': False, 'enable_sp': False, 'fuse_gemm_comms': False, 'fuse_allreduce_rms': False}, 'max_cudagraph_capture_size': 512, 'dynamic_shapes_config': {'type': <DynamicShapesType.BACKED: 'backed'>, 'evaluate_guards': False, 'assume_32_bit_indexing': False}, 'local_cache_dir': None, 'fast_moe_cold_start': True, 'static_all_moe_layers': []}
+(EngineCore pid=1627074) INFO 06-17 13:53:06 [parallel_state.py:1400] world_size=1 rank=0 local_rank=0 distributed_init_method=tcp://172.24.74.70:49783 backend=nccl
+(EngineCore pid=1627074) INFO 06-17 13:53:06 [parallel_state.py:1716] rank 0 in world size 1 is assigned as DP rank 0, PP rank 0, PCP rank 0, TP rank 0, EP rank N/A, EPLB rank N/A
+(EngineCore pid=1627074) INFO 06-17 13:53:07 [gpu_model_runner.py:4735] Starting to load model allenai/OLMo-2-0425-1B-Instruct...
+(EngineCore pid=1627074) INFO 06-17 13:53:16 [cuda.py:334] Using FLASH_ATTN attention backend out of potential backends: ['FLASH_ATTN', 'FLASHINFER', 'TRITON_ATTN', 'FLEX_ATTENTION'].
+(EngineCore pid=1627074) INFO 06-17 13:53:16 [flash_attn.py:596] Using FlashAttention version 3
+(EngineCore pid=1627074) <frozen importlib._bootstrap_external>:1297: FutureWarning: The cuda.cudart module is deprecated and will be removed in a future release, please switch to use the cuda.bindings.runtime module instead.
+(EngineCore pid=1627074) <frozen importlib._bootstrap_external>:1297: FutureWarning: The cuda.nvrtc module is deprecated and will be removed in a future release, please switch to use the cuda.bindings.nvrtc module instead.
+(EngineCore pid=1627074) INFO 06-17 13:53:17 [weight_utils.py:625] No model.safetensors.index.json found in remote.
+(EngineCore pid=1627074) Loading safetensors checkpoint shards:   0% Completed | 0/1 [00:00<?, ?it/s]
+(EngineCore pid=1627074) Loading safetensors checkpoint shards: 100% Completed | 1/1 [00:00<00:00,  1.19it/s]
+(EngineCore pid=1627074) Loading safetensors checkpoint shards: 100% Completed | 1/1 [00:00<00:00,  1.19it/s]
+(EngineCore pid=1627074) 
+(EngineCore pid=1627074) INFO 06-17 13:53:18 [default_loader.py:384] Loading weights took 0.92 seconds
+(EngineCore pid=1627074) INFO 06-17 13:53:18 [gpu_model_runner.py:4820] Model loading took 2.77 GiB memory and 10.393140 seconds
+(EngineCore pid=1627074) INFO 06-17 13:53:30 [backends.py:1051] Using cache directory: /home/komo978d/.cache/vllm/torch_compile_cache/deb4a69b5f/rank_0_0/backbone for vLLM's torch.compile
+(EngineCore pid=1627074) INFO 06-17 13:53:30 [backends.py:1111] Dynamo bytecode transform time: 11.41 s
+(EngineCore pid=1627074) INFO 06-17 13:53:31 [backends.py:285] Directly load the compiled graph(s) for compile range (1, 16384) from the cache, took 1.011 s
+(EngineCore pid=1627074) INFO 06-17 13:53:31 [decorators.py:305] Directly load AOT compilation from path /home/komo978d/.cache/vllm/torch_compile_cache/torch_aot_compile/7ba2e6b503534784353cee3c42ba9c93e064c014c1fe7f7eede7b07122cf4d54/rank_0_0/model
+(EngineCore pid=1627074) INFO 06-17 13:53:31 [monitor.py:48] torch.compile took 12.54 s in total
+(EngineCore pid=1627074) INFO 06-17 13:53:31 [monitor.py:76] Initial profiling/warmup run took 0.16 s
+(EngineCore pid=1627074) INFO 06-17 13:53:32 [kv_cache_utils.py:829] Overriding num_gpu_blocks=0 with num_gpu_blocks_override=512
+(EngineCore pid=1627074) INFO 06-17 13:53:32 [gpu_model_runner.py:5876] Profiling CUDA graph memory: PIECEWISE=51 (largest=512), FULL=51 (largest=512)
+(EngineCore pid=1627074) INFO 06-17 13:53:33 [gpu_model_runner.py:5955] Estimated CUDA graph memory: 0.27 GiB total
+(EngineCore pid=1627074) INFO 06-17 13:53:33 [gpu_worker.py:436] Available KV cache memory: 79.29 GiB
+(EngineCore pid=1627074) INFO 06-17 13:53:33 [gpu_worker.py:470] In v0.19, CUDA graph memory profiling will be enabled by default (VLLM_MEMORY_PROFILER_ESTIMATE_CUDAGRAPHS=1), which more accurately accounts for CUDA graph memory during KV cache allocation. To try it now, set VLLM_MEMORY_PROFILER_ESTIMATE_CUDAGRAPHS=1 and increase --gpu-memory-utilization from 0.9000 to 0.9029 to maintain the same effective KV cache size.
+(EngineCore pid=1627074) INFO 06-17 13:53:33 [kv_cache_utils.py:1319] GPU KV cache size: 649,536 tokens
+(EngineCore pid=1627074) INFO 06-17 13:53:33 [kv_cache_utils.py:1324] Maximum concurrency for 4,096 tokens per request: 158.58x
+(EngineCore pid=1627074) 2026-06-17 13:53:33,545 - INFO - autotuner.py:262 - flashinfer.jit: [Autotuner]: Autotuning process starts ...
+(EngineCore pid=1627074) 2026-06-17 13:53:33,551 - INFO - autotuner.py:268 - flashinfer.jit: [Autotuner]: Autotuning process ends
+(EngineCore pid=1627074) Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):   0%|          | 0/51 [00:00<?, ?it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  14%|█▎        | 7/51 [00:00<00:00, 67.90it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  27%|██▋       | 14/51 [00:00<00:00, 63.67it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  41%|████      | 21/51 [00:00<00:00, 60.24it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  55%|█████▍    | 28/51 [00:00<00:00, 59.19it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  67%|██████▋   | 34/51 [00:00<00:00, 57.83it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  78%|███████▊  | 40/51 [00:00<00:00, 55.69it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  90%|█████████ | 46/51 [00:00<00:00, 56.48it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE): 100%|██████████| 51/51 [00:00<00:00, 58.99it/s]
+(EngineCore pid=1627074) Capturing CUDA graphs (decode, FULL):   0%|          | 0/51 [00:00<?, ?it/s]Capturing CUDA graphs (decode, FULL):  18%|█▊        | 9/51 [00:00<00:00, 87.03it/s]Capturing CUDA graphs (decode, FULL):  37%|███▋      | 19/51 [00:00<00:00, 92.49it/s]Capturing CUDA graphs (decode, FULL):  57%|█████▋    | 29/51 [00:00<00:00, 94.95it/s]Capturing CUDA graphs (decode, FULL):  76%|███████▋  | 39/51 [00:00<00:00, 96.62it/s]Capturing CUDA graphs (decode, FULL):  98%|█████████▊| 50/51 [00:00<00:00, 99.45it/s]Capturing CUDA graphs (decode, FULL): 100%|██████████| 51/51 [00:00<00:00, 97.00it/s]
+(EngineCore pid=1627074) INFO 06-17 13:53:35 [gpu_model_runner.py:6046] Graph capturing finished in 2 secs, took 0.35 GiB
+(EngineCore pid=1627074) INFO 06-17 13:53:35 [gpu_worker.py:597] CUDA graph pool memory: 0.35 GiB (actual), 0.27 GiB (estimated), difference: 0.07 GiB (21.5%).
+(EngineCore pid=1627074) INFO 06-17 13:53:35 [core.py:283] init engine (profile, create kv cache, warmup model) took 16.73 seconds
+(EngineCore pid=1627074) INFO 06-17 13:53:37 [vllm.py:790] Asynchronous scheduling is enabled.
+[light_enforced_fact_gen-Worker 0] vLLM model loaded.
+[light_enforced_fact_gen-Worker 0] Resources ready, entering processing loop
+Rendering prompts:   0%|          | 0/1 [00:00<?, ?it/s]Rendering prompts: 100%|██████████| 1/1 [00:00<00:00,  4.79it/s]Rendering prompts: 100%|██████████| 1/1 [00:00<00:00,  4.78it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00,  1.38it/s, est. speed input: 41.44 toks/s, output: 330.09 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00,  1.38it/s, est. speed input: 41.44 toks/s, output: 330.09 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00,  1.38it/s, est. speed input: 41.44 toks/s, output: 330.09 toks/s]
+[light_enforced_fact_gen-Worker 0] Processed 1 entities → 1 results | batch=0.940s  per_entity=0.940s
+[language_filter-Worker 0] Processed 1 entities → 1 results | batch=0.513s  per_entity=0.513s
+[immediate_hallucination_filter-Worker 0] Processed 1 entities → 1 results | batch=0.000s  per_entity=0.000s
+[agnostic_ner_spacy-Worker 0] Processed 1 entities → 18 results | batch=0.048s  per_entity=0.048s
+[write_back-Worker 0] Processed 18 entities → 1 results | batch=0.000s  per_entity=0.000s
+Asking to truncate to max_length but no maximum length is provided and the model has no predefined maximum length. Default to no truncation.
+[relatedness-Worker 0] Processed 18 entities → 12 results | batch=0.322s  per_entity=0.018s
+[no_db_dedup-Worker 0] Processed 12 entities → 12 results | batch=0.000s  per_entity=0.000s
+Rendering prompts:   0%|          | 0/12 [00:00<?, ?it/s]Rendering prompts: 100%|██████████| 12/12 [00:00<00:00, 1467.87it/s]
+Processed prompts:   0%|          | 0/12 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts:   8%|▊         | 1/12 [00:00<00:06,  1.72it/s, est. speed input: 49.92 toks/s, output: 237.53 toks/s]Processed prompts:  17%|█▋        | 2/12 [00:00<00:03,  3.07it/s, est. speed input: 79.67 toks/s, output: 450.55 toks/s]Processed prompts:  58%|█████▊    | 7/12 [00:00<00:00, 12.60it/s, est. speed input: 262.12 toks/s, output: 1751.81 toks/s]Processed prompts: 100%|██████████| 12/12 [00:00<00:00, 20.29it/s, est. speed input: 397.79 toks/s, output: 2932.23 toks/s]Processed prompts: 100%|██████████| 12/12 [00:00<00:00, 20.29it/s, est. speed input: 397.79 toks/s, output: 2932.23 toks/s]Processed prompts: 100%|██████████| 12/12 [00:00<00:00, 12.66it/s, est. speed input: 397.79 toks/s, output: 2932.23 toks/s]
+[light_enforced_fact_gen-Worker 0] Processed 12 entities → 12 results | batch=0.958s  per_entity=0.080s
+[language_filter-Worker 0] Processed 12 entities → 12 results | batch=0.028s  per_entity=0.002s
+[immediate_hallucination_filter-Worker 0] Processed 12 entities → 12 results | batch=0.000s  per_entity=0.000s
+[agnostic_ner_spacy-Worker 0] Processed 12 entities → 122 results | batch=0.515s  per_entity=0.043s
+[write_back-Worker 0] Processed 100 entities → 12 results | batch=0.000s  per_entity=0.000s
+[relatedness-Worker 0] Processed 32 entities → 26 results | batch=0.028s  per_entity=0.001s
+[no_db_dedup-Worker 0] Processed 26 entities → 3 results | batch=0.000s  per_entity=0.000s
+[relatedness-Worker 0] Processed 32 entities → 24 results | batch=0.025s  per_entity=0.001s
+[relatedness-Worker 0] Processed 32 entities → 23 results | batch=0.026s  per_entity=0.001s
+Rendering prompts:   0%|          | 0/3 [00:00<?, ?it/s]Rendering prompts: 100%|██████████| 3/3 [00:00<00:00, 1245.71it/s]
+Processed prompts:   0%|          | 0/3 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts:  33%|███▎      | 1/3 [00:00<00:00,  2.21it/s, est. speed input: 70.70 toks/s, output: 457.32 toks/s]Processed prompts: 100%|██████████| 3/3 [00:00<00:00,  2.21it/s, est. speed input: 193.52 toks/s, output: 1360.57 toks/s]Processed prompts: 100%|██████████| 3/3 [00:00<00:00,  5.98it/s, est. speed input: 193.52 toks/s, output: 1360.57 toks/s]
+[light_enforced_fact_gen-Worker 0] Processed 3 entities → 3 results | batch=0.520s  per_entity=0.173s
+[language_filter-Worker 0] Processed 3 entities → 3 results | batch=0.007s  per_entity=0.002s
+[immediate_hallucination_filter-Worker 0] Processed 3 entities → 3 results | batch=0.000s  per_entity=0.000s
+[write_back-Worker 0] Processed 22 entities → 0 results | batch=0.000s  per_entity=0.000s
+[no_db_dedup-Worker 0] Processed 47 entities → 31 results | batch=0.000s  per_entity=0.000s
+[agnostic_ner_spacy-Worker 0] Processed 3 entities → 25 results | batch=0.119s  per_entity=0.040s
+[relatedness-Worker 0] Processed 26 entities → 16 results | batch=0.037s  per_entity=0.001s
+Rendering prompts:   0%|          | 0/31 [00:00<?, ?it/s]Rendering prompts: 100%|██████████| 31/31 [00:00<00:00, 2894.62it/s]
+Processed prompts:   0%|          | 0/31 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s][write_back-Worker 0] Processed 25 entities → 3 results | batch=0.000s  per_entity=0.000s
+[no_db_dedup-Worker 0] Processed 16 entities → 10 results | batch=0.000s  per_entity=0.000s
+[relatedness-Worker 0] Processed 25 entities → 22 results | batch=0.115s  per_entity=0.005s
+Processed prompts:   3%|▎         | 1/31 [00:01<00:35,  1.18s/it, est. speed input: 25.34 toks/s, output: 113.19 toks/s]Processed prompts:   6%|▋         | 2/31 [00:01<00:17,  1.65it/s, est. speed input: 42.58 toks/s, output: 221.57 toks/s]Processed prompts:  23%|██▎       | 7/31 [00:01<00:03,  7.34it/s, est. speed input: 136.62 toks/s, output: 797.83 toks/s]Processed prompts:  35%|███▌      | 11/31 [00:01<00:01, 11.91it/s, est. speed input: 202.86 toks/s, output: 1281.49 toks/s]Processed prompts:  61%|██████▏   | 19/31 [00:01<00:00, 23.36it/s, est. speed input: 330.92 toks/s, output: 2254.17 toks/s]Processed prompts:  81%|████████  | 25/31 [00:01<00:00, 30.06it/s, est. speed input: 411.71 toks/s, output: 2978.83 toks/s]Processed prompts:  97%|█████████▋| 30/31 [00:01<00:00, 34.28it/s, est. speed input: 466.42 toks/s, output: 3615.65 toks/s]Processed prompts: 100%|██████████| 31/31 [00:01<00:00, 34.28it/s, est. speed input: 481.68 toks/s, output: 3783.46 toks/s]Processed prompts: 100%|██████████| 31/31 [00:01<00:00, 16.06it/s, est. speed input: 481.68 toks/s, output: 3783.46 toks/s]
+[light_enforced_fact_gen-Worker 0] Processed 31 entities → 31 results | batch=1.945s  per_entity=0.063s
+[language_filter-Worker 0] Processed 31 entities → 31 results | batch=0.073s  per_entity=0.002s
+[immediate_hallucination_filter-Worker 0] Processed 31 entities → 31 results | batch=0.000s  per_entity=0.000s
+[agnostic_ner_spacy-Worker 0] Processed 31 entities → 407 results | batch=1.316s  per_entity=0.042s
+[write_back-Worker 0] Processed 100 entities → 31 results | batch=0.000s  per_entity=0.000s
+[write_back-Worker 0] Processed 100 entities → 0 results | batch=0.000s  per_entity=0.000s
+[write_back-Worker 0] Processed 100 entities → 0 results | batch=0.000s  per_entity=0.000s
+[write_back-Worker 0] Processed 100 entities → 0 results | batch=0.000s  per_entity=0.000s
+[relatedness-Worker 0] Processed 32 entities → 31 results | batch=0.022s  per_entity=0.001s
+[relatedness-Worker 0] Processed 32 entities → 19 results | batch=0.027s  per_entity=0.001s
+[relatedness-Worker 0] Processed 32 entities → 17 results | batch=0.200s  per_entity=0.006s
+[relatedness-Worker 0] Processed 32 entities → 27 results | batch=0.023s  per_entity=0.001s
+[no_db_dedup-Worker 0] Processed 100 entities → 25 results | batch=0.000s  per_entity=0.000s
+Rendering prompts:   0%|          | 0/32 [00:00<?, ?it/s]Rendering prompts: 100%|██████████| 32/32 [00:00<00:00, 1334.44it/s]
+Processed prompts:   0%|          | 0/32 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s][relatedness-Worker 0] Processed 32 entities → 20 results | batch=0.048s  per_entity=0.001s
+[relatedness-Worker 0] Processed 32 entities → 14 results | batch=0.322s  per_entity=0.010s
+[relatedness-Worker 0] Processed 32 entities → 26 results | batch=0.061s  per_entity=0.002s
+[relatedness-Worker 0] Processed 32 entities → 16 results | batch=0.034s  per_entity=0.001s
+[relatedness-Worker 0] Processed 32 entities → 15 results | batch=0.035s  per_entity=0.001s
+[no_db_dedup-Worker 0] Processed 100 entities → 23 results | batch=0.000s  per_entity=0.000s
+[relatedness-Worker 0] Processed 32 entities → 12 results | batch=0.038s  per_entity=0.001s
+[relatedness-Worker 0] Processed 32 entities → 19 results | batch=0.036s  per_entity=0.001s
+[relatedness-Worker 0] Processed 32 entities → 14 results | batch=0.036s  per_entity=0.001s
+Processed prompts:   3%|▎         | 1/32 [00:01<00:34,  1.11s/it, est. speed input: 31.59 toks/s, output: 94.77 toks/s]Processed prompts:   6%|▋         | 2/32 [00:01<00:17,  1.71it/s, est. speed input: 48.26 toks/s, output: 191.52 toks/s]Processed prompts:  12%|█▎        | 4/32 [00:01<00:07,  3.88it/s, est. speed input: 85.99 toks/s, output: 410.00 toks/s]Processed prompts:  22%|██▏       | 7/32 [00:01<00:03,  7.48it/s, est. speed input: 135.67 toks/s, output: 730.97 toks/s]Processed prompts:  53%|█████▎    | 17/32 [00:01<00:00, 22.74it/s, est. speed input: 305.62 toks/s, output: 1914.26 toks/s]Processed prompts:  72%|███████▏  | 23/32 [00:01<00:00, 29.61it/s, est. speed input: 390.91 toks/s, output: 2619.20 toks/s]Processed prompts:  94%|█████████▍| 30/32 [00:01<00:00, 38.12it/s, est. speed input: 479.20 toks/s, output: 3548.59 toks/s]Processed prompts: 100%|██████████| 32/32 [00:02<00:00, 38.12it/s, est. speed input: 483.23 toks/s, output: 3702.73 toks/s]Processed prompts: 100%|██████████| 32/32 [00:02<00:00, 15.96it/s, est. speed input: 483.23 toks/s, output: 3702.73 toks/s]
+[light_enforced_fact_gen-Worker 0] Processed 32 entities → 32 results | batch=2.032s  per_entity=0.063s
+[language_filter-Worker 0] Processed 32 entities → 32 results | batch=0.074s  per_entity=0.002s
+[immediate_hallucination_filter-Worker 0] Processed 32 entities → 32 results | batch=0.000s  per_entity=0.000s
+[write_back-Worker 0] Processed 7 entities → 0 results | batch=0.000s  per_entity=0.000s
+[no_db_dedup-Worker 0] Processed 52 entities → 17 results | batch=0.000s  per_entity=0.000s
+Rendering prompts:   0%|          | 0/32 [00:00<?, ?it/s]Rendering prompts: 100%|██████████| 32/32 [00:00<00:00, 966.49it/s]
+Processed prompts:   0%|          | 0/32 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s][relatedness-Worker 0] Processed 23 entities → 15 results | batch=0.239s  per_entity=0.010s
+[agnostic_ner_spacy-Worker 0] Processed 32 entities → 369 results | batch=1.851s  per_entity=0.058s
+[write_back-Worker 0] Processed 100 entities → 32 results | batch=0.000s  per_entity=0.000s
+[write_back-Worker 0] Processed 100 entities → 0 results | batch=0.000s  per_entity=0.000s
+[write_back-Worker 0] Processed 100 entities → 0 results | batch=0.000s  per_entity=0.000s
+[relatedness-Worker 0] Processed 32 entities → 32 results | batch=0.031s  per_entity=0.001s
+[relatedness-Worker 0] Processed 32 entities → 22 results | batch=0.037s  per_entity=0.001s
+[relatedness-Worker 0] Processed 32 entities → 22 results | batch=0.033s  per_entity=0.001s
+[relatedness-Worker 0] Processed 32 entities → 6 results | batch=0.034s  per_entity=0.001s
+[relatedness-Worker 0] Processed 32 entities → 18 results | batch=0.033s  per_entity=0.001s
+[no_db_dedup-Worker 0] Processed 100 entities → 16 results | batch=0.000s  per_entity=0.000s
+[relatedness-Worker 0] Processed 32 entities → 20 results | batch=0.037s  per_entity=0.001s
+[relatedness-Worker 0] Processed 32 entities → 15 results | batch=0.034s  per_entity=0.001s
+[relatedness-Worker 0] Processed 32 entities → 15 results | batch=0.034s  per_entity=0.001s
+[relatedness-Worker 0] Processed 32 entities → 14 results | batch=0.039s  per_entity=0.001s
+[relatedness-Worker 0] Processed 32 entities → 9 results | batch=0.033s  per_entity=0.001s
+[relatedness-Worker 0] Processed 32 entities → 21 results | batch=0.034s  per_entity=0.001s
+[no_db_dedup-Worker 0] Processed 100 entities → 25 results | batch=0.000s  per_entity=0.000s
+Processed prompts:   3%|▎         | 1/32 [00:01<00:42,  1.38s/it, est. speed input: 23.98 toks/s, output: 99.56 toks/s]Processed prompts:   9%|▉         | 3/32 [00:01<00:11,  2.44it/s, est. speed input: 63.18 toks/s, output: 295.51 toks/s]Processed prompts:  22%|██▏       | 7/32 [00:01<00:03,  6.27it/s, est. speed input: 128.83 toks/s, output: 704.70 toks/s]Processed prompts:  41%|████      | 13/32 [00:01<00:01, 13.15it/s, est. speed input: 222.66 toks/s, output: 1382.14 toks/s]Processed prompts:  78%|███████▊  | 25/32 [00:01<00:00, 29.31it/s, est. speed input: 402.88 toks/s, output: 2850.02 toks/s]Processed prompts:  97%|█████████▋| 31/32 [00:02<00:00, 33.51it/s, est. speed input: 472.26 toks/s, output: 3529.86 toks/s]Processed prompts: 100%|██████████| 32/32 [00:02<00:00, 33.51it/s, est. speed input: 477.32 toks/s, output: 3623.55 toks/s]Processed prompts: 100%|██████████| 32/32 [00:02<00:00, 15.44it/s, est. speed input: 477.32 toks/s, output: 3623.55 toks/s]
+[light_enforced_fact_gen-Worker 0] Processed 32 entities → 32 results | batch=2.107s  per_entity=0.066s
+Rendering prompts:   0%|          | 0/32 [00:00<?, ?it/s]Rendering prompts: 100%|██████████| 32/32 [00:00<00:00, 1713.27it/s]
+Processed prompts:   0%|          | 0/32 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s][language_filter-Worker 0] Processed 32 entities → 32 results | batch=0.076s  per_entity=0.002s
+[immediate_hallucination_filter-Worker 0] Processed 32 entities → 32 results | batch=0.000s  per_entity=0.000s
+Processed prompts:   3%|▎         | 1/32 [00:01<00:40,  1.31s/it, est. speed input: 22.09 toks/s, output: 116.56 toks/s]Processed prompts:  12%|█▎        | 4/32 [00:01<00:07,  3.60it/s, est. speed input: 81.55 toks/s, output: 455.56 toks/s]Processed prompts:  25%|██▌       | 8/32 [00:01<00:02,  8.02it/s, est. speed input: 155.47 toks/s, output: 903.94 toks/s]Processed prompts:  56%|█████▋    | 18/32 [00:01<00:00, 21.57it/s, est. speed input: 330.78 toks/s, output: 2123.00 toks/s]Processed prompts:  94%|█████████▍| 30/32 [00:01<00:00, 36.58it/s, est. speed input: 514.24 toks/s, output: 3571.22 toks/s]Processed prompts: 100%|██████████| 32/32 [00:01<00:00, 36.58it/s, est. speed input: 514.36 toks/s, output: 3700.10 toks/s]Processed prompts: 100%|██████████| 32/32 [00:01<00:00, 17.04it/s, est. speed input: 514.36 toks/s, output: 3700.10 toks/s]
+[light_enforced_fact_gen-Worker 0] Processed 32 entities → 32 results | batch=1.899s  per_entity=0.059s
+[write_back-Worker 0] Processed 69 entities → 0 results | batch=0.000s  per_entity=0.000s
+[no_db_dedup-Worker 0] Processed 9 entities → 0 results | batch=0.000s  per_entity=0.000s
+[relatedness-Worker 0] Processed 17 entities → 4 results | batch=0.024s  per_entity=0.001s
+[agnostic_ner_spacy-Worker 0] Processed 32 entities → 412 results | batch=1.253s  per_entity=0.039s
+[write_back-Worker 0] Processed 100 entities → 32 results | batch=0.000s  per_entity=0.000s
+[write_back-Worker 0] Processed 100 entities → 0 results | batch=0.000s  per_entity=0.000s
+[write_back-Worker 0] Processed 100 entities → 0 results | batch=0.000s  per_entity=0.000s
+[write_back-Worker 0] Processed 100 entities → 0 results | batch=0.000s  per_entity=0.000s
+[relatedness-Worker 0] Processed 32 entities → 32 results | batch=0.022s  per_entity=0.001s
+[relatedness-Worker 0] Processed 32 entities → 20 results | batch=0.025s  per_entity=0.001s
+[relatedness-Worker 0] Processed 32 entities → 21 results | batch=0.023s  per_entity=0.001s
+[relatedness-Worker 0] Processed 32 entities → 15 results | batch=0.020s  per_entity=0.001s
+[relatedness-Worker 0] Processed 32 entities → 12 results | batch=0.023s  per_entity=0.001s
+[no_db_dedup-Worker 0] Processed 100 entities → 8 results | batch=0.000s  per_entity=0.000s
+[relatedness-Worker 0] Processed 32 entities → 12 results | batch=0.024s  per_entity=0.001s
+[relatedness-Worker 0] Processed 32 entities → 23 results | batch=0.023s  per_entity=0.001s
+[relatedness-Worker 0] Processed 32 entities → 15 results | batch=0.023s  per_entity=0.001s
+[relatedness-Worker 0] Processed 32 entities → 13 results | batch=0.022s  per_entity=0.001s
+[relatedness-Worker 0] Processed 32 entities → 14 results | batch=0.022s  per_entity=0.001s
+[relatedness-Worker 0] Processed 32 entities → 17 results | batch=0.022s  per_entity=0.001s
+[relatedness-Worker 0] Processed 32 entities → 20 results | batch=0.023s  per_entity=0.001s
+[no_db_dedup-Worker 0] Processed 100 entities → 16 results | batch=0.000s  per_entity=0.000s
+Rendering prompts:   0%|          | 0/32 [00:00<?, ?it/s]Rendering prompts: 100%|██████████| 32/32 [00:00<00:00, 1577.45it/s]
+Processed prompts:   0%|          | 0/32 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s][language_filter-Worker 0] Processed 32 entities → 32 results | batch=0.158s  per_entity=0.005s
+[immediate_hallucination_filter-Worker 0] Processed 32 entities → 32 results | batch=0.000s  per_entity=0.000s
+Processed prompts:   3%|▎         | 1/32 [00:01<00:39,  1.29s/it, est. speed input: 23.31 toks/s, output: 112.67 toks/s]Processed prompts:   6%|▋         | 2/32 [00:01<00:18,  1.60it/s, est. speed input: 42.12 toks/s, output: 223.72 toks/s]Processed prompts:  19%|█▉        | 6/32 [00:01<00:04,  6.00it/s, est. speed input: 121.71 toks/s, output: 680.55 toks/s]Processed prompts:  56%|█████▋    | 18/32 [00:01<00:00, 22.10it/s, est. speed input: 342.79 toks/s, output: 2199.70 toks/s]Processed prompts:  88%|████████▊ | 28/32 [00:01<00:00, 34.22it/s, est. speed input: 492.64 toks/s, output: 3455.13 toks/s]Processed prompts: 100%|██████████| 32/32 [00:01<00:00, 34.22it/s, est. speed input: 535.79 toks/s, output: 3947.07 toks/s]Processed prompts: 100%|██████████| 32/32 [00:01<00:00, 17.09it/s, est. speed input: 535.79 toks/s, output: 3947.07 toks/s]
+[light_enforced_fact_gen-Worker 0] Processed 32 entities → 32 results | batch=1.895s  per_entity=0.059s
+[write_back-Worker 0] Processed 12 entities → 0 results | batch=0.000s  per_entity=0.000s
+[no_db_dedup-Worker 0] Processed 18 entities → 8 results | batch=0.000s  per_entity=0.000s
+[relatedness-Worker 0] Processed 28 entities → 12 results | batch=0.030s  per_entity=0.001s
+[language_filter-Worker 0] Processed 32 entities → 32 results | batch=0.076s  per_entity=0.002s
+[immediate_hallucination_filter-Worker 0] Processed 32 entities → 32 results | batch=0.000s  per_entity=0.000s
+[agnostic_ner_spacy-Worker 0] Processed 32 entities → 345 results | batch=1.261s  per_entity=0.039s
+[write_back-Worker 0] Processed 100 entities → 32 results | batch=0.000s  per_entity=0.000s
+[write_back-Worker 0] Processed 100 entities → 0 results | batch=0.000s  per_entity=0.000s
+[write_back-Worker 0] Processed 100 entities → 0 results | batch=0.000s  per_entity=0.000s
+[relatedness-Worker 0] Processed 32 entities → 32 results | batch=0.021s  per_entity=0.001s
+[relatedness-Worker 0] Processed 32 entities → 20 results | batch=0.021s  per_entity=0.001s
+[relatedness-Worker 0] Processed 32 entities → 16 results | batch=0.021s  per_entity=0.001s
+[relatedness-Worker 0] Processed 32 entities → 19 results | batch=0.021s  per_entity=0.001s
+[relatedness-Worker 0] Processed 32 entities → 20 results | batch=0.027s  per_entity=0.001s
+[no_db_dedup-Worker 0] Processed 100 entities → 10 results | batch=0.000s  per_entity=0.000s
+[relatedness-Worker 0] Processed 32 entities → 18 results | batch=0.022s  per_entity=0.001s
+[relatedness-Worker 0] Processed 32 entities → 21 results | batch=0.023s  per_entity=0.001s
+[relatedness-Worker 0] Processed 32 entities → 7 results | batch=0.021s  per_entity=0.001s
+[relatedness-Worker 0] Processed 32 entities → 7 results | batch=0.021s  per_entity=0.001s
+[relatedness-Worker 0] Processed 32 entities → 14 results | batch=0.024s  per_entity=0.001s
+Rendering prompts:   0%|          | 0/30 [00:00<?, ?it/s]Rendering prompts: 100%|██████████| 30/30 [00:00<00:00, 1266.61it/s]
+Processed prompts:   0%|          | 0/30 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts:   3%|▎         | 1/30 [00:01<00:35,  1.22s/it, est. speed input: 25.34 toks/s, output: 120.96 toks/s]Processed prompts:  10%|█         | 3/30 [00:01<00:09,  2.78it/s, est. speed input: 70.32 toks/s, output: 358.34 toks/s]Processed prompts:  17%|█▋        | 5/30 [00:01<00:05,  4.74it/s, est. speed input: 104.14 toks/s, output: 584.27 toks/s]Processed prompts:  50%|█████     | 15/30 [00:01<00:00, 18.17it/s, est. speed input: 286.10 toks/s, output: 1900.44 toks/s]Processed prompts:  90%|█████████ | 27/30 [00:01<00:00, 35.32it/s, est. speed input: 485.90 toks/s, output: 3564.78 toks/s]Processed prompts: 100%|██████████| 30/30 [00:01<00:00, 35.32it/s, est. speed input: 517.64 toks/s, output: 3941.90 toks/s]Processed prompts: 100%|██████████| 30/30 [00:01<00:00, 16.88it/s, est. speed input: 517.64 toks/s, output: 3941.90 toks/s]
+[light_enforced_fact_gen-Worker 0] Processed 30 entities → 30 results | batch=1.805s  per_entity=0.060s
+[language_filter-Worker 0] Processed 30 entities → 30 results | batch=0.068s  per_entity=0.002s
+[immediate_hallucination_filter-Worker 0] Processed 30 entities → 30 results | batch=0.000s  per_entity=0.000s
+[write_back-Worker 0] Processed 45 entities → 0 results | batch=0.000s  per_entity=0.000s
+[no_db_dedup-Worker 0] Processed 86 entities → 22 results | batch=0.000s  per_entity=0.000s
+[relatedness-Worker 0] Processed 25 entities → 11 results | batch=0.027s  per_entity=0.001s
+[agnostic_ner_spacy-Worker 0] Processed 62 entities → 817 results | batch=2.398s  per_entity=0.039s
+[write_back-Worker 0] Processed 100 entities → 62 results | batch=0.000s  per_entity=0.000s
+[write_back-Worker 0] Processed 100 entities → 0 results | batch=0.000s  per_entity=0.000s
+[write_back-Worker 0] Processed 100 entities → 0 results | batch=0.000s  per_entity=0.000s
+[write_back-Worker 0] Processed 100 entities → 0 results | batch=0.000s  per_entity=0.000s
+[write_back-Worker 0] Processed 100 entities → 0 results | batch=0.000s  per_entity=0.000s
+[write_back-Worker 0] Processed 100 entities → 0 results | batch=0.000s  per_entity=0.000s
+[write_back-Worker 0] Processed 100 entities → 0 results | batch=0.000s  per_entity=0.000s
+[write_back-Worker 0] Processed 100 entities → 0 results | batch=0.000s  per_entity=0.000s
+[relatedness-Worker 0] Processed 32 entities → 30 results | batch=0.023s  per_entity=0.001s
+[relatedness-Worker 0] Processed 32 entities → 30 results | batch=0.024s  per_entity=0.001s
+[relatedness-Worker 0] Processed 32 entities → 21 results | batch=0.027s  per_entity=0.001s
+[relatedness-Worker 0] Processed 32 entities → 15 results | batch=0.024s  per_entity=0.001s
+[no_db_dedup-Worker 0] Processed 100 entities → 5 results | batch=0.000s  per_entity=0.000s
+[relatedness-Worker 0] Processed 32 entities → 19 results | batch=0.024s  per_entity=0.001s
+[relatedness-Worker 0] Processed 32 entities → 16 results | batch=0.024s  per_entity=0.001s
+[relatedness-Worker 0] Processed 32 entities → 14 results | batch=0.025s  per_entity=0.001s
+[relatedness-Worker 0] Processed 32 entities → 12 results | batch=0.024s  per_entity=0.001s
+[relatedness-Worker 0] Processed 32 entities → 17 results | batch=0.024s  per_entity=0.001s
+[relatedness-Worker 0] Processed 32 entities → 16 results | batch=0.022s  per_entity=0.001s
+[no_db_dedup-Worker 0] Processed 100 entities → 16 results | batch=0.000s  per_entity=0.000s
+Rendering prompts:   0%|          | 0/32 [00:00<?, ?it/s][relatedness-Worker 0] Processed 32 entities → 18 results | batch=0.023s  per_entity=0.001s
+Rendering prompts: 100%|██████████| 32/32 [00:00<00:00, 1192.15it/s]
+Processed prompts:   0%|          | 0/32 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s][relatedness-Worker 0] Processed 32 entities → 22 results | batch=0.448s  per_entity=0.014s
+[relatedness-Worker 0] Processed 32 entities → 14 results | batch=0.039s  per_entity=0.001s
+[relatedness-Worker 0] Processed 32 entities → 21 results | batch=0.035s  per_entity=0.001s
+[relatedness-Worker 0] Processed 32 entities → 19 results | batch=0.036s  per_entity=0.001s
+[relatedness-Worker 0] Processed 32 entities → 20 results | batch=0.032s  per_entity=0.001s
+[no_db_dedup-Worker 0] Processed 100 entities → 9 results | batch=0.000s  per_entity=0.000s
+[relatedness-Worker 0] Processed 32 entities → 8 results | batch=0.036s  per_entity=0.001s
+[relatedness-Worker 0] Processed 32 entities → 16 results | batch=0.032s  per_entity=0.001s
+[relatedness-Worker 0] Processed 32 entities → 13 results | batch=0.033s  per_entity=0.001s
+[relatedness-Worker 0] Processed 32 entities → 11 results | batch=0.034s  per_entity=0.001s
+[relatedness-Worker 0] Processed 32 entities → 16 results | batch=0.034s  per_entity=0.001s
+[relatedness-Worker 0] Processed 32 entities → 13 results | batch=0.032s  per_entity=0.001s
+[relatedness-Worker 0] Processed 32 entities → 15 results | batch=0.033s  per_entity=0.001s
+[no_db_dedup-Worker 0] Processed 100 entities → 23 results | batch=0.000s  per_entity=0.000s
+[relatedness-Worker 0] Processed 32 entities → 16 results | batch=0.036s  per_entity=0.001s
+[relatedness-Worker 0] Processed 32 entities → 23 results | batch=0.033s  per_entity=0.001s
+Processed prompts:   3%|▎         | 1/32 [00:01<00:45,  1.48s/it, est. speed input: 20.33 toks/s, output: 117.25 toks/s]Processed prompts:  25%|██▌       | 8/32 [00:01<00:03,  6.74it/s, est. speed input: 155.19 toks/s, output: 909.05 toks/s]Processed prompts:  47%|████▋     | 15/32 [00:01<00:01, 13.77it/s, est. speed input: 271.17 toks/s, output: 1711.88 toks/s]Processed prompts:  72%|███████▏  | 23/32 [00:01<00:00, 22.79it/s, est. speed input: 402.91 toks/s, output: 2652.99 toks/s]Processed prompts:  94%|█████████▍| 30/32 [00:01<00:00, 26.63it/s, est. speed input: 477.22 toks/s, output: 3420.42 toks/s]Processed prompts: 100%|██████████| 32/32 [00:01<00:00, 26.63it/s, est. speed input: 502.97 toks/s, output: 3730.87 toks/s]Processed prompts: 100%|██████████| 32/32 [00:01<00:00, 16.05it/s, est. speed input: 502.97 toks/s, output: 3730.87 toks/s]
+[light_enforced_fact_gen-Worker 0] Processed 32 entities → 32 results | batch=2.023s  per_entity=0.063s
+Rendering prompts:   0%|          | 0/32 [00:00<?, ?it/s]Rendering prompts: 100%|██████████| 32/32 [00:00<00:00, 1567.49it/s]
+Processed prompts:   0%|          | 0/32 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s][language_filter-Worker 0] Processed 32 entities → 32 results | batch=0.588s  per_entity=0.018s
+[immediate_hallucination_filter-Worker 0] Processed 32 entities → 32 results | batch=0.000s  per_entity=0.000s
+Processed prompts:   3%|▎         | 1/32 [00:01<00:39,  1.26s/it, est. speed input: 24.57 toks/s, output: 107.01 toks/s]Processed prompts:   6%|▋         | 2/32 [00:01<00:18,  1.66it/s, est. speed input: 43.53 toks/s, output: 213.38 toks/s]Processed prompts:  22%|██▏       | 7/32 [00:01<00:03,  7.56it/s, est. speed input: 141.58 toks/s, output: 793.66 toks/s]Processed prompts:  41%|████      | 13/32 [00:01<00:01, 15.33it/s, est. speed input: 244.83 toks/s, output: 1505.07 toks/s]Processed prompts:  69%|██████▉   | 22/32 [00:01<00:00, 28.27it/s, est. speed input: 394.72 toks/s, output: 2618.91 toks/s]Processed prompts:  91%|█████████ | 29/32 [00:01<00:00, 35.45it/s, est. speed input: 490.78 toks/s, output: 3479.30 toks/s]Processed prompts: 100%|██████████| 32/32 [00:01<00:00, 35.45it/s, est. speed input: 522.88 toks/s, output: 3869.04 toks/s]Processed prompts: 100%|██████████| 32/32 [00:01<00:00, 16.97it/s, est. speed input: 522.88 toks/s, output: 3869.04 toks/s]
+[light_enforced_fact_gen-Worker 0] Processed 32 entities → 32 results | batch=1.908s  per_entity=0.060s
+[write_back-Worker 0] Processed 17 entities → 0 results | batch=0.000s  per_entity=0.000s
+[agnostic_ner_spacy-Worker 0] Processed 32 entities → 355 results | batch=1.260s  per_entity=0.039s
+[write_back-Worker 0] Processed 100 entities → 32 results | batch=0.000s  per_entity=0.000s
+[write_back-Worker 0] Processed 100 entities → 0 results | batch=0.000s  per_entity=0.000s
+[write_back-Worker 0] Processed 100 entities → 0 results | batch=0.000s  per_entity=0.000s
+[relatedness-Worker 0] Processed 32 entities → 23 results | batch=0.022s  per_entity=0.001s
+[no_db_dedup-Worker 0] Processed 69 entities → 13 results | batch=0.000s  per_entity=0.000s
+[relatedness-Worker 0] Processed 32 entities → 24 results | batch=0.025s  per_entity=0.001s
+[relatedness-Worker 0] Processed 32 entities → 14 results | batch=0.023s  per_entity=0.001s
+[relatedness-Worker 0] Processed 32 entities → 23 results | batch=0.022s  per_entity=0.001s
+[relatedness-Worker 0] Processed 32 entities → 19 results | batch=0.024s  per_entity=0.001s
+[relatedness-Worker 0] Processed 32 entities → 17 results | batch=0.024s  per_entity=0.001s
+[relatedness-Worker 0] Processed 32 entities → 11 results | batch=0.023s  per_entity=0.001s
+[no_db_dedup-Worker 0] Processed 100 entities → 22 results | batch=0.000s  per_entity=0.000s
+Rendering prompts:   0%|          | 0/32 [00:00<?, ?it/s][relatedness-Worker 0] Processed 32 entities → 13 results | batch=0.023s  per_entity=0.001s
+Rendering prompts: 100%|██████████| 32/32 [00:00<00:00, 1309.31it/s]
+Processed prompts:   0%|          | 0/32 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s][relatedness-Worker 0] Processed 32 entities → 14 results | batch=0.485s  per_entity=0.015s
+[relatedness-Worker 0] Processed 32 entities → 16 results | batch=0.033s  per_entity=0.001s
+[relatedness-Worker 0] Processed 32 entities → 15 results | batch=0.032s  per_entity=0.001s
+Processed prompts:   3%|▎         | 1/32 [00:01<00:40,  1.32s/it, est. speed input: 23.46 toks/s, output: 118.04 toks/s]Processed prompts:   9%|▉         | 3/32 [00:01<00:11,  2.63it/s, est. speed input: 68.17 toks/s, output: 355.61 toks/s][language_filter-Worker 0] Processed 32 entities → 32 results | batch=0.078s  per_entity=0.002s
+[immediate_hallucination_filter-Worker 0] Processed 32 entities → 32 results | batch=0.000s  per_entity=0.000s
+Processed prompts:  16%|█▌        | 5/32 [00:01<00:06,  4.40it/s, est. speed input: 98.86 toks/s, output: 571.11 toks/s]Processed prompts:  59%|█████▉    | 19/32 [00:01<00:00, 22.06it/s, est. speed input: 340.34 toks/s, output: 2343.00 toks/s]Processed prompts:  91%|█████████ | 29/32 [00:01<00:00, 31.29it/s, est. speed input: 479.75 toks/s, output: 3551.76 toks/s]Processed prompts: 100%|██████████| 32/32 [00:02<00:00, 31.29it/s, est. speed input: 500.23 toks/s, output: 3875.84 toks/s]Processed prompts: 100%|██████████| 32/32 [00:02<00:00, 15.99it/s, est. speed input: 500.23 toks/s, output: 3875.84 toks/s]
+[light_enforced_fact_gen-Worker 0] Processed 32 entities → 32 results | batch=2.028s  per_entity=0.063s
+[write_back-Worker 0] Processed 55 entities → 0 results | batch=0.000s  per_entity=0.000s
+[no_db_dedup-Worker 0] Processed 66 entities → 10 results | batch=0.000s  per_entity=0.000s
+[relatedness-Worker 0] Processed 20 entities → 5 results | batch=0.022s  per_entity=0.001s
+[agnostic_ner_spacy-Worker 0] Processed 32 entities → 445 results | batch=1.217s  per_entity=0.038s
+[write_back-Worker 0] Processed 100 entities → 32 results | batch=0.000s  per_entity=0.000s
+[write_back-Worker 0] Processed 100 entities → 0 results | batch=0.000s  per_entity=0.000s
+[write_back-Worker 0] Processed 100 entities → 0 results | batch=0.000s  per_entity=0.000s
+[write_back-Worker 0] Processed 100 entities → 0 results | batch=0.000s  per_entity=0.000s
+[relatedness-Worker 0] Processed 32 entities → 32 results | batch=0.023s  per_entity=0.001s
+[relatedness-Worker 0] Processed 32 entities → 13 results | batch=0.025s  per_entity=0.001s
+[relatedness-Worker 0] Processed 32 entities → 17 results | batch=0.027s  per_entity=0.001s
+[relatedness-Worker 0] Processed 32 entities → 21 results | batch=0.020s  per_entity=0.001s
+[relatedness-Worker 0] Processed 32 entities → 12 results | batch=0.021s  per_entity=0.001s
+[no_db_dedup-Worker 0] Processed 100 entities → 7 results | batch=0.000s  per_entity=0.000s
+[relatedness-Worker 0] Processed 32 entities → 13 results | batch=0.022s  per_entity=0.001s
+[relatedness-Worker 0] Processed 32 entities → 11 results | batch=0.021s  per_entity=0.001s
+[relatedness-Worker 0] Processed 32 entities → 16 results | batch=0.022s  per_entity=0.001s
+[relatedness-Worker 0] Processed 32 entities → 20 results | batch=0.021s  per_entity=0.001s
+[relatedness-Worker 0] Processed 32 entities → 8 results | batch=0.020s  per_entity=0.001s
+[relatedness-Worker 0] Processed 32 entities → 6 results | batch=0.021s  per_entity=0.001s
+[relatedness-Worker 0] Processed 32 entities → 9 results | batch=0.021s  per_entity=0.001s
+[relatedness-Worker 0] Processed 32 entities → 17 results | batch=0.021s  per_entity=0.001s
+[no_db_dedup-Worker 0] Processed 100 entities → 14 results | batch=0.000s  per_entity=0.000s
+Rendering prompts:   0%|          | 0/32 [00:00<?, ?it/s]Rendering prompts: 100%|██████████| 32/32 [00:00<00:00, 1364.61it/s]
+Processed prompts:   0%|          | 0/32 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s][language_filter-Worker 0] Processed 32 entities → 32 results | batch=0.459s  per_entity=0.014s
+[immediate_hallucination_filter-Worker 0] Processed 32 entities → 32 results | batch=0.000s  per_entity=0.000s
+Processed prompts:   3%|▎         | 1/32 [00:01<00:38,  1.24s/it, est. speed input: 29.09 toks/s, output: 114.73 toks/s]Processed prompts:   6%|▋         | 2/32 [00:01<00:17,  1.72it/s, est. speed input: 50.00 toks/s, output: 219.85 toks/s]Processed prompts:  19%|█▉        | 6/32 [00:01<00:04,  6.40it/s, est. speed input: 129.78 toks/s, output: 673.89 toks/s]Processed prompts:  47%|████▋     | 15/32 [00:01<00:00, 18.34it/s, est. speed input: 298.73 toks/s, output: 1737.34 toks/s]Processed prompts:  84%|████████▍ | 27/32 [00:01<00:00, 35.66it/s, est. speed input: 498.07 toks/s, output: 3296.16 toks/s]Processed prompts: 100%|██████████| 32/32 [00:01<00:00, 35.66it/s, est. speed input: 565.15 toks/s, output: 3926.09 toks/s]Processed prompts: 100%|██████████| 32/32 [00:01<00:00, 18.07it/s, est. speed input: 565.15 toks/s, output: 3926.09 toks/s]
+[light_enforced_fact_gen-Worker 0] Processed 32 entities → 32 results | batch=1.797s  per_entity=0.056s
+[write_back-Worker 0] Processed 45 entities → 0 results | batch=0.000s  per_entity=0.000s
+[relatedness-Worker 0] Processed 29 entities → 6 results | batch=0.026s  per_entity=0.001s
+[no_db_dedup-Worker 0] Processed 6 entities → 2 results | batch=0.000s  per_entity=0.000s
+[language_filter-Worker 0] Processed 32 entities → 32 results | batch=0.073s  per_entity=0.002s
+[immediate_hallucination_filter-Worker 0] Processed 32 entities → 32 results | batch=0.000s  per_entity=0.000s
+[agnostic_ner_spacy-Worker 0] Processed 32 entities → 341 results | batch=1.339s  per_entity=0.042s
+[write_back-Worker 0] Processed 100 entities → 32 results | batch=0.000s  per_entity=0.000s
+[write_back-Worker 0] Processed 100 entities → 0 results | batch=0.000s  per_entity=0.000s
+[write_back-Worker 0] Processed 100 entities → 0 results | batch=0.000s  per_entity=0.000s
+[relatedness-Worker 0] Processed 32 entities → 31 results | batch=0.022s  per_entity=0.001s
+[relatedness-Worker 0] Processed 32 entities → 21 results | batch=0.020s  per_entity=0.001s
+[relatedness-Worker 0] Processed 32 entities → 13 results | batch=0.024s  per_entity=0.001s
+[relatedness-Worker 0] Processed 32 entities → 10 results | batch=0.023s  per_entity=0.001s
+[relatedness-Worker 0] Processed 32 entities → 8 results | batch=0.024s  per_entity=0.001s
+[relatedness-Worker 0] Processed 32 entities → 27 results | batch=0.021s  per_entity=0.001s
+[no_db_dedup-Worker 0] Processed 100 entities → 9 results | batch=0.000s  per_entity=0.000s
+[relatedness-Worker 0] Processed 32 entities → 23 results | batch=0.024s  per_entity=0.001s
+[relatedness-Worker 0] Processed 32 entities → 25 results | batch=0.023s  per_entity=0.001s
+[relatedness-Worker 0] Processed 32 entities → 20 results | batch=0.021s  per_entity=0.001s
+[relatedness-Worker 0] Processed 32 entities → 15 results | batch=0.024s  per_entity=0.001s
+Rendering prompts:   0%|          | 0/24 [00:00<?, ?it/s]Rendering prompts: 100%|██████████| 24/24 [00:00<00:00, 1316.96it/s]
+Processed prompts:   0%|          | 0/24 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts:   4%|▍         | 1/24 [00:00<00:21,  1.10it/s, est. speed input: 33.95 toks/s, output: 147.84 toks/s]Processed prompts:  12%|█▎        | 3/24 [00:01<00:06,  3.37it/s, est. speed input: 86.56 toks/s, output: 417.92 toks/s]Processed prompts:  54%|█████▍    | 13/24 [00:01<00:00, 17.96it/s, est. speed input: 343.53 toks/s, output: 2014.38 toks/s]Processed prompts:  79%|███████▉  | 19/24 [00:01<00:00, 23.78it/s, est. speed input: 447.90 toks/s, output: 2814.37 toks/s]Processed prompts: 100%|██████████| 24/24 [00:01<00:00, 20.17it/s, est. speed input: 456.55 toks/s, output: 3239.75 toks/s]Processed prompts: 100%|██████████| 24/24 [00:01<00:00, 20.17it/s, est. speed input: 456.55 toks/s, output: 3239.75 toks/s]Processed prompts: 100%|██████████| 24/24 [00:01<00:00, 14.65it/s, est. speed input: 456.55 toks/s, output: 3239.75 toks/s]
+[light_enforced_fact_gen-Worker 0] Processed 24 entities → 24 results | batch=1.660s  per_entity=0.069s
+[language_filter-Worker 0] Processed 24 entities → 24 results | batch=0.054s  per_entity=0.002s
+[immediate_hallucination_filter-Worker 0] Processed 24 entities → 24 results | batch=0.000s  per_entity=0.000s
+[write_back-Worker 0] Processed 41 entities → 0 results | batch=0.000s  per_entity=0.000s
+[no_db_dedup-Worker 0] Processed 93 entities → 22 results | batch=0.000s  per_entity=0.000s
+[relatedness-Worker 0] Processed 21 entities → 11 results | batch=0.027s  per_entity=0.001s
+[agnostic_ner_spacy-Worker 0] Processed 56 entities → 560 results | batch=2.060s  per_entity=0.037s
+[write_back-Worker 0] Processed 100 entities → 56 results | batch=0.000s  per_entity=0.000s
+[write_back-Worker 0] Processed 100 entities → 0 results | batch=0.000s  per_entity=0.000s
+[write_back-Worker 0] Processed 100 entities → 0 results | batch=0.000s  per_entity=0.000s
+[write_back-Worker 0] Processed 100 entities → 0 results | batch=0.000s  per_entity=0.000s
+[write_back-Worker 0] Processed 100 entities → 0 results | batch=0.000s  per_entity=0.000s
+[relatedness-Worker 0] Processed 32 entities → 32 results | batch=0.026s  per_entity=0.001s
+[relatedness-Worker 0] Processed 32 entities → 31 results | batch=0.025s  per_entity=0.001s
+[relatedness-Worker 0] Processed 32 entities → 24 results | batch=0.022s  per_entity=0.001s
+[relatedness-Worker 0] Processed 32 entities → 12 results | batch=0.021s  per_entity=0.001s
+[no_db_dedup-Worker 0] Processed 100 entities → 5 results | batch=0.000s  per_entity=0.000s
+[relatedness-Worker 0] Processed 32 entities → 18 results | batch=0.025s  per_entity=0.001s
+[relatedness-Worker 0] Processed 32 entities → 14 results | batch=0.022s  per_entity=0.001s
+[relatedness-Worker 0] Processed 32 entities → 8 results | batch=0.024s  per_entity=0.001s
+[relatedness-Worker 0] Processed 32 entities → 18 results | batch=0.021s  per_entity=0.001s
+[relatedness-Worker 0] Processed 32 entities → 12 results | batch=0.021s  per_entity=0.001s
+[relatedness-Worker 0] Processed 32 entities → 10 results | batch=0.021s  per_entity=0.001s
+[relatedness-Worker 0] Processed 32 entities → 4 results | batch=0.026s  per_entity=0.001s
+[relatedness-Worker 0] Processed 32 entities → 20 results | batch=0.023s  per_entity=0.001s
+[no_db_dedup-Worker 0] Processed 100 entities → 20 results | batch=0.000s  per_entity=0.000s
+Rendering prompts:   0%|          | 0/32 [00:00<?, ?it/s][relatedness-Worker 0] Processed 32 entities → 22 results | batch=0.023s  per_entity=0.001s
+Rendering prompts: 100%|██████████| 32/32 [00:00<00:00, 1041.20it/s]
+Processed prompts:   0%|          | 0/32 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s][relatedness-Worker 0] Processed 32 entities → 11 results | batch=0.359s  per_entity=0.011s
+[relatedness-Worker 0] Processed 32 entities → 13 results | batch=0.106s  per_entity=0.003s
+[relatedness-Worker 0] Processed 32 entities → 12 results | batch=0.036s  per_entity=0.001s
+[relatedness-Worker 0] Processed 32 entities → 10 results | batch=0.033s  per_entity=0.001s
+Processed prompts:   3%|▎         | 1/32 [00:01<00:33,  1.09s/it, est. speed input: 33.12 toks/s, output: 101.20 toks/s]Processed prompts:   6%|▋         | 2/32 [00:01<00:16,  1.85it/s, est. speed input: 54.67 toks/s, output: 200.98 toks/s]Processed prompts:  12%|█▎        | 4/32 [00:01<00:06,  4.08it/s, est. speed input: 98.25 toks/s, output: 417.58 toks/s]Processed prompts:  25%|██▌       | 8/32 [00:01<00:02,  9.58it/s, est. speed input: 180.24 toks/s, output: 883.04 toks/s]Processed prompts:  53%|█████▎    | 17/32 [00:01<00:00, 23.53it/s, est. speed input: 349.52 toks/s, output: 1982.05 toks/s]Processed prompts:  81%|████████▏ | 26/32 [00:01<00:00, 36.68it/s, est. speed input: 502.90 toks/s, output: 3120.78 toks/s]Processed prompts: 100%|██████████| 32/32 [00:01<00:00, 36.68it/s, est. speed input: 593.91 toks/s, output: 3942.42 toks/s]Processed prompts: 100%|██████████| 32/32 [00:01<00:00, 18.10it/s, est. speed input: 593.91 toks/s, output: 3942.42 toks/s]
+[light_enforced_fact_gen-Worker 0] Processed 32 entities → 32 results | batch=1.801s  per_entity=0.056s
+[language_filter-Worker 0] Processed 32 entities → 32 results | batch=0.071s  per_entity=0.002s
+[immediate_hallucination_filter-Worker 0] Processed 32 entities → 32 results | batch=0.000s  per_entity=0.000s
+[write_back-Worker 0] Processed 60 entities → 0 results | batch=0.000s  per_entity=0.000s
+[no_db_dedup-Worker 0] Processed 82 entities → 8 results | batch=0.000s  per_entity=0.000s
+[relatedness-Worker 0] Processed 16 entities → 11 results | batch=0.030s  per_entity=0.002s
+[agnostic_ner_spacy-Worker 0] Processed 32 entities → 261 results | batch=1.152s  per_entity=0.036s
+[write_back-Worker 0] Processed 100 entities → 32 results | batch=0.000s  per_entity=0.000s
+[write_back-Worker 0] Processed 100 entities → 0 results | batch=0.000s  per_entity=0.000s
+[relatedness-Worker 0] Processed 32 entities → 32 results | batch=0.022s  per_entity=0.001s
+[relatedness-Worker 0] Processed 32 entities → 26 results | batch=0.024s  per_entity=0.001s
+[relatedness-Worker 0] Processed 32 entities → 20 results | batch=0.026s  per_entity=0.001s
+[relatedness-Worker 0] Processed 32 entities → 19 results | batch=0.022s  per_entity=0.001s
+[no_db_dedup-Worker 0] Processed 100 entities → 14 results | batch=0.000s  per_entity=0.000s
+Rendering prompts:   0%|          | 0/32 [00:00<?, ?it/s]Rendering prompts: 100%|██████████| 32/32 [00:00<00:00, 1703.42it/s]
+Processed prompts:   0%|          | 0/32 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s][relatedness-Worker 0] Processed 32 entities → 23 results | batch=0.111s  per_entity=0.003s
+[relatedness-Worker 0] Processed 32 entities → 11 results | batch=0.311s  per_entity=0.010s
+[relatedness-Worker 0] Processed 32 entities → 16 results | batch=0.037s  per_entity=0.001s
+[relatedness-Worker 0] Processed 32 entities → 12 results | batch=0.037s  per_entity=0.001s
+Processed prompts:   3%|▎         | 1/32 [00:01<00:35,  1.15s/it, est. speed input: 26.07 toks/s, output: 107.74 toks/s]Processed prompts:   9%|▉         | 3/32 [00:01<00:09,  2.92it/s, est. speed input: 74.74 toks/s, output: 325.68 toks/s]Processed prompts:  19%|█▉        | 6/32 [00:01<00:04,  6.24it/s, est. speed input: 129.39 toks/s, output: 651.22 toks/s]Processed prompts:  34%|███▍      | 11/32 [00:01<00:01, 12.92it/s, est. speed input: 227.84 toks/s, output: 1240.54 toks/s]Processed prompts:  69%|██████▉   | 22/32 [00:01<00:00, 28.98it/s, est. speed input: 419.79 toks/s, output: 2609.76 toks/s]Processed prompts:  88%|████████▊ | 28/32 [00:01<00:00, 34.59it/s, est. speed input: 502.89 toks/s, output: 3332.68 toks/s]Processed prompts: 100%|██████████| 32/32 [00:01<00:00, 34.59it/s, est. speed input: 531.05 toks/s, output: 3717.86 toks/s]Processed prompts: 100%|██████████| 32/32 [00:01<00:00, 16.71it/s, est. speed input: 531.05 toks/s, output: 3717.86 toks/s]
+[light_enforced_fact_gen-Worker 0] Processed 32 entities → 32 results | batch=1.936s  per_entity=0.061s
+[language_filter-Worker 0] Processed 32 entities → 32 results | batch=0.072s  per_entity=0.002s
+[immediate_hallucination_filter-Worker 0] Processed 32 entities → 32 results | batch=0.000s  per_entity=0.000s
+[write_back-Worker 0] Processed 61 entities → 0 results | batch=0.000s  per_entity=0.000s
+[no_db_dedup-Worker 0] Processed 70 entities → 6 results | batch=0.000s  per_entity=0.000s
+[relatedness-Worker 0] Processed 5 entities → 2 results | batch=0.029s  per_entity=0.006s
+[agnostic_ner_spacy-Worker 0] Processed 32 entities → 338 results | batch=1.164s  per_entity=0.036s
+[write_back-Worker 0] Processed 100 entities → 32 results | batch=0.000s  per_entity=0.000s
+[write_back-Worker 0] Processed 100 entities → 0 results | batch=0.000s  per_entity=0.000s
+[write_back-Worker 0] Processed 100 entities → 0 results | batch=0.000s  per_entity=0.000s
+[relatedness-Worker 0] Processed 32 entities → 30 results | batch=0.022s  per_entity=0.001s
+[relatedness-Worker 0] Processed 32 entities → 19 results | batch=0.024s  per_entity=0.001s
+[relatedness-Worker 0] Processed 32 entities → 26 results | batch=0.026s  per_entity=0.001s
+[relatedness-Worker 0] Processed 32 entities → 9 results | batch=0.020s  per_entity=0.001s
+[relatedness-Worker 0] Processed 32 entities → 9 results | batch=0.024s  per_entity=0.001s
+[relatedness-Worker 0] Processed 32 entities → 19 results | batch=0.021s  per_entity=0.001s
+[no_db_dedup-Worker 0] Processed 100 entities → 15 results | batch=0.000s  per_entity=0.000s
+[relatedness-Worker 0] Processed 32 entities → 9 results | batch=0.020s  per_entity=0.001s
+[relatedness-Worker 0] Processed 32 entities → 17 results | batch=0.021s  per_entity=0.001s
+[relatedness-Worker 0] Processed 32 entities → 17 results | batch=0.025s  per_entity=0.001s
+[relatedness-Worker 0] Processed 32 entities → 21 results | batch=0.023s  per_entity=0.001s
+Rendering prompts:   0%|          | 0/26 [00:00<?, ?it/s]Rendering prompts: 100%|██████████| 26/26 [00:00<00:00, 1727.61it/s]
+Processed prompts:   0%|          | 0/26 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts:   4%|▍         | 1/26 [00:00<00:24,  1.01it/s, est. speed input: 34.41 toks/s, output: 138.66 toks/s]Processed prompts:  15%|█▌        | 4/26 [00:01<00:04,  4.62it/s, est. speed input: 124.00 toks/s, output: 543.42 toks/s]Processed prompts:  42%|████▏     | 11/26 [00:01<00:01, 14.24it/s, est. speed input: 291.71 toks/s, output: 1514.72 toks/s]Processed prompts:  81%|████████  | 21/26 [00:01<00:00, 27.97it/s, est. speed input: 495.51 toks/s, output: 2955.77 toks/s]Processed prompts: 100%|██████████| 26/26 [00:01<00:00, 27.97it/s, est. speed input: 553.79 toks/s, output: 3584.44 toks/s]Processed prompts: 100%|██████████| 26/26 [00:01<00:00, 17.49it/s, est. speed input: 553.79 toks/s, output: 3584.44 toks/s]
+[light_enforced_fact_gen-Worker 0] Processed 26 entities → 26 results | batch=1.505s  per_entity=0.058s
+[language_filter-Worker 0] Processed 26 entities → 26 results | batch=0.057s  per_entity=0.002s
+[immediate_hallucination_filter-Worker 0] Processed 26 entities → 26 results | batch=0.000s  per_entity=0.000s
+[write_back-Worker 0] Processed 38 entities → 0 results | batch=0.000s  per_entity=0.000s
+[no_db_dedup-Worker 0] Processed 78 entities → 5 results | batch=0.000s  per_entity=0.000s
+[relatedness-Worker 0] Processed 18 entities → 10 results | batch=0.021s  per_entity=0.001s
+[agnostic_ner_spacy-Worker 0] Processed 26 entities → 217 results | batch=0.914s  per_entity=0.035s
+[write_back-Worker 0] Processed 100 entities → 26 results | batch=0.000s  per_entity=0.000s
+[write_back-Worker 0] Processed 100 entities → 0 results | batch=0.000s  per_entity=0.000s
+[relatedness-Worker 0] Processed 32 entities → 28 results | batch=0.022s  per_entity=0.001s
+[relatedness-Worker 0] Processed 32 entities → 21 results | batch=0.022s  per_entity=0.001s
+[relatedness-Worker 0] Processed 32 entities → 20 results | batch=0.025s  per_entity=0.001s
+[relatedness-Worker 0] Processed 32 entities → 11 results | batch=0.023s  per_entity=0.001s
+[relatedness-Worker 0] Processed 32 entities → 22 results | batch=0.021s  per_entity=0.001s
+[no_db_dedup-Worker 0] Processed 100 entities → 13 results | batch=0.000s  per_entity=0.000s
+[relatedness-Worker 0] Processed 32 entities → 8 results | batch=0.024s  per_entity=0.001s
+Rendering prompts:   0%|          | 0/18 [00:00<?, ?it/s]Rendering prompts: 100%|██████████| 18/18 [00:00<00:00, 1256.51it/s]
+Processed prompts:   0%|          | 0/18 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts:   6%|▌         | 1/18 [00:00<00:13,  1.26it/s, est. speed input: 37.67 toks/s, output: 198.38 toks/s]Processed prompts:  22%|██▏       | 4/18 [00:00<00:02,  5.41it/s, est. speed input: 146.22 toks/s, output: 775.46 toks/s]Processed prompts:  50%|█████     | 9/18 [00:01<00:00, 12.43it/s, est. speed input: 275.93 toks/s, output: 1749.39 toks/s]Processed prompts:  72%|███████▏  | 13/18 [00:01<00:00, 17.37it/s, est. speed input: 371.25 toks/s, output: 2542.01 toks/s]Processed prompts:  94%|█████████▍| 17/18 [00:01<00:00, 20.66it/s, est. speed input: 447.09 toks/s, output: 3255.20 toks/s]Processed prompts: 100%|██████████| 18/18 [00:01<00:00, 20.66it/s, est. speed input: 428.42 toks/s, output: 3270.68 toks/s]Processed prompts: 100%|██████████| 18/18 [00:01<00:00, 12.64it/s, est. speed input: 428.42 toks/s, output: 3270.68 toks/s]
+[light_enforced_fact_gen-Worker 0] Processed 18 entities → 18 results | batch=1.441s  per_entity=0.080s
+[language_filter-Worker 0] Processed 18 entities → 18 results | batch=0.042s  per_entity=0.002s
+[immediate_hallucination_filter-Worker 0] Processed 18 entities → 18 results | batch=0.000s  per_entity=0.000s
+[write_back-Worker 0] Processed 17 entities → 0 results | batch=0.000s  per_entity=0.000s
+[no_db_dedup-Worker 0] Processed 20 entities → 2 results | batch=0.000s  per_entity=0.000s
+[relatedness-Worker 0] Processed 25 entities → 4 results | batch=0.025s  per_entity=0.001s
+[agnostic_ner_spacy-Worker 0] Processed 18 entities → 242 results | batch=0.711s  per_entity=0.039s
+[write_back-Worker 0] Processed 100 entities → 18 results | batch=0.000s  per_entity=0.000s
+[write_back-Worker 0] Processed 100 entities → 0 results | batch=0.000s  per_entity=0.000s
+[relatedness-Worker 0] Processed 32 entities → 26 results | batch=0.023s  per_entity=0.001s
+[relatedness-Worker 0] Processed 32 entities → 20 results | batch=0.024s  per_entity=0.001s
+[relatedness-Worker 0] Processed 32 entities → 23 results | batch=0.025s  per_entity=0.001s
+[relatedness-Worker 0] Processed 32 entities → 17 results | batch=0.025s  per_entity=0.001s
+[relatedness-Worker 0] Processed 32 entities → 14 results | batch=0.022s  per_entity=0.001s
+[no_db_dedup-Worker 0] Processed 100 entities → 6 results | batch=0.000s  per_entity=0.000s
+[relatedness-Worker 0] Processed 32 entities → 20 results | batch=0.024s  per_entity=0.001s
+[relatedness-Worker 0] Processed 32 entities → 15 results | batch=0.022s  per_entity=0.001s
+Rendering prompts:   0%|          | 0/8 [00:00<?, ?it/s]Rendering prompts: 100%|██████████| 8/8 [00:00<00:00, 2625.34it/s]
+Processed prompts:   0%|          | 0/8 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts:  12%|█▎        | 1/8 [00:00<00:03,  1.98it/s, est. speed input: 61.26 toks/s, output: 322.07 toks/s]Processed prompts:  25%|██▌       | 2/8 [00:00<00:01,  3.11it/s, est. speed input: 88.79 toks/s, output: 569.96 toks/s]Processed prompts:  62%|██████▎   | 5/8 [00:00<00:00,  8.68it/s, est. speed input: 199.11 toks/s, output: 1480.13 toks/s]Processed prompts:  88%|████████▊ | 7/8 [00:00<00:00, 11.16it/s, est. speed input: 244.86 toks/s, output: 2017.56 toks/s]Processed prompts: 100%|██████████| 8/8 [00:01<00:00, 11.16it/s, est. speed input: 208.64 toks/s, output: 1870.54 toks/s]Processed prompts: 100%|██████████| 8/8 [00:01<00:00,  6.37it/s, est. speed input: 208.64 toks/s, output: 1870.54 toks/s]
+[light_enforced_fact_gen-Worker 0] Processed 8 entities → 8 results | batch=1.261s  per_entity=0.158s
+[language_filter-Worker 0] Processed 8 entities → 7 results | batch=0.020s  per_entity=0.002s
+[immediate_hallucination_filter-Worker 0] Processed 7 entities → 7 results | batch=0.000s  per_entity=0.000s
+[write_back-Worker 0] Processed 42 entities → 0 results | batch=0.000s  per_entity=0.000s
+[no_db_dedup-Worker 0] Processed 39 entities → 7 results | batch=0.000s  per_entity=0.000s
+[relatedness-Worker 0] Processed 18 entities → 9 results | batch=0.023s  per_entity=0.001s
+[agnostic_ner_spacy-Worker 0] Processed 7 entities → 96 results | batch=0.294s  per_entity=0.042s
+[relatedness-Worker 0] Processed 32 entities → 22 results | batch=0.022s  per_entity=0.001s
+[relatedness-Worker 0] Processed 32 entities → 21 results | batch=0.023s  per_entity=0.001s
+[relatedness-Worker 0] Processed 32 entities → 17 results | batch=0.022s  per_entity=0.001s
+Rendering prompts:   0%|          | 0/7 [00:00<?, ?it/s]Rendering prompts: 100%|██████████| 7/7 [00:00<00:00, 2079.18it/s]
+Processed prompts:   0%|          | 0/7 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts:  14%|█▍        | 1/7 [00:00<00:03,  1.80it/s, est. speed input: 54.05 toks/s, output: 324.29 toks/s]Processed prompts:  57%|█████▋    | 4/7 [00:00<00:00,  7.45it/s, est. speed input: 191.52 toks/s, output: 1242.59 toks/s]Processed prompts:  86%|████████▌ | 6/7 [00:00<00:00, 10.12it/s, est. speed input: 252.24 toks/s, output: 1760.45 toks/s]Processed prompts: 100%|██████████| 7/7 [00:00<00:00, 10.12it/s, est. speed input: 286.14 toks/s, output: 2030.97 toks/s]Processed prompts: 100%|██████████| 7/7 [00:00<00:00,  8.52it/s, est. speed input: 286.14 toks/s, output: 2030.97 toks/s]
+[light_enforced_fact_gen-Worker 0] Processed 7 entities → 7 results | batch=0.826s  per_entity=0.118s
+[language_filter-Worker 0] Processed 7 entities → 7 results | batch=0.017s  per_entity=0.002s
+[immediate_hallucination_filter-Worker 0] Processed 7 entities → 7 results | batch=0.000s  per_entity=0.000s
+[write_back-Worker 0] Processed 96 entities → 7 results | batch=0.000s  per_entity=0.000s
+[no_db_dedup-Worker 0] Processed 69 entities → 11 results | batch=0.000s  per_entity=0.000s
+[agnostic_ner_spacy-Worker 0] Processed 7 entities → 72 results | batch=0.278s  per_entity=0.040s
+[relatedness-Worker 0] Processed 32 entities → 20 results | batch=0.023s  per_entity=0.001s
+[relatedness-Worker 0] Processed 32 entities → 12 results | batch=0.021s  per_entity=0.001s
+Rendering prompts:   0%|          | 0/11 [00:00<?, ?it/s]Rendering prompts: 100%|██████████| 11/11 [00:00<00:00, 2991.27it/s]
+Processed prompts:   0%|          | 0/11 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts:   9%|▉         | 1/11 [00:00<00:06,  1.54it/s, est. speed input: 47.70 toks/s, output: 284.64 toks/s][write_back-Worker 0] Processed 72 entities → 7 results | batch=0.000s  per_entity=0.000s
+Processed prompts:  27%|██▋       | 3/11 [00:00<00:01,  4.76it/s, est. speed input: 127.22 toks/s, output: 806.57 toks/s]Processed prompts:  91%|█████████ | 10/11 [00:00<00:00, 17.07it/s, est. speed input: 352.14 toks/s, output: 2638.76 toks/s][no_db_dedup-Worker 0] Processed 32 entities → 1 results | batch=0.000s  per_entity=0.000s
+Processed prompts: 100%|██████████| 11/11 [00:00<00:00, 17.07it/s, est. speed input: 361.09 toks/s, output: 2801.55 toks/s]Processed prompts: 100%|██████████| 11/11 [00:00<00:00, 11.54it/s, est. speed input: 361.09 toks/s, output: 2801.55 toks/s]
+[light_enforced_fact_gen-Worker 0] Processed 11 entities → 11 results | batch=0.958s  per_entity=0.087s
+[language_filter-Worker 0] Processed 11 entities → 11 results | batch=0.027s  per_entity=0.002s
+[immediate_hallucination_filter-Worker 0] Processed 11 entities → 11 results | batch=0.000s  per_entity=0.000s
+[relatedness-Worker 0] Processed 8 entities → 3 results | batch=0.027s  per_entity=0.003s
+[agnostic_ner_spacy-Worker 0] Processed 11 entities → 118 results | batch=0.435s  per_entity=0.040s
+[write_back-Worker 0] Processed 100 entities → 11 results | batch=0.000s  per_entity=0.000s
+[relatedness-Worker 0] Processed 32 entities → 22 results | batch=0.022s  per_entity=0.001s
+[relatedness-Worker 0] Processed 32 entities → 15 results | batch=0.024s  per_entity=0.001s
+[relatedness-Worker 0] Processed 32 entities → 15 results | batch=0.022s  per_entity=0.001s
+[no_db_dedup-Worker 0] Processed 55 entities → 7 results | batch=0.000s  per_entity=0.000s
+Rendering prompts:   0%|          | 0/8 [00:00<?, ?it/s]Rendering prompts: 100%|██████████| 8/8 [00:00<00:00, 1945.64it/s]
+Processed prompts:   0%|          | 0/8 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts:  12%|█▎        | 1/8 [00:00<00:03,  2.00it/s, est. speed input: 63.92 toks/s, output: 311.58 toks/s]Processed prompts:  50%|█████     | 4/8 [00:00<00:00,  7.63it/s, est. speed input: 192.11 toks/s, output: 1125.82 toks/s]Processed prompts:  88%|████████▊ | 7/8 [00:00<00:00, 12.71it/s, est. speed input: 296.41 toks/s, output: 1955.18 toks/s]Processed prompts: 100%|██████████| 8/8 [00:00<00:00, 12.71it/s, est. speed input: 324.33 toks/s, output: 2245.51 toks/s]Processed prompts: 100%|██████████| 8/8 [00:00<00:00, 10.42it/s, est. speed input: 324.33 toks/s, output: 2245.51 toks/s]
+[light_enforced_fact_gen-Worker 0] Processed 8 entities → 8 results | batch=0.774s  per_entity=0.097s
+[write_back-Worker 0] Processed 18 entities → 0 results | batch=0.000s  per_entity=0.000s
+[language_filter-Worker 0] Processed 8 entities → 8 results | batch=0.018s  per_entity=0.002s
+[immediate_hallucination_filter-Worker 0] Processed 8 entities → 8 results | batch=0.000s  per_entity=0.000s
+[relatedness-Worker 0] Processed 22 entities → 12 results | batch=0.022s  per_entity=0.001s
+[agnostic_ner_spacy-Worker 0] Processed 8 entities → 59 results | batch=0.305s  per_entity=0.038s
+[relatedness-Worker 0] Processed 32 entities → 18 results | batch=0.023s  per_entity=0.001s
+[no_db_dedup-Worker 0] Processed 30 entities → 3 results | batch=0.000s  per_entity=0.000s
+Rendering prompts:   0%|          | 0/3 [00:00<?, ?it/s]Rendering prompts: 100%|██████████| 3/3 [00:00<00:00, 1310.04it/s]
+Processed prompts:   0%|          | 0/3 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s][write_back-Worker 0] Processed 59 entities → 8 results | batch=0.000s  per_entity=0.000s
+Processed prompts:  33%|███▎      | 1/3 [00:00<00:00,  2.80it/s, est. speed input: 84.08 toks/s, output: 448.43 toks/s][relatedness-Worker 0] Processed 27 entities → 11 results | batch=0.035s  per_entity=0.001s
+Processed prompts: 100%|██████████| 3/3 [00:00<00:00,  4.39it/s, est. speed input: 127.42 toks/s, output: 937.63 toks/s]Processed prompts: 100%|██████████| 3/3 [00:00<00:00,  4.39it/s, est. speed input: 127.42 toks/s, output: 937.63 toks/s]Processed prompts: 100%|██████████| 3/3 [00:00<00:00,  4.15it/s, est. speed input: 127.42 toks/s, output: 937.63 toks/s]
+[light_enforced_fact_gen-Worker 0] Processed 3 entities → 3 results | batch=0.726s  per_entity=0.242s
+[language_filter-Worker 0] Processed 3 entities → 3 results | batch=0.007s  per_entity=0.002s
+[immediate_hallucination_filter-Worker 0] Processed 3 entities → 3 results | batch=0.000s  per_entity=0.000s
+[agnostic_ner_spacy-Worker 0] Processed 3 entities → 24 results | batch=0.112s  per_entity=0.037s
+[no_db_dedup-Worker 0] Processed 11 entities → 0 results | batch=0.000s  per_entity=0.000s
+[write_back-Worker 0] Processed 24 entities → 3 results | batch=0.000s  per_entity=0.000s
+[relatedness-Worker 0] Processed 24 entities → 10 results | batch=0.022s  per_entity=0.001s
+[no_db_dedup-Worker 0] Processed 10 entities → 3 results | batch=0.000s  per_entity=0.000s
+Rendering prompts:   0%|          | 0/3 [00:00<?, ?it/s]Rendering prompts: 100%|██████████| 3/3 [00:00<00:00, 380.24it/s]
+Processed prompts:   0%|          | 0/3 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts:  33%|███▎      | 1/3 [00:00<00:00,  2.46it/s, est. speed input: 78.58 toks/s, output: 469.00 toks/s]Processed prompts: 100%|██████████| 3/3 [00:00<00:00,  5.43it/s, est. speed input: 153.32 toks/s, output: 1187.75 toks/s]Processed prompts: 100%|██████████| 3/3 [00:00<00:00,  5.43it/s, est. speed input: 153.32 toks/s, output: 1187.75 toks/s]Processed prompts: 100%|██████████| 3/3 [00:00<00:00,  4.84it/s, est. speed input: 153.32 toks/s, output: 1187.75 toks/s]
+[light_enforced_fact_gen-Worker 0] Processed 3 entities → 3 results | batch=0.628s  per_entity=0.209s
+[language_filter-Worker 0] Processed 3 entities → 3 results | batch=0.009s  per_entity=0.003s
+[immediate_hallucination_filter-Worker 0] Processed 3 entities → 3 results | batch=0.000s  per_entity=0.000s
+[agnostic_ner_spacy-Worker 0] Processed 3 entities → 24 results | batch=0.122s  per_entity=0.041s
+[write_back-Worker 0] Processed 24 entities → 3 results | batch=0.000s  per_entity=0.000s
+[relatedness-Worker 0] Processed 24 entities → 15 results | batch=0.024s  per_entity=0.001s
+[no_db_dedup-Worker 0] Processed 15 entities → 2 results | batch=0.000s  per_entity=0.000s
+Rendering prompts:   0%|          | 0/2 [00:00<?, ?it/s]Rendering prompts: 100%|██████████| 2/2 [00:00<00:00, 886.37it/s]
+Processed prompts:   0%|          | 0/2 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts:  50%|█████     | 1/2 [00:00<00:00,  2.87it/s, est. speed input: 83.21 toks/s, output: 484.90 toks/s]Processed prompts: 100%|██████████| 2/2 [00:00<00:00,  3.00it/s, est. speed input: 89.29 toks/s, output: 770.87 toks/s]Processed prompts: 100%|██████████| 2/2 [00:00<00:00,  3.00it/s, est. speed input: 89.29 toks/s, output: 770.87 toks/s]Processed prompts: 100%|██████████| 2/2 [00:00<00:00,  2.98it/s, est. speed input: 89.29 toks/s, output: 770.87 toks/s]
+[light_enforced_fact_gen-Worker 0] Processed 2 entities → 2 results | batch=0.676s  per_entity=0.338s
+[language_filter-Worker 0] Processed 2 entities → 2 results | batch=0.006s  per_entity=0.003s
+[immediate_hallucination_filter-Worker 0] Processed 2 entities → 2 results | batch=0.000s  per_entity=0.000s
+[agnostic_ner_spacy-Worker 0] Processed 2 entities → 41 results | batch=0.089s  per_entity=0.045s
+[write_back-Worker 0] Processed 41 entities → 2 results | batch=0.000s  per_entity=0.000s
+[relatedness-Worker 0] Processed 32 entities → 17 results | batch=0.021s  per_entity=0.001s
+[no_db_dedup-Worker 0] Processed 17 entities → 1 results | batch=0.000s  per_entity=0.000s
+Rendering prompts:   0%|          | 0/1 [00:00<?, ?it/s]Rendering prompts: 100%|██████████| 1/1 [00:00<00:00, 1004.38it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s][relatedness-Worker 0] Processed 9 entities → 4 results | batch=0.043s  per_entity=0.005s
+Processed prompts: 100%|██████████| 1/1 [00:00<00:00,  2.27it/s, est. speed input: 70.28 toks/s, output: 494.23 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00,  2.27it/s, est. speed input: 70.28 toks/s, output: 494.23 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00,  2.27it/s, est. speed input: 70.28 toks/s, output: 494.23 toks/s]
+[light_enforced_fact_gen-Worker 0] Processed 1 entities → 1 results | batch=0.443s  per_entity=0.443s
+[language_filter-Worker 0] Processed 1 entities → 1 results | batch=0.003s  per_entity=0.003s
+[immediate_hallucination_filter-Worker 0] Processed 1 entities → 1 results | batch=0.000s  per_entity=0.000s
+[agnostic_ner_spacy-Worker 0] Processed 1 entities → 11 results | batch=0.036s  per_entity=0.036s
+[write_back-Worker 0] Processed 11 entities → 1 results | batch=0.000s  per_entity=0.000s
+[no_db_dedup-Worker 0] Processed 4 entities → 0 results | batch=0.000s  per_entity=0.000s
+[relatedness-Worker 0] Processed 11 entities → 4 results | batch=0.028s  per_entity=0.003s
+[no_db_dedup-Worker 0] Processed 4 entities → 1 results | batch=0.000s  per_entity=0.000s
+Rendering prompts:   0%|          | 0/1 [00:00<?, ?it/s]Rendering prompts: 100%|██████████| 1/1 [00:00<00:00, 1852.61it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00,  2.33it/s, est. speed input: 67.53 toks/s, output: 512.31 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00,  2.33it/s, est. speed input: 67.53 toks/s, output: 512.31 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00,  2.33it/s, est. speed input: 67.53 toks/s, output: 512.31 toks/s]
+[light_enforced_fact_gen-Worker 0] Processed 1 entities → 1 results | batch=0.431s  per_entity=0.431s
+[language_filter-Worker 0] Processed 1 entities → 1 results | batch=0.003s  per_entity=0.003s
+[immediate_hallucination_filter-Worker 0] Processed 1 entities → 1 results | batch=0.000s  per_entity=0.000s
+[agnostic_ner_spacy-Worker 0] Processed 1 entities → 13 results | batch=0.037s  per_entity=0.037s
+[write_back-Worker 0] Processed 13 entities → 1 results | batch=0.000s  per_entity=0.000s
+[relatedness-Worker 0] Processed 13 entities → 8 results | batch=0.025s  per_entity=0.002s
+[no_db_dedup-Worker 0] Processed 8 entities → 0 results | batch=0.000s  per_entity=0.000s
+[Pipeline] Execution complete. No items left in flight.
+[Pipeline] Initiating graceful worker shutdown...
+[Pipeline] Worker 0 did not exit cleanly, terminating.
+[Pipeline] All workers stopped successfully. Pipeline down.

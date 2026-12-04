@@ -1,0 +1,7 @@
+corpus,number_support,n,Contradiction %,Neutral %,Entailment %
+Wiki pilot,all found,12669,8.4,60.0,31.6
+Wiki pilot,some found,4940,21.5,66.1,12.4
+Wiki pilot,none found,26413,11.7,78.5,9.8
+Whole corpus,all found,11014,7.2,55.7,37.1
+Whole corpus,some found,4535,19.0,69.3,11.6
+Whole corpus,none found,28654,12.7,79.6,7.8

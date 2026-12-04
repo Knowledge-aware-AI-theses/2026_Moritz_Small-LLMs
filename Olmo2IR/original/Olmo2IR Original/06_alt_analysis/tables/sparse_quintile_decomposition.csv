@@ -1,0 +1,3 @@
+Retrieval,d_entailment_pp,d_neutral_pp,d_contradiction_pp,share_of_loss_to_neutral_pct,share_of_loss_to_contradiction_pct
+K-gram,-8.23,6.48,1.75,78.77,21.23
+TFIDF,-8.48,6.7,1.78,79.01,20.99

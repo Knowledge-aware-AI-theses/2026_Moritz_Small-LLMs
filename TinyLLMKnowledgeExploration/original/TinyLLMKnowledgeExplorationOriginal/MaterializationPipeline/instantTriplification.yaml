@@ -1,0 +1,98 @@
+pipeline:
+  seed_entity: "Babylon"
+  output_dir: "output"
+  scratch_dir: "scratch"
+  nodes:
+    fact_gen:
+      model_name: "allenai/OLMo-2-0425-1B-Instruct"
+      workers: 1
+      use_api: false
+      resources:
+        gpus_per_worker: 1
+        cpus_per_worker: 1
+        batch_size: 8
+        timeout_seconds: 0.1
+
+    ner_for_triples: #this step will also create triples from facts
+      # maybe this model works better
+      model_name: "openai/gpt-oss-120b"
+      workers: 1
+      use_api: true
+      resources:
+        gpus_per_worker: 0 
+        cpus_per_worker: 1
+        batch_size: 8 #we could also use something larger
+        timeout_seconds: 0.1
+
+    relatedness:
+      model_name: "allenai/OLMo-2-0425-1B-Instruct"
+      workers: 1
+      use_api: false
+      resources:
+        gpus_per_worker: 1 
+        cpus_per_worker: 1
+        batch_size: 8
+        timeout_seconds: 0.1
+
+    depth_filter:
+      model_name: null
+      workers: 1
+      use_api: false
+      resources:
+        gpus_per_worker: 0
+        cpus_per_worker: 1
+        batch_size: 100
+        timeout_seconds: 0.1
+
+    dedup:
+      model_name: null
+      workers: 1
+      use_api: false
+      db: "dedup_db"
+      max_db_size_gb: 10
+      resources:
+        gpus_per_worker: 0
+        cpus_per_worker: 1
+        batch_size: 100
+        timeout_seconds: 0.1
+    
+    write_back: #this should work for any n-tuples aswell
+      model_name: null
+      workers: 1
+      use_api: false
+      output_dir: "triples"
+      resources:
+        gpus_per_worker: 0
+        cpus_per_worker: 1
+        batch_size: 100
+        timeout_seconds: 0.1
+
+  #edges:
+  #  - from: fact_gen
+  #    to: ner_for_triples
+  #  - from: ner_for_triples
+  #    to: write_back
+  #  - from: ner_for_triples
+  #    to: relatedness
+  #  - from: relatedness
+  #    to: depth_filter
+  #  - from: depth_filter
+  #    to: dedup
+  #  - from: dedup
+  #    to: fact_gen
+
+  #in theory we can fix the issue with the seed entity appearing twice by starting 
+  #the cycle with dedup
+  edges:
+    - from: dedup
+      to: fact_gen
+    - from: fact_gen
+      to: ner_for_triples
+    - from: ner_for_triples
+      to: write_back
+    - from: ner_for_triples
+      to: relatedness
+    - from: relatedness
+      to: depth_filter
+    - from: depth_filter
+      to: dedup

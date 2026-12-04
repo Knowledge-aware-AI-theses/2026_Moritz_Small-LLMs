@@ -1,0 +1,106 @@
+{
+  "Science": {
+    "Famous": [
+      "Albert Einstein",
+      "Isaac Newton",
+      "Charles Darwin",
+      "Marie Curie",
+      "NASA",
+      "Hubble Space Telescope",
+      "Large Hadron Collider",
+      "SpaceX",
+      "Stephen Hawking",
+      "Quantum Mechanics"
+    ],
+    "LongTail": [
+      "CRISPR-Cas9 Gene Editing System",
+      "DeepMind’s AlphaFold",
+      "LIGO (Laser Interferometer Gravitational-Wave Observatory)",
+      "Event Horizon Telescope (EHT)",
+      "Blue Brain Project",
+      "CERN NA62 Experiment",
+      "Kepler-186f Exoplanet",
+      "D-Wave Quantum Computer",
+      "Rosalind Franklin DNA Photo 51",
+      "Deep Underground Neutrino Experiment (DUNE)"
+    ]
+  },
+  "Entertainment": {
+    "Famous": [
+      "The Beatles",
+      "Taylor Swift",
+      "Marvel Studios",
+      "Disney",
+      "Netflix",
+      "Harry Potter",
+      "Star Wars",
+      "The Lord of the Rings",
+      "Beyoncé",
+      "Leonardo DiCaprio"
+    ],
+    "LongTail": [
+      "Der Steppenwolf by Hermann Hesse",
+      "Studio Ghibli’s Whisper of the Heart",
+      "Crime and Punishment by Fjodor Michailowitsch Dostojewski",
+      "Outer Wilds (video game)",
+      "Dwarf Fortress",
+      "The Man from Earth (2007 film)",
+      "The Tatami Galaxy (anime series)",
+      "Disco Elysium (indie RPG)",
+      "Jinjer",
+      "Meshuggah"
+    ]
+  },
+  "CultureHistory": {
+    "Famous": [
+      "The Roman Empire",
+      "Ancient Egypt",
+      "The Great Wall of China",
+      "The Renaissance",
+      "World War II",
+      "The United Nations",
+      "The Mona Lisa",
+      "The Pyramids of Giza",
+      "The French Revolution",
+      "The Colosseum"
+    ],
+    "LongTail": [
+      "The Antikythera Mechanism",
+      "Göbekli Tepe",
+      "The Voynich Manuscript",
+      "The Library of Ashurbanipal",
+      "Çatalhöyük Settlement",
+      "The Doggerland Submerged Plain",
+      "The Vinland Map",
+      "The Herculaneum Papyri",
+      "Tokugawa Shogunate",
+      "Hanseatic League"
+    ]
+  },
+  "Concepts": {
+    "Famous": [
+      "Airplane",
+      "Pizza",
+      "Tomato",
+      "Computer",
+      "Music",
+      "Mountain",
+      "City",
+      "Book",
+      "Car",
+      "Tree"
+    ],
+    "LongTail": [
+      "Autonomous Vehicle",
+      "Renewable Energy",
+      "Urban Farming",
+      "Jet Stream",
+      "Digital Currency",
+      "Climate Migration",
+      "Gentrification",
+      "Cultural Globalization",
+      "Food Preservation",
+      "Genetic Modification"
+    ]
+  }
+}
