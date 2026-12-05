@@ -1,0 +1,107 @@
+case_id,annotator,timestamp,primary_category,human_nli,flags,note,revealed_before_label
+fd8e562f71d4,me,2026-10-06T19:13:43,wrong_sense,Neutral,thesis_example,,yes
+8bbe89e5e240,me,2026-10-06T19:15:16,generic_overlap,Neutral,thesis_example,,yes
+a770a33ea4d2,me,2026-10-06T19:17:05,generic_overlap,Neutral,multi_fact|thesis_example,,yes
+f1ef2bd118d1,me,2026-10-06T19:18:47,wrong_sense,Neutral,,"Could also count as entailment, if we accept that the matches sentence is much more specific than the query, which is rather general. ",yes
+d5f178ea9843,me,2026-10-06T19:19:34,other,Entailment,,The query is trash but was not filtered. ,yes
+6430e0a836b0,me,2026-10-06T19:20:12,generic_overlap,Neutral,,,yes
+e3948b4d9042,me,2026-10-06T19:20:36,other,Entailment,,Trash Query,yes
+60bdac941418,me,2026-10-06T19:21:20,generic_overlap,Neutral,multi_fact,,yes
+cf0f4ea41e68,me,2026-10-06T19:21:42,other,Entailment,,trash query,yes
+b81c3d1b0f12,me,2026-10-06T19:22:24,wrong_sense,Neutral,multi_fact|long_sentence,,yes
+97b137961c45,me,2026-10-06T19:22:45,other,Neutral,,trash query,yes
+f7310dac0f32,me,2026-10-06T19:23:08,other,Entailment,,trash query,yes
+401948d31821,me,2026-10-06T19:23:40,wrong_sense,Neutral,multi_fact|long_sentence,,yes
+35dc124ebeef,me,2026-10-06T19:24:03,generic_overlap,Neutral,multi_fact,,yes
+de5f74d87a73,me,2026-10-06T19:25:32,partial_support,Entailment,long_sentence,"The name is at one point only found in another match, but the facts are true in principal. ",yes
+5e6a2b777580,me,2026-10-06T19:26:05,generic_overlap,Neutral,multi_fact,,yes
+6d0ce67a541c,me,2026-10-06T19:26:47,supports,Entailment,multi_fact,,yes
+63772ffc0494,me,2026-10-06T19:27:52,generic_overlap,Neutral,multi_fact,,yes
+f11c7a0fd61f,me,2026-10-06T19:28:11,supports,Entailment,,,yes
+782b0fc70b5c,me,2026-10-06T19:28:33,other,Entailment,,trash query,yes
+cecf70c2d196,me,2026-10-06T19:29:06,wrong_sense,Neutral,multi_fact,,yes
+ed367b229718,me,2026-10-06T19:29:36,wrong_sense,Neutral,,,yes
+6b6dfe830e4f,me,2026-10-06T19:30:36,generic_overlap,Neutral,multi_fact|long_sentence,,no
+777f923f5e37,me,2026-10-06T19:31:03,generic_overlap,Neutral,long_sentence,,yes
+7774e1578813,me,2026-10-06T19:31:33,supports,Entailment,multi_fact|long_sentence,,yes
+dc22f0b3b2be,me,2026-10-06T19:31:55,other,Neutral,,trash query,yes
+94b1fece0979,me,2026-10-06T19:32:46,wrong_sense,Neutral,multi_fact|long_sentence,Spam of Book and Nephi,yes
+20524eb9c542,me,2026-10-06T19:33:13,partial_support,Neutral,multi_fact|long_sentence,,yes
+42f2777fed0f,me,2026-10-06T19:33:49,partial_support,Neutral,multi_fact|long_sentence,,yes
+dff5fe92d190,me,2026-10-06T19:36:07,supports,Entailment,multi_fact|long_sentence,,yes
+be70baf5cf1b,me,2026-10-06T19:36:33,other,Entailment,,trash query,yes
+094edd0825c8,me,2026-10-06T19:36:58,other,Entailment,,trash query,yes
+ee085885dd1f,me,2026-10-06T19:37:22,supports,Entailment,multi_fact|long_sentence,,yes
+69d548de38bc,me,2026-10-06T19:37:47,generic_overlap,Neutral,multi_fact|long_sentence,,yes
+f3b34ec84bd0,me,2026-10-06T19:38:08,generic_overlap,Neutral,multi_fact|long_sentence,,yes
+aa355fb86733,me,2026-10-06T19:38:46,partial_support,Neutral,multi_fact|long_sentence,,yes
+1fd9953b3f1f,me,2026-10-06T19:39:10,other,Neutral,,trash query,yes
+1b0086ef9ba8,me,2026-10-06T19:39:57,supports,Entailment,multi_fact|long_sentence,,yes
+631edd4461b0,me,2026-10-06T19:40:26,other,Entailment,,trash query,yes
+d3302c3a55b6,me,2026-10-06T19:41:00,generic_overlap,Neutral,multi_fact|long_sentence,,yes
+e4b4c3bba39b,me,2026-10-06T19:41:30,partial_support,Neutral,multi_fact|long_sentence,,yes
+efc924875c61,me,2026-10-06T19:41:55,other,Neutral,,trash query,yes
+23818a49abeb,me,2026-10-06T19:42:34,wrong_sense,Neutral,multi_fact|long_sentence,,yes
+db64604aa503,me,2026-10-06T19:42:55,supports,Entailment,multi_fact|long_sentence,,yes
+6b104bd3a28b,me,2026-10-06T19:43:14,other,Entailment,,trash query,no
+2d2807eea1a0,me,2026-10-06T19:43:50,supports,Entailment,long_sentence,,yes
+1da477101a06,me,2026-10-06T19:44:10,other,Entailment,,trash query,yes
+f5aad305f720,me,2026-10-06T19:44:44,partial_support,Neutral,multi_fact|long_sentence,,yes
+e12e1d6e1da4,me,2026-10-06T19:45:22,generic_overlap,Neutral,thesis_example,,yes
+3a0ee2695e83,me,2026-10-06T19:45:51,supports,Entailment,thesis_example,,yes
+caf34c4111d8,me,2026-10-06T19:47:26,supports,Entailment,multi_fact|long_sentence,,yes
+05088628d216,me,2026-10-06T19:47:46,other,Entailment,,trash query,yes
+6121004c1890,me,2026-10-06T19:48:19,partial_support,Neutral,multi_fact|long_sentence,,yes
+88619b7fbef0,me,2026-10-06T19:48:38,generic_overlap,Neutral,thesis_example,,yes
+4acf1cd3c07f,me,2026-10-06T19:49:23,generic_overlap,Neutral,thesis_example,,yes
+5158683756c2,me,2026-10-06T19:49:46,generic_overlap,Neutral,,,yes
+f49df1c4f496,me,2026-10-06T19:50:15,generic_overlap,Neutral,multi_fact|long_sentence,,yes
+33a4530c6d54,me,2026-10-06T19:50:59,generic_overlap,Neutral,multi_fact|long_sentence,,yes
+8a86944d1e99,me,2026-10-06T19:51:29,partial_support,Neutral,multi_fact|long_sentence,,yes
+e0f49ea01ee8,me,2026-10-06T19:51:51,generic_overlap,Neutral,,,yes
+fa7b4bb295e1,me,2026-10-06T19:52:38,supports,Entailment,multi_fact|long_sentence|thesis_example,,no
+afc347485244,me,2026-10-06T19:53:26,partial_support,Neutral,multi_fact|long_sentence,,yes
+e96b75558a3d,me,2026-10-06T19:53:47,other,Neutral,long_sentence,trash query,yes
+8f5cb24076f4,me,2026-10-06T19:54:34,negation_conflict,Contradiction,,,yes
+8a2d71730a79,me,2026-10-06T19:54:56,wrong_sense,Neutral,multi_fact|long_sentence,,yes
+b5cf53d2f158,me,2026-10-06T19:55:14,generic_overlap,Neutral,multi_fact|long_sentence,,yes
+daef12944ecd,me,2026-10-06T19:55:37,generic_overlap,Neutral,multi_fact|long_sentence|thesis_example,,yes
+55e88281bb97,me,2026-10-06T19:56:00,generic_overlap,Neutral,multi_fact|long_sentence,,yes
+e719639f253d,me,2026-10-06T19:56:16,generic_overlap,Neutral,multi_fact|long_sentence,,no
+3391566ad907,me,2026-10-06T19:56:49,generic_overlap,Neutral,multi_fact|long_sentence,,yes
+1e84ca375d43,me,2026-10-06T19:57:18,supports,Entailment,multi_fact|long_sentence,,yes
+cda1e5197511,me,2026-10-06T19:57:38,generic_overlap,Neutral,multi_fact|long_sentence,,yes
+266aa4fefaee,me,2026-10-06T19:58:09,generic_overlap,Neutral,multi_fact|long_sentence,,yes
+79a89b2c5c3e,me,2026-10-06T19:58:40,other,Neutral,,trash query,yes
+2f04b591a5d0,me,2026-10-06T19:59:08,supports,Entailment,multi_fact|long_sentence|thesis_example,,yes
+6fb4d76dd97f,me,2026-10-06T20:00:04,supports,Entailment,,Weird query. Why doesnt it even start with named entity? Must be an inconsistency in the parsing. ,yes
+9f49399437ee,me,2026-10-06T20:00:26,supports,Entailment,thesis_example,,yes
+ead8c0586325,me,2026-10-06T20:01:07,generic_overlap,Neutral,multi_fact|long_sentence|thesis_example,Bridges seem to be a problem. Especially the entailment model seems to hate them (and this specific match).,yes
+9d2cca2b02f3,me,2026-10-06T20:01:38,other,Entailment,,trash query,yes
+c50eec1eb91f,me,2026-10-06T20:02:11,partial_support,Neutral,multi_fact|long_sentence,,yes
+e7af25d16826,me,2026-10-06T20:03:01,partial_support,,multi_fact|long_sentence,,yes
+e2f5f1c10adf,me,2026-10-06T20:03:16,other,Entailment,,trash query,yes
+5fd71b5118d3,me,2026-10-06T20:03:39,generic_overlap,Neutral,long_sentence,,yes
+644ba2d8e4a6,me,2026-10-06T20:09:56,supports,Neutral,long_sentence,,yes
+80ae893b7900,me,2026-10-06T20:10:16,generic_overlap,Neutral,long_sentence,,yes
+f2c57c44fbdc,me,2026-10-06T20:10:37,other,Entailment,,trash query ,yes
+0429042f4c06,me,2026-10-06T20:12:16,other,Contradiction,multi_fact|thesis_example,The is a wrong equality in the query disproven by thematch. ,yes
+4baaa346a4c6,me,2026-10-06T20:13:19,generic_overlap,Neutral,multi_fact|long_sentence,,yes
+4abb4f244a3f,me,2026-10-06T20:14:41,generic_overlap,Neutral,thesis_example,The model is injecting own knowledge in the reasoning. This is pretty bad. ,yes
+c93e89c19c29,me,2026-10-06T20:16:12,generic_overlap,Neutral,multi_fact|long_sentence|thesis_example,"The reasoning is too long. Also the models is getting distracted from details of the long query sentence, of which parts are missing in the match. ",yes
+5dfea1c520aa,me,2026-10-06T20:18:59,generic_overlap,Neutral,multi_fact|long_sentence|thesis_example,"The query would be true, if it is about europe, which is difficult to tell. -> those raw sentence queries without enforcment are really difficult to parse. Also falsy, uncleaned queries pollute the dataset, even though I filtered some of them. I guess raw model generated sentences are bad fro fact materialization, if fact tracing is planned as a subsequent step. ",no
+1b97ef7af9b3,me,2026-10-06T20:19:51,supports,Entailment,multi_fact|long_sentence|thesis_example,Some times multi fact queries are getting mapped correctly to long multi fact sentences. ,yes
+e562722fd128,me,2026-10-06T20:20:11,generic_overlap,Neutral,multi_fact|long_sentence,,yes
+e3715e91e534,me,2026-10-06T20:20:51,generic_overlap,Neutral,multi_fact|long_sentence,,yes
+6c6e6bee73ca,me,2026-10-06T20:21:03,other,Entailment,,trash query,yes
+878441957714,me,2026-10-06T20:21:39,other,Neutral,,trash query,yes
+443c8ffaa9d2,me,2026-10-06T20:22:08,supports,Entailment,long_sentence,,yes
+1dab9ba6b29d,me,2026-10-06T20:22:26,other,Entailment,,trash query,yes
+a472add42d44,me,2026-10-06T20:23:00,partial_support,Neutral,multi_fact|long_sentence,,yes
+3899acb8b39b,me,2026-10-06T20:23:14,supports,Entailment,long_sentence,,yes
+b95f448f2ea0,me,2026-10-09T09:09:17,generic_overlap,Neutral,multi_fact|long_sentence|thesis_example,,no
+06d8908dcc36,me,2026-10-06T20:24:07,generic_overlap,Neutral,multi_fact|long_sentence,,yes
+5c39464e78e1,me,2026-10-06T20:25:12,generic_overlap,Neutral,,,yes
+b557652147f9,me,2026-10-06T20:25:33,generic_overlap,Neutral,multi_fact|long_sentence,,yes
+5b831018a8d2,me,2026-10-06T20:25:54,generic_overlap,Neutral,multi_fact|long_sentence,,yes
+b1e4f2d3e4c9,me,2026-10-06T20:26:15,generic_overlap,Neutral,multi_fact|long_sentence,,yes

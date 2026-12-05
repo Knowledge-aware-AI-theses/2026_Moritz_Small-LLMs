@@ -1,0 +1,24 @@
+\begin{table}[htbp]
+\centering
+\small
+\begin{tabular}{llrrrrr}
+\toprule
+corpus & flag & n & cosine\_median & Contradiction \% & Neutral \% & Entailment \% \\
+\midrule
+Wiki pilot & all queries & 205758 & 0.830 & 5.100 & 79.010 & 15.890 \\
+Wiki pilot & year & 11562 & 0.840 & 17.190 & 68.200 & 14.610 \\
+Wiki pilot & any number & 44022 & 0.830 & 11.830 & 71.790 & 16.380 \\
+Wiki pilot & ≥2 entities & 139580 & 0.830 & 6.390 & 77.010 & 16.600 \\
+Wiki pilot & negation & 6319 & 0.800 & 5.130 & 81.830 & 13.040 \\
+Wiki pilot & none of these & 56269 & 0.830 & 1.360 & 83.950 & 14.700 \\
+Whole corpus & all queries & 205936 & 0.800 & 5.090 & 79.660 & 15.250 \\
+Whole corpus & year & 11625 & 0.810 & 17.020 & 69.940 & 13.040 \\
+Whole corpus & any number & 44203 & 0.800 & 11.950 & 72.560 & 15.490 \\
+Whole corpus & ≥2 entities & 139718 & 0.800 & 6.300 & 77.700 & 16.000 \\
+Whole corpus & negation & 6319 & 0.770 & 4.460 & 83.570 & 11.960 \\
+Whole corpus & none of these & 56264 & 0.790 & 1.420 & 84.680 & 13.900 \\
+\bottomrule
+\end{tabular}
+\caption{Cosine and NLI label shares (rank 1) by query property (regex/capitalisation proxies; a query can carry several flags).}
+\label{tab:numeric_entity_flags}
+\end{table}

@@ -1,0 +1,340 @@
+sample_id,sentence,triples_text,human_coverage,human_faithfulness
+521,"Reformation movements challenged the Catholic Church's control over the arts, education, and governance, leading to significant changes in religious and political landscapes.","(reformation movements, challenged, the catholic church's control over the arts), 
+(reformation movements, challenged, the catholic church's control over education)
+(reformation movements, challenged, the catholic church's control over governance)
+(reformation movements, led_to, significant changes in religious landscapes)
+(reformation movements, led_to, significant changes in political landscapes)",5,5
+737,"Phoenicians were influential in the establishment of city-states across the Mediterranean, such as Carthage.","(phoenicians, influential_in_establishment_of, city-states)
+(city-states, located_in, mediterranean)
+(city-states, includes, carthage)
+(carthage, established_by, phoenicians)",5,4
+740,"Persians have a significant presence in modern Iranian cinema and literature, contributing to contemporary Persian culture.","(persians, contribute_to, contemporary persian culture)
+(persians, presence, modern iranian cinema)
+(persians, presence, modern iranian literature)",5,5
+660,"Epic of Gilgamesh is composed of 12 tablets, with the first five being the most well-known and widely studied.","(epic of gilgamesh, composed_of, 12 tablets)
+(epic of gilgamesh, well_known, first five)
+(epic of gilgamesh, studied, first five)",4,4
+411,"Israelite languages included Hebrew (the language of the Bible and the language of the ancient Israelites), and other Canaanite languages.","(israelite, languages, hebrew)
+(israelite, languages, canaanite languages)",3,3
+678,"the Holy City is the site of the Jewish, Christian, and Muslim religions' most significant historical events","(the holy city, site_of_significant_historical_events, jewish)
+(the holy city, site_of_significant_historical_events, christian)
+(the holy city, site_of_significant_historical_events, muslim)",5,5
+626,"God is often described as a supernatural being or beings, transcending human understanding and existence.","(god, described, supernatural being)
+(god, described, supernatural beings)
+(god, transcends, human understanding)
+(god, transcends, human existence)",5,5
+513,"Ctesiphon featured a massive ziggurat, the Ishtar Tower, which was one of the tallest structures in the world at the time.","(ctesiphon, featured, a massive ziggurat)
+(ctesiphon, featured, the ishtar tower)",4,5
+859,"Western culture is also known for its contributions to the arts, sciences, and technology, including significant advancements in fields like medicine, literature, and technology.","(western culture, known_for, contributions to the arts)
+(western culture, known_for, contributions to the sciences)
+(western culture, known_for, contributions to technology)
+(western culture, contributions, advancements in fields like medicine)
+(western culture, contributions, advancements in literature)
+(western culture, contributions, advancements in technology)",5,5
+136,"Bible is divided into the Old Testament and the New Testament, with the New Testament comprising the Gospels, Acts, Paul's Letters, and the Book of Revelation.","(bible, is_divided_into, the old testament and the new testament)
+(the new testament, comprises, the gospels)
+(the new testament, comprises, acts)
+(the new testament, comprises, paul's letters)
+(the new testament, comprises, the book of revelation)",5,5
+811,"the Great Jewish Exile ended in various stages, with the return to the Land of Israel in the late 19th and early 20th centuries, culminating in the establishment of the State of Israel in 1948.","(the great jewish exile, ended, the late 19th and early 20th centuries)
+(the great jewish exile, ended, the land of israel)
+(the great jewish exile, ended, the state of israel)
+(the great jewish exile, ended, 1904-1999)
+(the great jewish exile, culminated, the establishment of the state of israel)",3,2
+76,"Judaism has a global presence, with communities in every corner of the world, and is the largest religion among Jewish people worldwide.","(judaism, has_followers, jewish people)
+(judaism, global_presence, worldwide)",4,5
+636,"Isaiah is known for its prophetic messages, including predictions of the coming of the Messiah and the restoration of Israel.","(isaiah, known_for, prophetic messages)
+(isaiah, prophetic_messages, predictions of the coming of the messiah)
+(isaiah, prophetic_messages, predictions of the restoration of israel)",5,5
+973,"Persian is an important language in science, literature, and diplomacy, contributing to global cultural exchange and understanding.","(persian, important_in, science)
+(persian, important_in, literature)
+(persian, important_in, diplomacy)
+(persian, contributes_to, global cultural exchange)
+(persian, contributes_to, understanding)",5,5
+938,the Christian Old Testament is used in the Christian Bible and is considered sacred scripture by Christians,"(the christian old testament, is_part_of, the christian bible)
+(the christian old testament, considered, sacred scripture)
+(christians, considers, the christian old testament)",5,5
+899,"Inanna is one of the earliest known goddesses to have a cult following, with temples dedicated to her throughout the ancient Near East.","(inanna, be_one_of, earliest known goddesses)
+(inanna, have_cult_following, true)
+(inanna, have_temples, near east)
+(inanna, be_known_in, near east)",3,3
+280,"the Ishtar Gate is famous for its glazed brick design, featuring a depiction of the goddess Ishtar riding a bull, surrounded by symbols of her power and influence","(the ishtar gate, famous_for, its glazed brick design)
+(the ishtar gate, feature, a depiction of the goddess ishtar riding a bull)
+(the ishtar gate, surrounded_by, symbols of her power)
+(the ishtar gate, surrounded_by, symbols of her influence)",3,3
+883,"Nippur was a major religious and political center, known for its worship of the god Enki, the god of water, wisdom, and mischief.","(nippur, known_for, worship of the god enki)
+(nippur, religious_center, true)
+(nippur, political_center, true)
+(enki, god_of, water)
+(enki, god_of, wisdom)
+(enki, god_of, mischief)",5,5
+761,"the Early Dynastic Period saw the construction of the first known pyramids, such as the Pyramid of Djoser at Saqqara","(the early dynastic period, saw, the construction of the first known pyramids)
+(the pyramid of djoser, located_at, saqqara)",5,5
+319,"Aramaic has been the subject of extensive scholarly study, with many ancient texts being written in it, including the Hebrew Bible (Tanakh), the Talmud, and the New Testament.","(aramaic, subject_of, extensive scholarly study)
+(aramaic, written_in, hebrew bible)
+(aramaic, written_in, tanakh)
+(aramaic, written_in, talmud)
+(aramaic, written_in, new testament)",5,5
+549,"the Early Dynastic Period saw the rise of the first known Egyptian dynasties, with the unification of the Nile Valley under a single ruler","(the early dynastic period, saw, the rise of the first known egyptian dynasties)
+(the nile valley, unification, the early dynastic period)",4,5
+174,the Book of Chronicles is divided into two main parts: the First Chronicles and the Second Chronicles.,"(the book of chronicles, divided_into, two main parts)
+(the book of chronicles, consists_of, the first chronicles)
+(the book of chronicles, consists_of, the second chronicles)",5,5
+371,"Ovid is best known for his epic poem ""Metamorphoses,"" a collection of 15 books that tells the mythological history of the world through the transformation of various figures into animals or objects.","(ovid, best_known_for, metamorphoses)
+(metamorphoses, type, epic poem)
+(metamorphoses, number_of_books, 15)",4,5
+527,"Achaemenid Empire: Established in the late 6th century BCE, under the reign of Cyrus the Great.","(achaemenid empire, established, the late 6th century BCE)
+(achaemenid empire, reigned_by, cyrus the great)",5,5
+210,"Chaldean Catholic Church has its own episcopal see (cathedral) in Baghdad, which is the seat of the patriarch.","(chaldean catholic church, has_episcopal_see, baghdad)
+(baghdad, is_seat_of, patriarch)",5,3
+235,"the Book of Nehemiah is often read in connection with the Book of Esther, as they are often read together in Jewish liturgical traditions","(the book of nehemiah, often_read_in_connection_with, the book of esther)
+(the book of nehemiah, part_of, jewish liturgical traditions)",5,5
+101,"Talmud covers a wide range of topics, including civil law, criminal law, religious laws, and ethical teachings.","(talmud, covers, civil law)
+(talmud, covers, criminal law)
+(talmud, covers, religious laws)
+(talmud, covers, ethical teachings)",4,5
+986,"Babylonian medicine was among the earliest forms of medical practice, with texts describing treatments for a variety of ailments.","(babylonian medicine, be_among, earliest forms of medical practice)
+(babylonian medicine, have_treatment_for, variety of ailments)",5,5
+902,"the Hanging Gardens were part of a larger complex of gardens, palaces, and temples known as the Hanging Gardens of Babylon","(the hanging gardens, part_of, the hanging gardens of babylon)",2,2
+947,"the Church of the Holy Wisdom (Hagia Sophia or Hagia Sophia) is an iconic Byzantine monument located in Istanbul, Turkey","(hagia sophia, located_in, istanbul)
+(hagia sophia, part_of, byzantine)
+(hagia sophia, located_in, turkey)",4,5
+346,"Nehemiah is known for rebuilding the walls of Jerusalem after the destruction of the First Temple, a task he undertook during the reign of Artaxerxes I.","(nehemiah, known_for, rebuilding the walls of jerusalem)
+(nehemiah, time, during the reign of artaxerxes i)
+(nehemiah, action, rebuilding)
+(the first temple, event, destruction)
+(rebuilding, location, jerusalem)
+(nehemiah, reason, after the destruction of the first temple)",4,5
+139,"the Old City is home to the Western Wall, one of the most significant religious sites for Jews, Christians, and Muslims alike.","(the old city, home_to, the western wall)
+(the western wall, significant_to, jews)
+(the western wall, significant_to, christians)
+(the western wall, significant_to, muslims)
+(the old city, home_to, one)",4,4
+621,"the Book of Jeremiah is a prophetic book, detailing the prophecies and messages of Jeremiah, the prophet","(the book of jeremiah, is, a prophetic book)
+(the book of jeremiah, detailing, the prophecies of jeremiah)
+(the book of jeremiah, detailing, the messages of jeremiah)
+(the book of jeremiah, by, jeremiah)
+(jeremiah, is, the prophet)",5,5
+499,"Assyrian was eventually conquered by the Babylonian Empire, and its legacy endured through the Neo-Assyrian period, which saw the restoration of Assyrian power and culture.","(assyrian, conquered_by, the babylonian empire)
+(assyrian, endured_through, neo-assyrian period)
+(neo-assyrian period, saw, restoration of assyrian power)
+(neo-assyrian period, saw, restoration of assyrian culture)",5,5
+370,the Jewish Kingdom of Israel is mentioned in the Hebrew Bible (Tanakh) and is significant in Jewish history as a precursor to the United Kingdom of Israel (Samaria and Judah) under the Davidic dynasty.,"(jewish kingdom of israel, mentioned_in, hebrew bible)
+(jewish kingdom of israel, significant_in, jewish history)
+(jewish kingdom of israel, precursor_to, united kingdom of israel)
+(united kingdom of israel, includes, samaria)
+(united kingdom of israel, includes, judah)
+(united kingdom of israel, under, davidic dynasty)",4,5
+198,Cyrus the Great is known for his policies of religious tolerance and the restoration of the Jewish Temple in Jerusalem after the Babylonian exile.,"(cyrus the great, known_for, religious tolerance)
+(cyrus the great, known_for, restoration of the jewish temple)
+(cyrus the great, restoration_of, the jewish temple)
+(the jewish temple, location, jerusalem)
+(the jewish temple, restoration_time, after the babylonian exile)",5,5
+687,"Zoroastrianism has a rich tradition of literature, including the Avesta, which contains sacred texts and hymns.","(zoroastrianism, has_literature, avesta)
+(avesta, contains, sacred texts)
+(avesta, contains, hymns)",4,5
+584,"Zoroastrians have a rich tradition of literature, poetry, and philosophy, including the works of the Achaemenid Empire's kings and other historical figures.","(zoroastrians, have, literature)
+(zoroastrians, have, poetry)
+(zoroastrians, have, philosophy)
+(zoroastrians, have, works of the achaemenid empire\'s kings)
+(zoroastrians, have, works of other historical figures)",4,5
+901,"Diodorus Siculus is known for his detailed descriptions of ancient civilizations, including Egypt, Greece, Rome, and the Near East.","(diodorus siculus, known_for, detailed descriptions of ancient civilizations)
+(diodorus siculus, described, egypt)
+(diodorus siculus, described, greece)
+(diodorus siculus, described, rome)
+(diodorus siculus, described, the near east)",5,5
+59,"the Nineveh Governorate is home to various ethnic groups, including Assyrians, Kurds, and Arabs.","(the nineveh governorate, home_to, assyrians)
+(the nineveh governorate, home_to, kurds)
+(the nineveh governorate, home_to, arabs)",4,5
+328,"the Book of Exodus describes the parting of the Red Sea, the crossing of the Jordan River, and the plagues visited upon Egypt","(the book of exodus, describes, the parting of the red sea)
+(the book of exodus, describes, the crossing of the jordan river)
+(the book of exodus, describes, the plagues visited upon egypt)",5,5
+96,"the Book of Genesis presents the genealogy of Jesus through King David and Solomon, establishing the line of the Messiah","(the book of genesis, presents_the_genealogy_of, jesus)
+(jesus, descends_from, king david)
+(jesus, descends_from, solomon)
+(the line of the messiah, established_by, the book of genesis)",5,5
+312,"Inanna is associated with the sacred city of Uruk, where her temple was one of the most important religious centers in ancient Sumer.","(inanna, associated_with, uruk)
+(uruk, located_in, sumer)",4,5
+974,"Phoenicians were also skilled artisans and craftsmen, contributing to the cultural and artistic developments of their time.","(phoenicians, be, skilled artisans)
+(phoenicians, be, skilled craftsmen)
+(phoenicians, contribute_to, cultural and artistic developments)",4,5
+299,"the Assyrian Christian Church has its own distinct liturgy and theology, which are rooted in the early Christian traditions of Assyria and Mesopotamia","(the assyrian christian church, has_its_own, distinct liturgy)
+(the assyrian christian church, has_its_own, distinct theology)
+(the assyrian christian church, rooted_in, early christian traditions)
+(the assyrian christian church, rooted_in, assyria)
+(the assyrian christian church, rooted_in, mesopotamia)",5,5
+277,Hannibal is a cannibalistic serial killer who is known for his ability to blend into society and his use of sophisticated psychological tactics.,"(hannibal, ability, blend into society)
+(hannibal, use, sophisticated psychological tactics)",3,5
+924,"Egypt is a member of the United Nations, the Arab League, the African Union, and the World Trade Organization.","(egypt, member_of, the united nations)
+(egypt, member_of, the arab league)
+(egypt, member_of, the african union)
+(egypt, member_of, the world trade organization)",5,5
+601,Samaria was a significant city during the time of the Israelites and later the Kingdom of Israel and the United Monarchy.,"(samaria, significant_city_during, the time of the israelites)
+(samaria, part_of, the kingdom of israel)
+(samaria, part_of, the united monarchy)",4,4
+439,"Syriac is also studied for its linguistic and historical value, as it provides insights into the development of the Semitic languages and the history of the Middle East.","(syriac, studied_for, linguistic and historical value)
+(syriac, provides_insights_into, development of the semitic languages)
+(syriac, provides_insights_into, history of the middle east)",5,5
+837,"Jonah is often used in religious contexts to discuss themes of faith, repentance, and the power of God to intervene in human affairs.","(jonah, used_in, religious contexts)
+(jonah, discuss, themes of faith)
+(jonah, discuss, themes of repentance)
+(jonah, discuss, the power of god to intervene in human affairs)",5,5
+570,"the Book of Ezra is traditionally dated to the 5th century BCE, though some scholars place it slightly earlier or later, based on textual and historical analysis.","(the book of ezra, dated, 5th century BCE)
+(the book of ezra, dated, BCE)
+(the book of ezra, dated, slightly earlier or later)
+(the book of ezra, dated, based on textual and historical analysis)",5,5
+879,"the Temple of Marduk housed the Ishtar Gate, a famous mural-covered entrance featuring scenes of the goddess Ishtar, and the Apadana, a grand throne room","(the temple of marduk, housed, the ishtar gate)
+(the temple of marduk, contains, the apadana)",3,4
+261,"Ephesus was an important trade hub, with a bustling port that facilitated the exchange of goods from the East and the Mediterranean.","(ephesus, located_in, mediterranean)
+(ephesus, is_a, trade_hub)
+(ephesus, facilitates, exchange_of_goods)
+(exchange_of_goods, from, east)
+(exchange_of_goods, from, mediterranean)",5,4
+578,"Kirkuk has experienced significant demographic changes due to migration and conflict, with Kurdish populations becoming the majority.","(kirkuk, experience, significant demographic changes)
+(kirkuk, due_to, migration)
+(kirkuk, due_to, conflict)
+(kurdish, become, majority)",4,2
+23,"Antioch was a significant city in the Roman Empire, located in modern-day Turkey.","(antioch, located_in, modern-day turkey)
+(antioch, part_of, the roman empire)",4,5
+30,"Afroasiatic languages are part of the larger Afro-European language family, which also includes European languages, though Afroasiatic is traditionally considered a monophyletic group.","(afroasiatic languages, part_of, afro-european language family)
+(afroasiatic, considered, monophyletic group)
+(afro-european language family, includes, european languages)",5,5
+617,"Nile floods play a significant role in the agricultural cycle of Egypt, as the inundation of the river's waters helps to replenish the soil with nutrients.","(nile floods, affects, agricultural cycle of egypt)
+(nile, inundation, soil)
+(nile, replenish, soil)",3,3
+10,Kingdom of Israel was established in the 10th century BCE during the United Monarchy under the reign of Saul and David.,"(israel, established_in, 10th century BCE)
+(israel, part_of, united monarchy)
+(united monarchy, reign, saul)
+(united monarchy, reign, david)",5,5
+221,"the Nile Valley is a region of significant religious importance, with significant religious sites such as the Pyramids of Giza and the Temple of Karnak located in the area","(the nile valley, located_in, the area)
+(the pyramids of giza, located_in, the area)
+(the temple of karnak, located_in, the area)
+(the nile valley, has_religious_significance, true)",3,2
+820,"the Book of Esdras 3, which recounts the visions of the prophet Daniel, who is identified as Ezra in some early Christian traditions","(the book of esdras 3, recounts, the visions of the prophet daniel)
+(the prophet daniel, identified_as, ezra)
+(the book of esdras 3, part_of, early christian traditions)",5,5
+296,"The Epic of Gilgamesh explores themes of friendship, mortality, and the quest for meaning.","(the epic of gilgamesh, explores, themes of friendship)
+(the epic of gilgamesh, explores, themes of the quest for meaning)",4,5
+54,"the Southern Kingdom refers to the southern part of Israel, specifically the territory corresponding to the ancient regions of Judah and Benjamin, which were eventually conquered by the Babylonian king Nebuchadnezzar in the 6th century BCE.","(the southern kingdom, refers_to, the southern part of israel)
+(the southern kingdom, corresponds_to, the ancient regions of judah and benjamin)
+(nebuchadnezzar, conquered, the southern kingdom)
+(nebuchadnezzar, conquered, the southern kingdom in the 6th century BCE)",5,5
+542,"the Jerusalem Temple was surrounded by the Western Wall, the remaining part of the Second Temple's retaining walls, which is one of the most significant religious sites in Judaism","(the jerusalem temple, surrounded_by, the western wall)
+(the western wall, part_of, the second temple's retaining walls)
+(the western wall, significance_in, judaism)",3,3
+209,the Tower of Babel story is part of a larger narrative in Genesis that includes the story of the Great Flood and the dispersion of humanity across the earth,"(the tower of babel story, part_of, genesis)
+(the tower of babel story, related_to, the story of the great flood)
+(the tower of babel story, related_to, the dispersion of humanity across the earth)",5,5
+604,"Sumer was one of the earliest urban societies, with evidence of organized cities and complex social structures.","(sumer, be, one of the earliest urban societies)
+(sumer, have, evidence of organized cities)
+(sumer, have, evidence of complex social structures)",5,5
+692,"the Judean Desert is a vast, arid region in the southern High Desert of Israel","(the judean desert, located_in, israel)
+(the judean desert, part_of, the high desert)",3,5
+662,"Sphinx is a mythical creature with the body of a lion and the body and head of a human, often depicted with a human face and a lion's tail.","(sphinx, has_body_part, lion)
+(sphinx, has_body_part, human)
+(sphinx, depicted_with, human face)
+(sphinx, depicted_with, lion\'s tail)",4,4
+866,"Gilgamesh is one of the earliest stories in the Akkadian language, dating back to the late 3rd millennium BCE.","(gilgamesh, is_one_of, stories)
+(stories, in_language, akkadian)
+(stories, date, late 3rd millennium BCE)",3,3
+70,"Parthian is a fictional character from the indie game ""Undertale"" created by Toby Fox.","(parthian, fictional_character_in, undertale)
+(undertale, created_by, toby fox)",4,5
+543,"Sargon is often considered one of the earliest known rulers to use writing, with inscriptions that have been dated to around 2334 BCE.","(sargon, considered, one of the earliest known rulers)
+(sargon, use_writing, true)
+(inscriptions, dated, 2334 BCE)",4,5
+107,"Sumerians developed a complex legal and administrative system, including laws and codes, such as the Eanna Code.","(sumerians, developed, legal and administrative system)
+(sumerians, developed, laws)
+(sumerians, developed, codes)
+(sumerians, developed, eanna code)",5,5
+493,the Book of Nehemiah provides insight into the resilience and faith of the Jewish people during a time of great adversity,"(the book of nehemiah, provides_insight_into, the resilience of the jewish people)
+(the book of nehemiah, provides_insight_into, the faith of the jewish people)",4,5
+590,"Babylonians were known for their advanced architecture, such as the famous Hanging Gardens of Babylon, and their significant contributions to mathematics, astronomy, and literature.","(babylonians, known_for, advanced architecture)
+(babylonians, known_for, hanging gardens of babylon)
+(babylonians, contributions, mathematics)
+(babylonians, contributions, astronomy)
+(babylonians, contributions, literature)",4,4
+741,"the ""Tower of Babel story "" is a narrative that underscores the importance of language and communication in human society","(the ""tower of babel story, underscores, the importance of language in human society)",5,5
+292,"the Pergamon Altar is part of the Pergamon Museum, which is one of the most significant archaeological museums in the world","(the pergamon altar, part_of, the pergamon museum)",3,5
+289,"the Book of Esdras is part of the apocryphal works of the Old Testament, meaning it is not considered canonical in the Jewish Torah or the Christian Old Testament, but is included in some Christian Bibles","(the book of esdras, part_of, the old testament)
+(the book of esdras, considered, not canonical)
+(the book of esdras, included_in, some christian bibles)
+(the jewish torah, considered, canonical)
+(the christian old testament, considered, canonical)",3,3
+652,King Nebuchadnezzar I was the king of the Babylonian Empire from around 605 to 562 BCE.,"(king nebuchadnezzar i, king_of, the babylonian empire)
+(king nebuchadnezzar i, reign, around 605 to 562 BCE)",5,5
+39,"the Jewish Revolt had profound effects on Jewish society, leading to the destruction of the Second Temple in Jerusalem and a period of diaspora, as many Jewish people were forced to flee the region.","(the jewish revolt, led_to, the destruction of the second temple)
+(the second temple, located_in, jerusalem)
+(the jewish revolt, had_effects_on, jewish society)
+(jewish people, forced_to_flee, the region)
+(jewish people, period_of, diaspora)
+(the second temple, destroyed_during, the jewish revolt)",5,5
+589,the Southern Kingdom is also significant in the broader context of the Israelite and later the Judean kingdoms' struggles against foreign domination and internal divisions.,"(the southern kingdom, part_of, the israelite kingdoms)
+(the southern kingdom, part_of, the judean kingdoms)
+(the southern kingdom, struggles_against, foreign domination)
+(the southern kingdom, struggles_against, internal divisions)",5,5
+307,the Book of Revelation in the New Testament of the Christian Bible is known for its apocalyptic language and vivid imagery,"(the new testament, part_of, the christian bible)",3,5
+679,"the Book of Esther is written in a poetic and prophetic style, with a focus on divine intervention and the power of faith","(the book of esther, written_in_style, poetic and prophetic)
+(the book of esther, focus, divine intervention and the power of faith)",5,5
+66,"Phoenician influence on the wider Mediterranean world was significant, as they facilitated the spread of their culture, language, and trade goods.","(phoenician, influence, mediterranean)
+(phoenician, facilitate, spread of their culture)
+(phoenician, facilitate, spread of their language)
+(phoenician, facilitate, spread of their trade goods)",5,4
+275,"the Old City is a hub for religious pilgrimages, with Jews visiting the Western Wall, Muslims visiting the Al-Aqsa Mosque, and Christians visiting the Church of the Holy Sepulchre.","(the old city, is_a_hub_for, religious pilgrimages)
+(jews, visiting, the western wall)
+(muslims, visiting, the al-aqsa mosque)
+(christians, visiting, the church of the holy sepulchre)",5,5
+67,the Book of Jeremiah is often cited in the Bible as an example of God's faithfulness and love for His people,"(the book of jeremiah, cited_in, the bible)
+(the book of jeremiah, topic, god\'s faithfulness)
+(the book of jeremiah, topic, god\'s love for his people)",5,5
+318,"Nubian music is known for its rich storytelling, social commentary, and celebration of African heritage.","(nubian music, known_for, rich storytelling)
+(nubian music, known_for, social commentary)
+(nubian music, known_for, celebration of african heritage)",5,5
+548,"the Holy Land is a region of ongoing religious and political tensions, with competing claims over land and religious sites","(the holy land, subject_of_tensions, ongoing religious and political tensions)
+(the holy land, location_of, competing claims)
+(the holy land, location_of, land)
+(the holy land, location_of, religious sites)",5,4
+998,"the Book of Esdras 3 is written in a prophetic and apocalyptic style, reflecting the religious and political climate of the Second Temple period","(the book of esdras 3, written_in_style, prophetic and apocalyptic)
+(the book of esdras 3, reflects, religious and political climate)",3,4
+714,"the Book of Chronicles includes detailed genealogies, historical accounts, and accounts of significant battles and events.","(the book of chronicles, includes, detailed genealogies)
+(the book of chronicles, includes, historical accounts)
+(the book of chronicles, includes, accounts of significant battles)
+(the book of chronicles, includes, accounts of significant events)",5,5
+753,"Arabs are an ethnic group native to the Arab world, which spans across the Levant, North Africa, the Arabian Peninsula, and parts of the Near East and Central Asia.","(arabs, native_to, arab world)
+(arab world, includes, levant)
+(arab world, includes, north africa)
+(arab world, includes, arabian peninsula)
+(arab world, includes, near east)
+(arab world, includes, central asia)",5,5
+327,Tunnels of the Wall is a 1997 novel by British author Caroline Cooney.,"(tunnels of the wall, written_by, caroline cooney)
+(tunnels of the wall, publication_year, 1997)
+(caroline cooney, nationality, british)",5,5
+382,"the Book of Nehemiah emphasizes themes of faith, perseverance, and the restoration of God's people","(the book of nehemiah, emphasizes, themes of faith)
+(the book of nehemiah, emphasizes, perseverance)
+(the book of nehemiah, emphasizes, the restoration of god\'s people)",5,5
+451,"Judean religious practices and beliefs evolved over time, culminating in the establishment of the First Temple in Jerusalem under King Solomon and the development of the Judean Torah (Old Testament) and later the Talmud.","(the first temple, established_by, king solomon)
+(judean torah, synonym, old testament)
+(judean torah, develop_into, the talmud)",2,4
+522,"Medes were eventually absorbed into the Achaemenid Empire, which eventually fell to the Macedonian Empire under Alexander the Great.","(medes, absorbed_into, the achaemenid empire)
+(the achaemenid empire, fell_to, the macedonian empire)
+(the macedonian empire, under, alexander the great)",4,4
+218,Seven Trumpets is a book of the Book of Revelation in the New Testament of the Christian Bible.,"(seven trumpets, part_of, the book of revelation)",4,5
+787,"Zoroaster is also known for his teachings on environmental stewardship, as he warned against environmental destruction and the worship of false gods.","(zoroaster, known_for, teachings on environmental stewardship)
+(zoroaster, warned_against, environmental destruction)
+(zoroaster, warned_against, worship of false gods)",5,5
+436,"Eastern Christian communities often have their own unique liturgical calendars and calendar systems, distinct from the Western Christian calendar.","(eastern christian communities, have, unique liturgical calendars)
+(eastern christian communities, have, calendar systems)
+(eastern christian communities, distinct, western christian calendar)",4,2
+764,"Luxor is also home to the Temple of Luxor, the Temple of Hatshepsut, the Temple of Isis, and the Valley of the Kings, where numerous tombs of pharaohs are buried.","(luxor, has_temples, the temple of luxor)
+(luxor, has_temples, the temple of hatshepsut)
+(luxor, has_temples, the temple of isis)
+(luxor, has_landmark, the valley of the kings)
+(the valley of the kings, has_tombs, tombs of pharaohs)",5,5
+88,"Ezekiel is one of the few prophets to mention specific figures from the royal family, such as King Jehoiachin and his mother, Queen Nehemiah.","(ezekiel, mention, king jehoiachin)
+(ezekiel, mention, queen nehemiah)",3,4
+63,"the Chaldean Catholic Church is involved in missionary work and has a presence in various countries around the world, particularly in the Middle East and among Assyrian communities globally","(the chaldean catholic church, has_presence, the middle east)
+(the chaldean catholic church, is_involved_in, missionary work)
+(the chaldean catholic church, has_presence, assyrian communities globally)",5,5
+826,"the Eastern Mediterranean is a region encompassing the waters and lands to the east of the Mediterranean Sea, including the Aegean, Ionian, and Cypriot seas","(eastern mediterranean, is_region_of, mediterranean sea)
+(eastern mediterranean, encompasses, aegean)
+(eastern mediterranean, encompasses, ionian)
+(eastern mediterranean, encompasses, cypriot)",5,5

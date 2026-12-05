@@ -1,0 +1,16 @@
+\begin{table}[htbp]
+\centering
+\small
+\begin{tabular}{lrrrrrrr}
+\toprule
+ & queries & with >=1 match & with parsed NLI & with concat-NLI row & rank-1 Entailment & empty ratio \% & NLI parsed \% (pairs) \\
+\midrule
+K-gram & 205951 & 24240 & 24240 & 205951 & 1579 & 88.230 & 100.000 \\
+TFIDF & 205951 & 24010 & 24010 & 205951 & 1560 & 88.340 & 100.000 \\
+Semantic & 205951 & 205758 & 205758 & 205951 & 32689 & 0.090 & 100.000 \\
+Semantic whole corpus & 205951 & 205951 & 205945 & 205949 & 31400 & 0.000 & 99.990 \\
+\bottomrule
+\end{tabular}
+\caption{Queries without any retrieved match, per retrieval method, and NLI parse rate (extends Table 4.17 by the whole corpus).}
+\label{tab:no_match_ratio_all}
+\end{table}

@@ -1,0 +1,15 @@
+\begin{table}[htbp]
+\centering
+\small
+\caption{NLI on concatenated sentences: depth vs. entailment per model size}\label{tab:concat_corr_depth_modelsize}
+\begin{tabular}{lrrrrrr}
+\toprule
+View & Model Size & N & Pearson r & Pearson p & Spearman rho & Spearman p \\
+\midrule
+Concat & 1 & 82950 & -0.038 & $<$0.001 & -0.054 & $<$0.001 \\
+Concat & 7 & 31340 & -0.054 & $<$0.001 & -0.065 & $<$0.001 \\
+Concat & 13 & 41375 & 0.018 & $<$0.001 & -0.016 & $<$0.001 \\
+Concat & 32 & 50510 & -0.129 & $<$0.001 & -0.134 & $<$0.001 \\
+\bottomrule
+\end{tabular}
+\end{table}

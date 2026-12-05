@@ -1,0 +1,5 @@
+,queries,with >=1 match,with parsed NLI,with concat-NLI row,rank-1 Entailment,empty ratio %,NLI parsed % (pairs)
+K-gram,205951,24240,24240,205951,1579,88.23,100.0
+TFIDF,205951,24010,24010,205951,1560,88.34,100.0
+Semantic,205951,205758,205758,205951,32689,0.09,100.0
+Semantic whole corpus,205951,205951,205945,205949,31400,0.0,99.99

@@ -1,0 +1,49 @@
+{
+  "dataset": "allenai/olmo-mix-1124",
+  "docs_matched": 1417336,
+  "docs_missing_text": 0,
+  "docs_per_task": 512,
+  "docs_seen": 6171220,
+  "docs_unmatched": 3583960,
+  "elapsed_seconds": 1563.479,
+  "input_root": "/mnt/quokka/ws/ws_13/komo978d-fact_tracing/olmo-mix-1124",
+  "input_selection": {
+    "input_manifests": [],
+    "input_shards": [],
+    "mode": "discover",
+    "subsets": [
+      "wiki"
+    ]
+  },
+  "input_units_total": 2,
+  "multiprocessing_start_method": "spawn",
+  "parallelism_mode": "batch",
+  "pending_tasks_per_worker": 4,
+  "postings_kept": 1034220799,
+  "progress_interval_seconds": 60.0,
+  "rows_per_file": 5000,
+  "sentences_kept": 60649522,
+  "shards_complete": 2,
+  "shards_total": 2,
+  "target_topic_selection": {
+    "available_topics": 24,
+    "max_target_topics": 8,
+    "selected_topics": 8
+  },
+  "target_topics": [
+    "art_and_design",
+    "entertainment",
+    "finance_and_business",
+    "games",
+    "history_and_geography",
+    "literature",
+    "religion",
+    "travel_and_tourism"
+  ],
+  "topic_collection": "/mnt/quokka/ws/ws_13/komo978d-fact_tracing/Olmo2IR/02_vocabulary/outputs/facts_topic_collection/topic_collection_k2.json",
+  "topic_rejected": 1169924,
+  "topic_retained": 5001296,
+  "vocabulary": "/mnt/quokka/ws/ws_13/komo978d-fact_tracing/Olmo2IR/02_vocabulary/outputs/query_entities_frequency_filtered.jsonl",
+  "vocabulary_terms": 327,
+  "workers": 6
+}

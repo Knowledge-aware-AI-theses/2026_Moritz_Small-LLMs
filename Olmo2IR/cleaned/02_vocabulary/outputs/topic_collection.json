@@ -1,0 +1,124 @@
+{
+  "created_at": "2026-07-17T09:24:37Z",
+  "elapsed_seconds": 16.33,
+  "input_files": [
+    "02_vocabulary/inputData/triplesBabylonExpRel13B.jsonl",
+    "02_vocabulary/inputData/triplesBabylonExpRel1B.jsonl",
+    "02_vocabulary/inputData/triplesBabylonExpRel32B.jsonl",
+    "02_vocabulary/inputData/triplesBabylonExpRel7B.jsonl",
+    "02_vocabulary/inputData/triplesBabylonLooseRel13B.jsonl",
+    "02_vocabulary/inputData/triplesBabylonLooseRel1B.jsonl",
+    "02_vocabulary/inputData/triplesBabylonLooseRel32B.jsonl",
+    "02_vocabulary/inputData/triplesBabylonLooseRel7B.jsonl",
+    "02_vocabulary/inputData/triplesDAX13B.jsonl",
+    "02_vocabulary/inputData/triplesDAX1B.jsonl",
+    "02_vocabulary/inputData/triplesDAX32B.jsonl",
+    "02_vocabulary/inputData/triplesDAX7B.jsonl",
+    "02_vocabulary/inputData/triplesFromSents1BCleanFormat.jsonl",
+    "02_vocabulary/inputData/triplesTBBT13B.jsonl",
+    "02_vocabulary/inputData/triplesTBBT1B.jsonl",
+    "02_vocabulary/inputData/triplesTBBT32B.jsonl",
+    "02_vocabulary/inputData/triplesTBBT7B.jsonl"
+  ],
+  "min_score": 0.0,
+  "sentence_count": 246878,
+  "top_k": 1,
+  "topics": [
+    {
+      "count": 67658,
+      "topic": "history_and_geography"
+    },
+    {
+      "count": 46246,
+      "topic": "religion"
+    },
+    {
+      "count": 39761,
+      "topic": "adult_content"
+    },
+    {
+      "count": 26014,
+      "topic": "entertainment"
+    },
+    {
+      "count": 13944,
+      "topic": "literature"
+    },
+    {
+      "count": 9086,
+      "topic": "art_and_design"
+    },
+    {
+      "count": 6442,
+      "topic": "finance_and_business"
+    },
+    {
+      "count": 6384,
+      "topic": "politics"
+    },
+    {
+      "count": 4275,
+      "topic": "science_math_and_technology"
+    },
+    {
+      "count": 3304,
+      "topic": "education_and_jobs"
+    },
+    {
+      "count": 2933,
+      "topic": "industrial"
+    },
+    {
+      "count": 2793,
+      "topic": "travel_and_tourism"
+    },
+    {
+      "count": 2302,
+      "topic": "software"
+    },
+    {
+      "count": 2100,
+      "topic": "social_life"
+    },
+    {
+      "count": 2089,
+      "topic": "games"
+    },
+    {
+      "count": 2074,
+      "topic": "fashion_and_beauty"
+    },
+    {
+      "count": 1938,
+      "topic": "crime_and_law"
+    },
+    {
+      "count": 1492,
+      "topic": "health"
+    },
+    {
+      "count": 1327,
+      "topic": "home_and_hobbies"
+    },
+    {
+      "count": 1276,
+      "topic": "transportation"
+    },
+    {
+      "count": 1173,
+      "topic": "food_and_dining"
+    },
+    {
+      "count": 1038,
+      "topic": "sports_and_fitness"
+    },
+    {
+      "count": 802,
+      "topic": "electronics_and_hardare"
+    },
+    {
+      "count": 427,
+      "topic": "software_development"
+    }
+  ]
+}

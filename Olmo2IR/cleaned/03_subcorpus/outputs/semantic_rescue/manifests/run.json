@@ -1,0 +1,30 @@
+{
+  "batch_size": 128,
+  "codebook": "/mnt/quokka/ws/ws_13/komo978d-fact_tracing/Olmo2IR/02_vocabulary/outputs/codebook/codebook_vectors.npz",
+  "devices": [
+    "cuda:0",
+    "cuda:1",
+    "cuda:2",
+    "cuda:3"
+  ],
+  "docs_rejected": 3196392,
+  "docs_rescued": 387568,
+  "docs_seen": 3583960,
+  "elapsed_seconds": 1767.605,
+  "input_document_filter": "lexical_output/unmatched_documents/*.parquet with retention_path=topic_unmatched",
+  "input_files": 7452,
+  "input_files_complete": 7452,
+  "lexical_output": "/mnt/quokka/ws/ws_13/komo978d-fact_tracing/Olmo2IR/03_subcorpus/outputs/topic_syntactic_filter",
+  "model_preflight": {
+    "model": "BAAI/bge-small-en-v1.5",
+    "path": "/mnt/quokka/ws/ws_13/komo978d-fact_tracing/_hf_home/hub/models--BAAI--bge-small-en-v1.5/snapshots/5c38ec7c405ec4b44b94cc5a9bb96e735b38267a",
+    "source": "huggingface_hub"
+  },
+  "multiprocessing_start_method": "spawn",
+  "postings_kept": 136758300,
+  "rows_per_file": 50000,
+  "sentences_kept": 8394571,
+  "threshold": 0.7,
+  "vector_model": "BAAI/bge-small-en-v1.5",
+  "workers": 4
+}

@@ -1,0 +1,20 @@
+\begin{table}[htbp]
+\centering
+\small
+\begin{tabular}{llrrrrr}
+\toprule
+Retrieval & model & FILTERED\_TOO\_LONG & UNPARSED & parsed & pairs & unparsed \% \\
+\midrule
+K-gram & Gemma 4 & 0 & 115 & 32502 & 32617 & 0.350 \\
+K-gram & Qwen3-32B & 0 & 0 & 32617 & 32617 & 0.000 \\
+Semantic & Gemma 4 & 0 & 3591 & 608302 & 611893 & 0.590 \\
+Semantic & Qwen3-32B & 0 & 1 & 611892 & 611893 & 0.000 \\
+Semantic whole corpus & Gemma 4 & 25 & 11191 & 606637 & 617853 & 1.820 \\
+Semantic whole corpus & Qwen3-32B & 24 & 8 & 617821 & 617853 & 0.010 \\
+TFIDF & Gemma 4 & 0 & 99 & 32194 & 32293 & 0.310 \\
+TFIDF & Qwen3-32B & 0 & 0 & 32293 & 32293 & 0.000 \\
+\bottomrule
+\end{tabular}
+\caption{Number and share of NLI outputs that could not be parsed (or were filtered), per model and retrieval method.}
+\label{tab:nli_parse_failures}
+\end{table}

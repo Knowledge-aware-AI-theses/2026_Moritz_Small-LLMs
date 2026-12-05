@@ -1,0 +1,69 @@
+\begin{table}[htbp]
+\centering\scriptsize
+\begin{tabular}{p{1.6cm}p{3.2cm}p{3.6cm}rp{1.6cm}p{2cm}p{2.2cm}}
+\toprule
+Retrieval & Query & Best match & cos & Qwen & Category & Note \\
+\midrule
+Semantic & The Second Temple was rebuilt by the Jewish Hasmonean dynasty after the Roman siege of Jerusalem in 70 AD.
+2. & However, this Ishmael lived after the Siege of Jerusalem (70 AD) and the destruction of the Second Temple in 70 AD. & 0.856 & Contradiction & Partial evidence & Note: when concatenating all three matches, then we can conclude that the query must be true.  \\
+Semantic whole corpus & Seleucid Empire's governance: Ruled by the Seleucid dynasty, a Hellenistic kingdom. & The Seleucid Empire was a Hellenistic empire centered in the Near East in the region of the Asian part of the earlier Achaemenid Persian Empire. & 0.841 & Entailment & Correct entailment &  \\
+Semantic whole corpus & the British Library is located in London, England, and is a non-departmental public body sponsored by the Department for Digital, Culture, Media and Sport. & The Library is a non-departmental public body sponsored by the Department for Culture, Media and Sport. & 0.896 & Contradiction & Partial evidence & The match appeared twice, but the entailment scores differ.  \\
+Semantic & The exiles were taken to regions such as Mesopotamia (modern-day Iraq), the Levant (modern-day Syria and Jordan), and even as far as Egypt, to ensure the control and assimilation of the exiled populations. & Nomadic tribes of Arabs occasionally made their way into the region undergoing assimilation by the local population. & 0.806 & Neutral & Query ambiguity / complexity &  \\
+Semantic & The Giza plateau, located in the southwestern corner of Egypt, is renowned for its ancient monuments, most notably the Great Pyramid of Giza, the Sphinx, and the Great Sphinx. & Giza's most famous landform and archaeological site, the Giza Plateau, holds some major monuments of Egyptian history, and is home to the Great Sphinx. & 0.904 & Neutral & Query ambiguity / complexity & Here the Sphinx and the Great Sphinx are sort of mean.  \\
+Semantic whole corpus & Antigonus was the father of Antigonus II Gonatas, who became King of Macedon. & Antigonus II
+
+Antigonus II (Antigonus Gonatas)ăntigˈənəs gōnāˈtəs, c.320–239 B.C., king of Macedon, son of Demetrius I. He took the title king on his father's death (283) but made good his claim only by defeating the Gauls in Thrace and by taking Macedon in 276. & 0.881 & Contradiction & Correct contradiction &  \\
+Semantic & Denis Villeneuve is known for his distinctive visual style and complex storytelling. & However it is his work with Denis Villeneuve for which he is best known. & 0.867 & Neutral & Partial evidence &  \\
+Semantic whole corpus & Adam Bhala Lough directed the feature film "Bomb the System," which premiered at the 2002 Sundance Film Festival. & Bomb the System poster
+
+Bomb the System
+
+Bomb the System is a drama film written and directed by Adam Bhala Lough, which was released to film festivals in 2002 (see 2002 in film) and American theatres in 2005. & 0.856 & Neutral & Query ambiguity / complexity & The Sundance Festival is missing \\
+Semantic & Leonard Hofstadter is a theoretical physicist who works at Caltech. & Leonard Hofstadter. & 0.895 & Neutral & Ranking failure & If the ranking would have been correct this would have been a clear contradiction.  \\
+Semantic & the Book of Daniel, chapter 3 tells of the king witnessing the three Hebrews being bound and thrown into the furnace. & and depicts the scene of the fiery furnace in the book of Daniel. & 0.795 & Entailment & Partial evidence & Here the issue is that reranking and potentially concatenation is needed.  \\
+Semantic whole corpus & Stephen King's (born October 21, 1947) is an American author, best known for his horror and suspense novels. & Stephen King
+
+Stephen Edwin King (born September 21, 1947) is an American author best known for his enormously popular horror novels. & 0.915 & Contradiction & Correct contradiction &  \\
+Semantic & The Second Temple was destroyed by the Seleucid Empire in 70 CE during the Maccabean Revolt, which was a series of Jewish uprisings against foreign rule. & One Jewish revolt against the Romans led to the destruction of the Second Temple in 70 CE, and the second Bar Kokhba revolt in 132–135 led to a large departure of the Jewish population of Judea. & 0.847 & Contradiction & Correct contradiction & Interestingly parts of the "sentence" are correct.  \\
+Semantic whole corpus & Ezra is known for his reforms, including the separation of Jews from foreign wives and the recommitment to the Law of Moses. & Ezra Reforms the Strange Marriages. & 0.788 & Entailment & Ranking failure &  \\
+Semantic & Orthodox Churches are organized into autocephalous (self-governing) churches, each led by a patriarch or other senior bishop. & The Eastern Orthodox communion is organised into several regional churches, which are either autocephalous ("self-headed") or lower-ranking autonomous (the Greek term for "self-governing") church bodies unified in theology and worship. & 0.866 & Neutral & Ranking failure &  \\
+Semantic & Sony/ATV Music Publishing has faced criticism for its aggressive pursuit of copyright infringement cases. & Criticism of Sony. & 0.816 & Neutral & Ranking failure & This is a good example of matches have a possibly worse qualit on the whole corpus.  \\
+Semantic & This is written in a cuneiform script and is in the language of the Achaemenid Empire.
+   - **Elamite:** & The inscription is in Greek:\&lt;br\&gt;
+Similar language is used in the inscription of one Pectorius, which was found near Autun, France and kept in the museum there. & 0.846 & Contradiction & NLI error & Since the query itself doesn't really contain a query entity (due to using raw sentences), you cannot really come to a fair conclusion other than saying "neutral". Also putting the query entity to the query would not help, since the topic might shift during the generation process.  \\
+Semantic & These facts provide a basic overview of the topic of "Jonah" in the context of biblical studies and religious teachings. & The outline of the book of Jonah:
+Summary. & 0.791 & Entailment & Query ambiguity / complexity &  \\
+Semantic & the Book of Daniel, chapter 3 tells of a message of faith in the face of persecution through the divine manifestation of delivering these three men ( Shadrach, Meshach, and Abednego) despite their refusal to worship King Nebuchadnezzar's golden idol. & It parallels and complements chapter 3, the story of Shadrach, Meshach, and Abednego: each begins with the jealousy of non-Jews towards successful Jews and an imperial edict requiring them to compromise their religion, and concludes with divine deliverance and a king who confesses the greatness of the God of the Jews and issues an edict of royal protection. & 0.770 & Entailment & Correct entailment & Sometimes multi-fact-queries succeed.  \\
+Semantic & Warner Bros. Entertainment owns and operates film production studios in Burbank, California; Leavesden, UK; and Toongabbie, Australia. & Studios, Burbank is a major filmmaking facility owned and run by Warner Bros. & 0.890 & Neutral & Partial evidence &  \\
+Semantic whole corpus & These facts provide a glimpse into the rich history and significance of the Old City of Jerusalem. & Despite the small size of the Old City of Jerusalem, the amount of important religious sites in the Old City of Jerusalem is incredible. & 0.796 & Entailment & Query ambiguity / complexity & Classical 1BT Sentence \\
+Semantic & **Context**: This passage is part of the Olivet Discourse, also known as the Olivet Prophecy, which is found in Matthew 24 and 25. & Context in Christendom. & 0.871 & Neutral & Ranking failure & The second match would have been perfect.  \\
+Semantic & Empire Windrush departed from the Caribbean on June 24, 1948, and arrived at Tilbury Docks, Essex, on June 22, 1948. & HMT Empire Windrush
+
+The Empire Windrush arrived at Tilbury on 22 June 1948, carrying 493 passengers from Jamaica wishing to start a new life in the United Kingdom. & 0.880 & Contradiction & Correct contradiction & The query doesnt even make sense in itself.  \\
+Semantic whole corpus & Cambyses II was the son of Cyrus the Great and king of Persia from 530 to 522 BCE. & Cambyses II, son of Cyrus the Great (r.529-522 BC)
+
+Cambyses II (r.529-522 BC) was the second Achaemenid Emperor of Persia, succeeding his father and founder of the Empire, Cyrus II the Great. & 0.913 & Contradiction & Entity / numeric mismatch & The time interval in the query is off by one year.  \\
+Semantic whole corpus & akkad fell to the gutians around 2200 bc, leading to a period of decline known as the dark ages of mesopotamia. & The Empire of Akkad collapsed in 2154 BCE, within 180 years of its founding, ushering in a Dark Age period of regional decline that lasted until the rise of the Third Dynasty of Ur in 2112 BC. & 0.868 & Contradiction & NLI error & Mesopotamia is not mentioned explicitely (only implicitely). However, the NLI model completely ignores that the query states "around" and not an exact date.  \\
+Semantic whole corpus & The Punic Wars were a series of three conflicts between the Roman Republic and Carthage, the city-state of Phoenician origin, which took place from 264 to 146 BCE. & The Punic Wars were a series of three wars between 264 and 146 BC fought by the states of Rome and Carthage. & 0.928 & Entailment & NLI error & Intresting: the difficult part, that is: the number are correct. However, since the query is complex other facts are missing.  \\
+Semantic & William Shatner has been awarded several awards, including a Golden Globe for his role in "T.J. Hooker." & Hooker" co-star William Shatner. & 0.858 & Neutral & Partial evidence &  \\
+Semantic whole corpus & Achaemenids established the largest empire in ancient history, stretching from the Indus Valley to Thrace and Macedon. & Achaemenids warriors
+
+Encompassing approximately 7.5 million square kilometers, the Achaemenid Empire was territorially the largest empire of antiquity. & 0.846 & Neutral & Partial evidence &  \\
+Semantic whole corpus & The book is known for its detailed accounts of the visions Daniel had during his three visions, which are central to the book's narrative. & Daniel appears as an interpreter of dreams and visions in these early court tales. & 0.766 & Neutral & Partial evidence &  \\
+Semantic whole corpus & These facts provide a basic overview of Nabopolassar's life and reign, highlighting his pivotal role in the history of ancient Mesopotamia. & Religion Wiki
+
+
+34,378pages on
+this wiki
+Add New Page
+Talk0 Share
+
+Nabopolassar (Akkadian:Nabû-apal-usur) (c.658 - 605 BC) was the first king of the Neo-Babylonian Empire.[1] He ruled over Babylon for 20 years (625 - 605 BC). & 0.726 & Entailment & Partial evidence & A straight-up transitive fact, which was output by the model.  \\
+Semantic whole corpus & Artabanos IV was the last king of the Parthian Empire, ruling from 208 to 224 AD. & Artabanus IV
+
+Artabanus IV of Parthia ruled the Parthian Empire (c. 216 – 224). & 0.874 & Contradiction & Correct contradiction & Interesting to see actually an example of data where several sources say something different.  \\
+\bottomrule
+\end{tabular}
+\caption{Representative annotated cases.}
+\label{tab:annotated_examples}
+\end{table}

@@ -1,0 +1,5 @@
+corpus,group,neutral_share,ci_low,ci_high,n
+Wiki pilot,tripleCount = 1,0.712,0.704,0.719,12846
+Wiki pilot,tripleCount > 1,0.782,0.78,0.785,126677
+Whole corpus,tripleCount = 1,0.703,0.695,0.711,12861
+Whole corpus,tripleCount > 1,0.788,0.785,0.79,126734

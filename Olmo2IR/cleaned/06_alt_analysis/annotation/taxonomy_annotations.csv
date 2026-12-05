@@ -1,0 +1,129 @@
+case_id,annotator,timestamp,primary_category,human_nli,flags,note,revealed_before_label
+79e9a6bcbac1,me,2026-10-07T15:01:49,partial_evidence,Neutral,multi_fact|paraphrase,,yes
+07f7d0a1fbfd,me,2026-10-07T15:03:09,retrieval_failure,Neutral,multi_fact,,no
+ddd7b2106ee8,me,2026-10-07T15:03:49,partial_evidence,Neutral,paraphrase|thesis_example,,yes
+49dbecbff36a,me,2026-10-07T15:04:22,partial_evidence,Neutral,multi_fact|thesis_example,,yes
+171a13446594,me,2026-10-07T15:05:57,partial_evidence,Neutral,multi_fact|thesis_example,"Note: when concatenating all three matches, then we can conclude that the query must be true. ",yes
+e49422554c1a,me,2026-10-07T15:09:30,entity_numeric,Contradiction,multi_fact|numeric|thesis_example,The time interval in the query is off by one year. ,no
+028c106b20d5,me,2026-10-07T15:09:35,partial_evidence,Neutral,multi_fact|entity_ambiguity|paraphrase,"The query is very general. Also the entity it is aobut is missing, since this is a ""raw sentence"" crawl query. ",no
+5a8b2eeeedf6,me,2026-10-07T15:10:16,partial_evidence,Neutral,multi_fact|junk|paraphrase,,yes
+a22a59fb8ea2,me,2026-10-07T15:10:51,partial_evidence,Neutral,multi_fact|entity_ambiguity|paraphrase,,yes
+4cb79ca374fa,me,2026-10-07T15:11:30,ranking_failure,Neutral,multi_fact|entity_ambiguity|paraphrase,,yes
+55c06f71d57d,me,2026-10-07T15:12:10,retrieval_failure,Neutral,multi_fact|entity_ambiguity|junk|paraphrase,,yes
+a10bfc858123,me,2026-10-07T15:12:53,partial_evidence,Neutral,multi_fact|entity_ambiguity|junk|paraphrase,,yes
+e03e87a9b6d0,me,2026-10-07T15:20:07,partial_evidence,Neutral,multi_fact|entity_ambiguity|paraphrase|thesis_example,,yes
+ced37186fb04,me,2026-10-07T15:20:37,entity_numeric,Neutral,multi_fact|entity_ambiguity,,yes
+f94adaca4cfb,me,2026-10-07T15:21:16,ranking_failure,Neutral,multi_fact|entity_ambiguity|thesis_example,,no
+c31c6226023b,me,2026-10-07T15:22:07,partial_evidence,Neutral,multi_fact|paraphrase|thesis_example,,yes
+5ebf558f9bcb,me,2026-10-07T15:23:00,partial_evidence,Neutral,multi_fact|entity_ambiguity|paraphrase,Here a concatenation might actually reveal the correctness of the query. ,yes
+6ae4e3ba2a69,me,2026-10-07T15:23:38,entity_numeric,Neutral,entity_ambiguity|junk,,yes
+8805e3f3cb0a,me,2026-10-07T15:24:29,query_complexity,Neutral,multi_fact|entity_ambiguity|paraphrase|thesis_example,The Sundance Festival is missing,yes
+e67fa2630294,me,2026-10-07T15:25:23,entity_numeric,Neutral,entity_ambiguity,"The entity ""The Ladder"" is missing. ",yes
+c8eb56a51e28,me,2026-10-07T15:26:03,ranking_failure,Neutral,multi_fact|entity_ambiguity,,yes
+58c47ae244ad,me,2026-10-07T15:26:37,ranking_failure,Neutral,multi_fact|entity_ambiguity|paraphrase,,yes
+ab9554e3c0f9,me,2026-10-07T15:27:09,ranking_failure,Neutral,paraphrase,,yes
+ea8410daf50c,me,2026-10-07T15:28:01,partial_evidence,Neutral,multi_fact|entity_ambiguity|paraphrase,,yes
+d1ced67362ed,me,2026-10-07T15:28:33,entity_numeric,Neutral,multi_fact|entity_ambiguity,,yes
+9b83c9d26979,me,2026-10-07T15:30:33,partial_evidence,Neutral,multi_fact|numeric|entity_ambiguity|paraphrase,,yes
+a047e59ca620,me,2026-10-07T15:31:43,ranking_failure,Neutral,multi_fact|entity_ambiguity|thesis_example,The second match would have been perfect. ,yes
+4742d9ebd897,me,2026-10-07T15:33:36,ranking_failure,Neutral,multi_fact|numeric|paraphrase,,yes
+a94ee1dd9a4f,me,2026-10-07T15:34:03,query_complexity,Neutral,entity_ambiguity,,yes
+f8b4ef9398a1,me,2026-10-07T15:34:41,partial_evidence,Neutral,multi_fact|entity_ambiguity,,yes
+07502db4bbad,me,2026-10-07T15:35:06,query_complexity,Neutral,multi_fact|entity_ambiguity,,yes
+0318ae89bf43,me,2026-10-07T15:35:35,partial_evidence,Neutral,multi_fact|entity_ambiguity|thesis_example,,yes
+065029e1831a,me,2026-10-07T15:36:16,query_complexity,Neutral,multi_fact|thesis_example,,yes
+a53cedb07ec6,me,2026-10-07T15:36:49,retrieval_failure,Neutral,,,yes
+e20a48c35b49,me,2026-11-16T15:22:06,correct_contradiction,Contradiction,multi_fact|thesis_example,,no
+51c8706f866e,me,2026-10-07T15:38:18,partial_evidence,Neutral,multi_fact|paraphrase,A concatenation would have helped. ,yes
+09f117c84736,me,2026-10-07T15:44:21,ranking_failure,Neutral,multi_fact|thesis_example,If the ranking would have been correct this would have been a clear contradiction. ,yes
+0824032f2a2c,me,2026-10-07T15:44:37,correct_entailment,Entailment,,,yes
+4db8a83a5d36,me,2026-10-07T15:45:02,correct_entailment,Entailment,multi_fact,,yes
+a2e59587cba2,me,2026-10-07T15:45:56,partial_evidence,Neutral,multi_fact|thesis_example,Here the issue is that reranking and potentially concatenation is needed. ,yes
+85cb7551c643,me,2026-10-07T15:46:22,correct_entailment,Entailment,multi_fact|numeric,,yes
+4c36bfec9645,me,2026-10-07T15:47:00,correct_contradiction,Contradiction,multi_fact|entity_ambiguity|thesis_example,"Interestingly parts of the ""sentence"" are correct. ",yes
+24d0d03877c2,me,2026-10-07T16:09:51,partial_evidence,Neutral,multi_fact|junk|paraphrase,,yes
+4b112c9d8818,me,2026-10-07T16:10:24,query_complexity,Entailment,entity_ambiguity|thesis_example,,no
+1fa82d70a440,me,2026-10-07T16:10:59,partial_evidence,Neutral,multi_fact|entity_ambiguity,,yes
+98db02fedc8c,me,2026-10-07T16:11:32,query_complexity,Entailment,multi_fact|thesis_example,Classical 1BT Sentence,yes
+fb395adea1cf,me,2026-10-07T16:12:16,ranking_failure,Neutral,multi_fact|thesis_example,,yes
+f84137456ffb,me,2026-10-07T16:13:28,correct_entailment,Entailment,multi_fact|thesis_example,,yes
+0752efcc349f,me,2026-10-07T16:14:51,partial_evidence,Neutral,multi_fact,,yes
+fa22e6a3f631,me,2026-10-07T16:15:43,correct_entailment,Entailment,entity_ambiguity,,yes
+da515a0036bd,me,2026-10-07T16:16:01,ranking_failure,Neutral,,,yes
+d693fa7eeba9,me,2026-10-07T16:16:30,partial_evidence,Neutral,multi_fact|entity_ambiguity,,yes
+ad99d8ad1e2f,me,2026-10-07T16:16:53,correct_entailment,Entailment,,Trash Query,yes
+25d3ec363f4b,me,2026-10-07T16:17:49,partial_evidence,Neutral,multi_fact|entity_ambiguity,Also a ranking issue. ,yes
+00c227527a29,me,2026-10-07T16:18:21,retrieval_failure,Neutral,multi_fact|entity_ambiguity,,yes
+2593b0dbc9df,me,2026-10-07T16:18:49,ranking_failure,Neutral,multi_fact|entity_ambiguity|junk|paraphrase,,yes
+55df29c87cc4,me,2026-10-07T16:19:37,correct_entailment,Entailment,multi_fact|thesis_example,Sometimes multi-fact-queries succeed. ,yes
+9f71cff1e266,me,2026-10-07T16:20:01,retrieval_failure,Neutral,multi_fact|entity_ambiguity,,yes
+d153bcf3f7b9,me,2026-10-07T16:20:22,retrieval_failure,Neutral,multi_fact|entity_ambiguity,,yes
+30ec2053401e,me,2026-10-07T16:21:18,partial_evidence,Neutral,multi_fact|entity_ambiguity,,yes
+552d5824e9bb,me,2026-10-07T16:21:48,retrieval_failure,Neutral,multi_fact|entity_ambiguity|junk|paraphrase,,yes
+7c0ef1a15fe7,me,2026-10-07T16:22:31,partial_evidence,Neutral,multi_fact|numeric,,yes
+e7c92a278860,me,2026-10-07T16:23:08,correct_contradiction,Contradiction,numeric,,yes
+d7f1f978678a,me,2026-10-07T16:23:37,partial_evidence,Neutral,multi_fact|entity_ambiguity|paraphrase,,yes
+41ea62051ed8,me,2026-10-07T16:24:23,partial_evidence,Neutral,multi_fact|entity_ambiguity|paraphrase,The same sentence appeared in the result three times ???,yes
+5bcbb79058c5,me,2026-10-07T16:25:00,partial_evidence,Neutral,multi_fact|entity_ambiguity|paraphrase,,yes
+a940737c5d76,me,2026-10-07T16:25:22,ranking_failure,Neutral,junk|paraphrase,,yes
+f156cfeb26ee,me,2026-10-07T16:26:24,partial_evidence,Neutral,multi_fact|entity_ambiguity|paraphrase|thesis_example,"A straight-up transitive fact, which was output by the model. ",yes
+0c9324510190,me,2026-10-07T16:27:09,ranking_failure,Neutral,multi_fact|entity_ambiguity|junk|paraphrase,,yes
+75bb9626b88c,me,2026-10-07T16:27:39,retrieval_failure,Neutral,entity_ambiguity|junk,Trash query,no
+42fe11b637ce,me,2026-10-07T16:28:16,partial_evidence,Neutral,multi_fact|entity_ambiguity|paraphrase,,yes
+ba5d6ba88661,me,2026-10-07T16:28:54,retrieval_failure,Neutral,multi_fact|entity_ambiguity,,yes
+307f3211085f,me,2026-10-07T16:31:44,partial_evidence,Neutral,multi_fact|entity_ambiguity,Most likely true given the premisses. ,yes
+622aa0946dc2,me,2026-10-07T16:32:24,partial_evidence,Neutral,multi_fact|entity_ambiguity,,yes
+2dc9abce7395,me,2026-10-07T18:40:07,partial_evidence,Neutral,multi_fact|entity_ambiguity|junk|paraphrase,,yes
+3fa4e6a21824,me,2026-10-07T18:41:44,correct_contradiction,Contradiction,multi_fact|numeric|thesis_example,Interesting to see actually an example of data where several sources say something different. ,yes
+16fb103695b4,me,2026-10-07T18:44:17,partial_evidence,Neutral,multi_fact|entity_ambiguity|paraphrase,,yes
+007495bb2dd1,me,2026-10-07T18:56:45,partial_evidence,Neutral,multi_fact|paraphrase,,yes
+e4ca4b7d8c51,me,2026-10-07T18:59:18,partial_evidence,Neutral,multi_fact|entity_ambiguity,,yes
+301602e81cfa,me,2026-10-07T18:59:54,correct_entailment,Entailment,multi_fact|entity_ambiguity|paraphrase,,yes
+39f48d2806f2,me,2026-10-07T19:01:21,partial_evidence,Neutral,multi_fact|entity_ambiguity,,yes
+5aaa5df9ecb0,me,2026-10-07T19:03:38,partial_evidence,Neutral,multi_fact|entity_ambiguity|thesis_example,"The match appeared twice, but the entailment scores differ. ",yes
+83104e5653ad,me,2026-10-07T19:04:28,ranking_failure,Neutral,multi_fact,,yes
+136ae8767e79,me,2026-10-07T19:06:14,correct_entailment,Entailment,multi_fact|entity_ambiguity,,yes
+aede8e56019f,me,2026-10-07T19:06:48,correct_entailment,Entailment,,,yes
+d58d3fd0c02e,me,2026-10-07T19:07:35,ranking_failure,Neutral,multi_fact|entity_ambiguity|junk|paraphrase|thesis_example,This is a good example of matches have a possibly worse qualit on the whole corpus. ,yes
+0cc2a0c7d9d5,me,2026-10-07T19:09:03,ranking_failure,Neutral,multi_fact|entity_ambiguity,,yes
+b21ae14b3521,me,2026-10-07T19:10:42,partial_evidence,Neutral,multi_fact|numeric|paraphrase,,yes
+50ef3a1247e1,me,2026-10-07T19:11:32,partial_evidence,Neutral,multi_fact|entity_ambiguity|paraphrase,,yes
+2980505ebf61,me,2026-10-07T19:12:11,correct_entailment,Neutral,multi_fact|paraphrase,,yes
+ae7d9c32d8f2,me,2026-10-07T19:12:28,correct_entailment,Entailment,,Trash Query,yes
+96400e967d82,me,2026-10-07T19:15:21,correct_contradiction,Contradiction,multi_fact|numeric|entity_ambiguity|paraphrase|thesis_example,The query doesnt even make sense in itself. ,yes
+2c40356a5e68,me,2026-10-07T19:15:52,retrieval_failure,Neutral,multi_fact|entity_ambiguity,,yes
+31851eea0094,me,2026-10-07T19:16:19,retrieval_failure,Neutral,multi_fact|entity_ambiguity,,yes
+76178501c0dc,me,2026-10-07T19:16:54,retrieval_failure,Neutral,multi_fact|entity_ambiguity|paraphrase,,yes
+d45c51db1705,me,2026-10-07T19:17:44,nli_error,Neutral,multi_fact|entity_ambiguity,,yes
+0912446f96cc,me,2026-10-07T19:18:20,retrieval_failure,Neutral,multi_fact|entity_ambiguity|paraphrase,,yes
+7237ceaf6f47,me,2026-10-07T19:20:23,nli_error,Neutral,multi_fact|entity_ambiguity|thesis_example,"Since the query itself doesn't really contain a query entity (due to using raw sentences), you cannot really come to a fair conclusion other than saying ""neutral"". Also putting the query entity to the query would not help, since the topic might shift during the generation process. ",yes
+2d3312be8571,me,2026-10-07T19:20:48,partial_evidence,Neutral,multi_fact|numeric|entity_ambiguity,,yes
+e4787265cf9f,me,2026-10-07T19:21:20,nli_error,Entailment,entity_ambiguity|paraphrase,,yes
+1a6e5277bab1,me,2026-10-07T19:21:52,partial_evidence,Neutral,multi_fact|entity_ambiguity|paraphrase,,yes
+244d2cd9b777,me,2026-10-07T19:22:23,correct_contradiction,Contradiction,multi_fact|numeric|entity_ambiguity|paraphrase,,yes
+6ae84a24178f,me,2026-10-07T19:23:16,nli_error,Neutral,multi_fact|numeric|entity_ambiguity,,yes
+0d2bd2208a49,me,2026-10-07T19:24:11,query_complexity,Neutral,multi_fact|entity_ambiguity|thesis_example,Here the Sphinx and the Great Sphinx are sort of mean. ,yes
+a83c649c7d44,me,2026-10-07T19:26:03,correct_entailment,Entailment,multi_fact,,yes
+65132a20b781,me,2026-10-07T19:27:19,partial_evidence,Neutral,multi_fact,,yes
+cec9e185df0a,me,2026-10-07T19:32:42,correct_contradiction,Contradiction,multi_fact|numeric|thesis_example,,yes
+f0bc7ea594e9,me,2026-10-07T19:34:57,partial_evidence,Neutral,multi_fact|entity_ambiguity|paraphrase,,yes
+d10c0214d456,me,2026-10-07T19:38:13,partial_evidence,Neutral,multi_fact|entity_ambiguity|paraphrase,,yes
+ffd23f8acf30,me,2026-10-07T19:40:29,correct_entailment,Entailment,multi_fact,,yes
+798b019574c6,me,2026-10-07T19:43:43,nli_error,Neutral,multi_fact|numeric|thesis_example,"Intresting: the difficult part, that is: the number are correct. However, since the query is complex other facts are missing. ",yes
+02dfeb58cb14,me,2026-10-07T19:44:26,partial_evidence,Neutral,multi_fact|numeric|entity_ambiguity|paraphrase,,yes
+6d4aa3548c3d,me,2026-10-07T19:44:51,correct_entailment,Entailment,,Trash Query,yes
+6e27e2da3785,me,2026-10-07T19:45:31,nli_error,Neutral,multi_fact|entity_ambiguity|paraphrase,,yes
+05d9c72975e2,me,2026-10-07T19:47:36,partial_evidence,Neutral,,,yes
+d8392d4eb47e,me,2026-10-07T19:49:24,partial_evidence,Neutral,multi_fact,America is missing,yes
+de146236aae5,me,2026-10-07T19:50:21,retrieval_failure,Neutral,multi_fact,Three times the same trash match? Might have been an unlucky match of document chunks. ,yes
+f3e551a3cfbd,me,2026-10-07T19:54:52,nli_error,Neutral,multi_fact|thesis_example,"Mesopotamia is not mentioned explicitely (only implicitely). However, the NLI model completely ignores that the query states ""around"" and not an exact date. ",yes
+4ff977e2f31a,me,2026-10-07T19:55:33,partial_evidence,Neutral,numeric|paraphrase,,yes
+c8cfeaca19ec,me,2026-10-07T19:56:42,nli_error,Entailment,multi_fact|entity_ambiguity,,yes
+0ca39e27b3ae,me,2026-10-08T12:39:13,partial_evidence,Neutral,multi_fact|entity_ambiguity|paraphrase,Also a reranking error,yes
+f1b326c35101,me,2026-10-08T12:39:59,partial_evidence,Neutral,multi_fact|entity_ambiguity,,yes
+7d3f424e933c,me,2026-10-08T12:41:04,partial_evidence,Neutral,multi_fact|numeric|entity_ambiguity,,yes
+c1bb9a7f3806,me,2026-10-08T12:41:38,ranking_failure,Neutral,multi_fact|numeric|entity_ambiguity,,yes
+48d9dfb338de,me,2026-10-08T12:42:16,partial_evidence,Neutral,multi_fact|entity_ambiguity,,yes
+75f85e9e1ebc,me,2026-10-08T12:43:01,partial_evidence,Neutral,multi_fact|entity_ambiguity|paraphrase,,yes
+a9166a5dda46,me,2026-10-08T13:05:16,partial_evidence,Neutral,multi_fact|entity_ambiguity|paraphrase,,yes
+3f6f260073e8,me,2026-10-08T13:06:00,partial_evidence,Neutral,multi_fact,,yes

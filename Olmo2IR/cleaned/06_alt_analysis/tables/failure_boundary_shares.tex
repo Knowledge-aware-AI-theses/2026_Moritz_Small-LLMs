@@ -1,0 +1,22 @@
+\begin{table}[htbp]
+\centering
+\small
+\begin{tabular}{llrrrrrr}
+\toprule
+ &  & 1 Candidate
+generation & 2 Evidence
+ranking & 3 Granularity /
+query complexity & 4 Entailment
+judgement & no failure & n \\
+\midrule
+\multirow[t]{2}{*}{all annotated} & Semantic & 10.900 & 20.300 & 46.900 & 4.700 & 17.200 & 64.000 \\
+ & Semantic whole corpus & 10.900 & 14.100 & 50.000 & 7.800 & 17.200 & 64.000 \\
+\cline{1-8}
+\multirow[t]{2}{*}{random\_baseline only} & Semantic & 25.000 & 0.000 & 50.000 & 0.000 & 25.000 & 12.000 \\
+ & Semantic whole corpus & 33.300 & 0.000 & 58.300 & 0.000 & 8.300 & 12.000 \\
+\cline{1-8}
+\bottomrule
+\end{tabular}
+\caption{Share of annotated cases per failure boundary (all annotated cases are stratified; the random-baseline rows are approximately population shares).}
+\label{tab:failure_boundary_shares}
+\end{table}

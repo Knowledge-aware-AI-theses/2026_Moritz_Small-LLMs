@@ -1,0 +1,5 @@
+model,corpus,Entailment %,Neutral %,Contradiction %,"rho(cosine, entailment)",rho 95% CI
+Qwen3-32B,Wiki pilot,13.487,81.963,4.551,0.252,"[0.250, 0.255]"
+Qwen3-32B,Whole corpus,12.634,82.88,4.486,0.223,"[0.221, 0.226]"
+Gemma 4,Wiki pilot,8.389,89.047,2.564,0.257,"[0.254, 0.260]"
+Gemma 4,Whole corpus,7.68,90.21,2.11,0.202,"[0.198, 0.205]"

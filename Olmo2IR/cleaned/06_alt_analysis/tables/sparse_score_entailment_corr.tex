@@ -1,0 +1,22 @@
+\begin{table}[htbp]
+\centering
+\small
+\begin{tabular}{llrrrrrr}
+\toprule
+Retrieval & subset & rho & ci\_low & ci\_high & N & thesis\_rho & thesis\_N \\
+\midrule
+K-gram & all ranks & -0.104 & -0.118 & -0.090 & 32617 & -0.145 & 13589.000 \\
+K-gram & rank 1 & -0.076 & -0.090 & -0.065 & 24240 & NaN & NaN \\
+K-gram & rank 2 & -0.135 & -0.161 & -0.105 & 6759 & NaN & NaN \\
+K-gram & rank 3 & -0.159 & -0.218 & -0.112 & 1618 & NaN & NaN \\
+TFIDF & all ranks & -0.105 & -0.120 & -0.091 & 32293 & -0.149 & 13446.000 \\
+TFIDF & rank 1 & -0.074 & -0.088 & -0.061 & 24010 & NaN & NaN \\
+TFIDF & rank 2 & -0.135 & -0.164 & -0.109 & 6690 & NaN & NaN \\
+TFIDF & rank 3 & -0.204 & -0.260 & -0.146 & 1593 & NaN & NaN \\
+Semantic & all ranks & 0.253 & 0.250 & 0.256 & 611892 & 0.253 & 608973.000 \\
+Semantic whole corpus & all ranks & 0.225 & 0.222 & 0.229 & 617821 & 0.225 & 617821.000 \\
+\bottomrule
+\end{tabular}
+\caption{Spearman correlation between retrieval score and entailment score with query-cluster bootstrap 95\% CI.}
+\label{tab:sparse_score_entailment_corr}
+\end{table}

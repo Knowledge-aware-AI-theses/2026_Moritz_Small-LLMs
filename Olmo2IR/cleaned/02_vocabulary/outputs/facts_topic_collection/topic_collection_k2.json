@@ -1,0 +1,125 @@
+{
+  "created_at": "2026-07-19T14:02:42Z",
+  "elapsed_seconds": 5.808,
+  "fact_block_count": 15758,
+  "input_files": [
+    "02_vocabulary/topicClassificationInputData/detDax4013B.jsonl",
+    "02_vocabulary/topicClassificationInputData/detLoosRelDax401B.jsonl",
+    "02_vocabulary/topicClassificationInputData/detLooseRelTBBT1B.jsonl",
+    "02_vocabulary/topicClassificationInputData/detRelExpDAX4032B.jsonl",
+    "02_vocabulary/topicClassificationInputData/detRelExpDax407B.jsonl",
+    "02_vocabulary/topicClassificationInputData/detRelExpTBBT13B.jsonl",
+    "02_vocabulary/topicClassificationInputData/detRelExpTBBT32B.jsonl",
+    "02_vocabulary/topicClassificationInputData/detRelExpTBBT7B.jsonl",
+    "02_vocabulary/topicClassificationInputData/expRelDet13B.jsonl",
+    "02_vocabulary/topicClassificationInputData/expRelDet32B.jsonl",
+    "02_vocabulary/topicClassificationInputData/expRelDet7B.jsonl",
+    "02_vocabulary/topicClassificationInputData/finallyDet.jsonl",
+    "02_vocabulary/topicClassificationInputData/finallyDet32BReJudge.jsonl",
+    "02_vocabulary/topicClassificationInputData/looseRel13BDet.jsonl",
+    "02_vocabulary/topicClassificationInputData/looseRelDet32B.jsonl",
+    "02_vocabulary/topicClassificationInputData/looseRelDet7B.jsonl",
+    "02_vocabulary/topicClassificationInputData/relevanceCheck.jsonl"
+  ],
+  "min_score": 0.0,
+  "source_field": "facts",
+  "top_k": 2,
+  "topics": [
+    {
+      "count": 7824,
+      "topic": "history_and_geography"
+    },
+    {
+      "count": 5413,
+      "topic": "religion"
+    },
+    {
+      "count": 3696,
+      "topic": "entertainment"
+    },
+    {
+      "count": 3037,
+      "topic": "literature"
+    },
+    {
+      "count": 1786,
+      "topic": "art_and_design"
+    },
+    {
+      "count": 1537,
+      "topic": "travel_and_tourism"
+    },
+    {
+      "count": 1276,
+      "topic": "games"
+    },
+    {
+      "count": 1162,
+      "topic": "finance_and_business"
+    },
+    {
+      "count": 1121,
+      "topic": "politics"
+    },
+    {
+      "count": 937,
+      "topic": "science_math_and_technology"
+    },
+    {
+      "count": 814,
+      "topic": "education_and_jobs"
+    },
+    {
+      "count": 465,
+      "topic": "crime_and_law"
+    },
+    {
+      "count": 356,
+      "topic": "social_life"
+    },
+    {
+      "count": 282,
+      "topic": "software"
+    },
+    {
+      "count": 257,
+      "topic": "electronics_and_hardare"
+    },
+    {
+      "count": 256,
+      "topic": "industrial"
+    },
+    {
+      "count": 230,
+      "topic": "home_and_hobbies"
+    },
+    {
+      "count": 207,
+      "topic": "fashion_and_beauty"
+    },
+    {
+      "count": 204,
+      "topic": "adult_content"
+    },
+    {
+      "count": 190,
+      "topic": "health"
+    },
+    {
+      "count": 156,
+      "topic": "transportation"
+    },
+    {
+      "count": 136,
+      "topic": "food_and_dining"
+    },
+    {
+      "count": 106,
+      "topic": "sports_and_fitness"
+    },
+    {
+      "count": 68,
+      "topic": "software_development"
+    }
+  ]
+}

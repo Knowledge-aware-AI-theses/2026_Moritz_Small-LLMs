@@ -1,0 +1,26 @@
+\begin{table}[htbp]
+\centering
+\small
+\begin{tabular}{lrrrrrrr}
+\toprule
+ & rows\_raw & removed\_by\_query\_filter & rows\_after\_dedup & distinct\_queries & missing\_vs\_union & in\_common\_universe & common\_queries\_without\_row \\
+source &  &  &  &  &  &  &  \\
+\midrule
+retrieval: K-gram & 257988 & 30114 & 213630 & 213630 & 2 & 205951 & NaN \\
+retrieval: TFIDF & 257987 & 30114 & 213629 & 213629 & 3 & 205951 & NaN \\
+retrieval: Semantic & 258757 & 30881 & 213632 & 213632 & 0 & 205951 & NaN \\
+retrieval: Semantic whole corpus & 219054 & 1 & 205954 & 205954 & 7678 & 205951 & NaN \\
+NLI: K-gram & 214155 & 155 & 213630 & 213630 & NaN & 205951 & 0 \\
+concat NLI: K-gram & 214155 & 155 & 213630 & 213630 & NaN & 205951 & 0 \\
+NLI: TFIDF & 214154 & 155 & 213629 & 213629 & NaN & 205951 & 0 \\
+concat NLI: TFIDF & 214154 & 155 & 213629 & 213629 & NaN & 205951 & 0 \\
+NLI: Semantic & 214171 & 169 & 213632 & 213632 & NaN & 205951 & 0 \\
+concat NLI: Semantic & 214171 & 169 & 213632 & 213632 & NaN & 205951 & 0 \\
+NLI: Semantic whole corpus & 206182 & 1 & 205954 & 205954 & NaN & 205951 & 0 \\
+concat NLI: Semantic whole corpus & 206180 & 1 & 205952 & 205952 & NaN & 205949 & 2 \\
+triples input (metadata) & 144079 & 4343 & 139602 & 139602 & NaN & 139602 & 66349 \\
+\bottomrule
+\end{tabular}
+\caption{Rows per source before and after the query-cleaning rule and de-duplication, queries missing from a retrieval source, and common queries without any NLI row.}
+\label{tab:query_universe_audit}
+\end{table}

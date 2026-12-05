@@ -1,0 +1,36 @@
+\begin{table}[ht]
+\centering
+\begin{tabular}{llrrr}
+\toprule
+Dataset & Size & Triples (orig.) & Triples (cleaned) & Removed (\%) \\
+\midrule
+BabylonExpRel & 1B & 61 & 57 & 6.6 \\
+BabylonExpRel & 7B & 62\,212 & 58\,214 & 6.4 \\
+BabylonExpRel & 13B & 82\,744 & 75\,586 & 8.7 \\
+BabylonExpRel & 32B & 33\,001 & 31\,336 & 5.0 \\
+\midrule
+BabylonHelpRel1B & 32B & 11\,036 & 10\,757 & 2.5 \\
+\midrule
+BabylonLooseRel & 1B & 14\,129 & 13\,406 & 5.1 \\
+BabylonLooseRel & 7B & 31\,370 & 28\,833 & 8.1 \\
+BabylonLooseRel & 13B & 17\,790 & 13\,749 & 22.7 \\
+BabylonLooseRel & 32B & 104\,577 & 98\,813 & 5.5 \\
+\midrule
+DAX & 1B & 552 & 526 & 4.7 \\
+DAX & 7B & 3\,551 & 3\,355 & 5.5 \\
+DAX & 13B & 15\,609 & 15\,041 & 3.6 \\
+DAX & 32B & 3\,831 & 3\,371 & 12.0 \\
+\midrule
+FromSentsCleanFormat & 1B & 74\,263 & 61\,860 & 16.7 \\
+\midrule
+FromSentsCleanFormat\_trimmed & 1B & 74\,263 & 61\,860 & 16.7 \\
+\midrule
+TBBT & 1B & 34\,200 & 33\,148 & 3.1 \\
+TBBT & 7B & 20\,303 & 19\,593 & 3.5 \\
+TBBT & 13B & 25\,369 & 24\,461 & 3.6 \\
+TBBT & 32B & 14\,715 & 13\,981 & 5.0 \\
+\bottomrule
+\end{tabular}
+\caption{Number of triples before and after cleaning\, per dataset and model size.}
+\label{tab:cleaning-stats}
+\end{table}

@@ -1,0 +1,10 @@
+label,component,pp,ci_low_pp,ci_high_pp
+Entailment,total gap (whole - wiki),-0.64,-0.82,-0.45
+Entailment,cosine-distribution effect,-5.69,-5.79,-5.6
+Entailment,label-at-cosine effect,5.05,4.87,5.23
+Neutral,total gap (whole - wiki),0.65,0.44,0.84
+Neutral,cosine-distribution effect,5.8,5.69,5.95
+Neutral,label-at-cosine effect,-5.15,-5.4,-4.95
+Contradiction,total gap (whole - wiki),-0.01,-0.11,0.12
+Contradiction,cosine-distribution effect,-0.11,-0.21,-0.01
+Contradiction,label-at-cosine effect,0.1,-0.05,0.24

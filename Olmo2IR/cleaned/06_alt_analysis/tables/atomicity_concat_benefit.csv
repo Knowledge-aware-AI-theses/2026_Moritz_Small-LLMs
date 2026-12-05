@@ -1,0 +1,25 @@
+corpus,triples,evidence,p_ent,lo,hi,n
+Wiki pilot,1,rank 1,0.249,0.241,0.256,12846
+Wiki pilot,1,best of top-3,0.376,0.368,0.384,12846
+Wiki pilot,1,concatenated top-3,0.378,0.37,0.386,12846
+Wiki pilot,2,rank 1,0.198,0.194,0.202,37683
+Wiki pilot,2,best of top-3,0.314,0.31,0.319,37683
+Wiki pilot,2,concatenated top-3,0.345,0.34,0.349,37683
+Wiki pilot,3,rank 1,0.171,0.167,0.174,40997
+Wiki pilot,3,best of top-3,0.272,0.268,0.276,40997
+Wiki pilot,3,concatenated top-3,0.308,0.303,0.312,40997
+Wiki pilot,4+,rank 1,0.158,0.155,0.161,47997
+Wiki pilot,4+,best of top-3,0.261,0.257,0.265,47997
+Wiki pilot,4+,concatenated top-3,0.293,0.289,0.298,47996
+Whole corpus,1,rank 1,0.258,0.251,0.266,12861
+Whole corpus,1,best of top-3,0.38,0.371,0.388,12861
+Whole corpus,1,concatenated top-3,0.377,0.369,0.386,12861
+Whole corpus,2,rank 1,0.195,0.191,0.199,37711
+Whole corpus,2,best of top-3,0.306,0.301,0.31,37711
+Whole corpus,2,concatenated top-3,0.323,0.318,0.327,37711
+Whole corpus,3,rank 1,0.166,0.162,0.169,41017
+Whole corpus,3,best of top-3,0.266,0.262,0.27,41017
+Whole corpus,3,concatenated top-3,0.29,0.285,0.294,41016
+Whole corpus,4+,rank 1,0.154,0.151,0.157,48006
+Whole corpus,4+,best of top-3,0.258,0.254,0.261,48006
+Whole corpus,4+,concatenated top-3,0.276,0.272,0.28,48006

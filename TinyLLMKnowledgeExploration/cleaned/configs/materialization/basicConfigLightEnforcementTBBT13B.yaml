@@ -1,0 +1,94 @@
+pipeline:
+  seed_entity: "The Big Bang Theory (TV series)"
+  output_dir:  "subcrawl_output_tbbt"
+  scratch_dir: "scratch13B"
+  nodes:
+    no_db_dedup:
+      model_name: null
+      workers: 1
+      use_api: false
+      resources:
+        gpus_per_worker: 0
+        cpus_per_worker: 1
+        batch_size: 100
+        timeout_seconds: 5
+
+    light_enforced_fact_gen:
+      model_name: "allenai/OLMo-2-1124-13B-Instruct"
+      workers: 1
+      use_api: false
+      use_vllm: true
+      resources:
+        gpus_per_worker: 1
+        cpus_per_worker: 1
+        batch_size: 32
+        timeout_seconds: 5
+
+    language_filter:
+      model_name: null
+      workers: 1
+      use_api: false
+      resources:
+        gpus_per_worker: 0
+        cpus_per_worker: 1
+        batch_size: 100
+        timeout_seconds: 5
+    
+    immediate_hallucination_filter:
+      model_name: null
+      workers: 1
+      use_api: false
+      resources:
+        gpus_per_worker: 0
+        cpus_per_worker: 1
+        batch_size: 100
+        timeout_seconds: 5
+
+    agnostic_ner_spacy:
+      model_name: "en_core_web_lg"
+      is_spacy_model: true
+      workers: 1
+      use_api: false
+      resources:
+        gpus_per_worker: 0 
+        cpus_per_worker: 1
+        batch_size: 100
+        timeout_seconds: 5
+
+    relatedness_exp:
+      model_name: "allenai/OLMo-2-1124-13B-Instruct"
+      workers: 1
+      use_api: false
+      use_vllm: true
+      resources:
+        gpus_per_worker: 1 
+        cpus_per_worker: 1
+        batch_size: 32
+        timeout_seconds: 5
+    
+    write_back:
+      model_name: null
+      workers: 1
+      use_api: false
+      output_dir: "tbbtfacts13B"
+      resources:
+        gpus_per_worker: 0
+        cpus_per_worker: 1
+        batch_size: 100
+        timeout_seconds: 5
+
+  edges:
+    - from: no_db_dedup
+      to: light_enforced_fact_gen
+    - from: light_enforced_fact_gen
+      to: language_filter
+    - from: language_filter
+      to: immediate_hallucination_filter
+    - from: immediate_hallucination_filter
+      to: agnostic_ner_spacy
+    - from: agnostic_ner_spacy
+      to: write_back
+    - from: agnostic_ner_spacy
+      to: relatedness_exp
+    - from: relatedness_exp
+      to: no_db_dedup

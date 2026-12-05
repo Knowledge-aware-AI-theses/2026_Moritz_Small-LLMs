@@ -1,0 +1,21 @@
+\begin{table}[htbp]
+\centering
+\small
+\begin{tabular}{llrrr}
+\toprule
+label & component & pp & ci\_low\_pp & ci\_high\_pp \\
+\midrule
+Entailment & total gap (whole - wiki) & -0.640 & -0.820 & -0.450 \\
+Entailment & cosine-distribution effect & -5.690 & -5.790 & -5.600 \\
+Entailment & label-at-cosine effect & 5.050 & 4.870 & 5.230 \\
+Neutral & total gap (whole - wiki) & 0.650 & 0.440 & 0.840 \\
+Neutral & cosine-distribution effect & 5.800 & 5.690 & 5.950 \\
+Neutral & label-at-cosine effect & -5.150 & -5.400 & -4.950 \\
+Contradiction & total gap (whole - wiki) & -0.010 & -0.110 & 0.120 \\
+Contradiction & cosine-distribution effect & -0.110 & -0.210 & -0.010 \\
+Contradiction & label-at-cosine effect & 0.100 & -0.050 & 0.240 \\
+\bottomrule
+\end{tabular}
+\caption{Decomposition of the whole-corpus minus Wiki-pilot gap in label shares (percentage points) into a composition effect (different cosine distribution) and a calibration effect (different P(label | cosine)); 95\% query-cluster bootstrap CI.}
+\label{tab:gap_decomposition}
+\end{table}

@@ -1,0 +1,24 @@
+\begin{table}[htbp]
+\centering
+\small
+\begin{tabular}{llrrrr}
+\toprule
+Retrieval & subgroup & rho & ci\_low & ci\_high & N \\
+\midrule
+K-gram & all pairs & -0.104 & -0.118 & -0.089 & 32617 \\
+K-gram & rank 1 only & -0.076 & -0.093 & -0.065 & 24240 \\
+K-gram & atomic queries (tripleCount = 1) & 0.014 & -0.028 & 0.050 & 2138 \\
+K-gram & short queries (<= median length) & -0.129 & -0.146 & -0.107 & 16314 \\
+K-gram & clean sentences (alpha>0.8, <=60 tokens) & -0.112 & -0.135 & -0.094 & 13209 \\
+K-gram & single-match queries & -0.039 & -0.055 & -0.026 & 17481 \\
+TFIDF & all pairs & -0.105 & -0.121 & -0.092 & 32293 \\
+TFIDF & rank 1 only & -0.075 & -0.088 & -0.061 & 24010 \\
+TFIDF & atomic queries (tripleCount = 1) & 0.015 & -0.030 & 0.053 & 2105 \\
+TFIDF & short queries (<= median length) & -0.141 & -0.161 & -0.121 & 16159 \\
+TFIDF & clean sentences (alpha>0.8, <=60 tokens) & -0.115 & -0.135 & -0.087 & 13088 \\
+TFIDF & single-match queries & -0.037 & -0.054 & -0.023 & 17320 \\
+\bottomrule
+\end{tabular}
+\caption{Score--entailment Spearman correlation within subgroups.}
+\label{tab:sparse_subgroup_corr}
+\end{table}

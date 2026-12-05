@@ -1,0 +1,3 @@
+06_analysis/outputs/evaluation_filtered/*.jsonl filter=lfs diff=lfs merge=lfs -text
+05_alt_tracing/outputs_complete/nliConcatQwen3_32B_triplesBabylonLooseRel32B.jsonl filter=lfs diff=lfs merge=lfs -text
+05_alt_tracing/outputs_complete/nliConcatQwen3_32B_triplesFromSents1BCleanFormat_trimmed.jsonl filter=lfs diff=lfs merge=lfs -text

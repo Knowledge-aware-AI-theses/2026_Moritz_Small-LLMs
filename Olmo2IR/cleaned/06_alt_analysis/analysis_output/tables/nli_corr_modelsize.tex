@@ -1,0 +1,23 @@
+\begin{table}[htbp]
+\centering
+\small
+\caption{NLI per matched sentence: model size vs. entailment (query level and dataset level)}\label{tab:nli_corr_modelsize}
+\begin{tabular}{llrrrrr}
+\toprule
+View & Level & N & Pearson r & Pearson p & Spearman rho & Spearman p \\
+\midrule
+Top 1 & query & 205940 & 0.114 & $<$0.001 & 0.132 & $<$0.001 \\
+Top 2 & query & 205947 & 0.103 & $<$0.001 & 0.121 & $<$0.001 \\
+Top 3 & query & 205946 & 0.095 & $<$0.001 & 0.110 & $<$0.001 \\
+Min & query & 205949 & 0.101 & $<$0.001 & 0.116 & $<$0.001 \\
+Max & query & 205949 & 0.114 & $<$0.001 & 0.134 & $<$0.001 \\
+Avg & query & 205949 & 0.135 & $<$0.001 & 0.155 & $<$0.001 \\
+Top 1 & dataset & 18 & 0.720 & $<$0.001 & 0.906 & $<$0.001 \\
+Top 2 & dataset & 18 & 0.759 & $<$0.001 & 0.906 & $<$0.001 \\
+Top 3 & dataset & 18 & 0.687 & 0.002 & 0.889 & $<$0.001 \\
+Min & dataset & 18 & 0.786 & $<$0.001 & 0.932 & $<$0.001 \\
+Max & dataset & 18 & 0.675 & 0.002 & 0.889 & $<$0.001 \\
+Avg & dataset & 18 & 0.740 & $<$0.001 & 0.906 & $<$0.001 \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,17 @@
+policy_name,subset,include,rationale,status
+wiki_pilot,default,false,Exclude the ambiguous/default config; use the named wiki subset for the pilot.,active
+wiki_pilot,algebraic-stack,false,Limit the first scaling and calibration test to the wiki subset.,active
+wiki_pilot,arxiv,false,Limit the first scaling and calibration test to the wiki subset.,active
+wiki_pilot,dclm,false,Limit the first scaling and calibration test to the wiki subset.,active
+wiki_pilot,open-web-math,false,Limit the first scaling and calibration test to the wiki subset.,active
+wiki_pilot,pes2o,false,Limit the first scaling and calibration test to the wiki subset.,active
+wiki_pilot,starcoder,false,Limit the first scaling and calibration test to the wiki subset.,active
+wiki_pilot,wiki,true,Limit the first scaling and calibration test to the wiki subset.,active
+ordinary_world_knowledge_initial,default,false,Do not download the ambiguous/default config; use named source subsets to avoid accidental duplication or full-repo expansion.,active
+ordinary_world_knowledge_initial,algebraic-stack,false,Exclude math-heavy source unless the fact set requires mathematical claims.,active
+ordinary_world_knowledge_initial,arxiv,true,Include scientific and factual prose while tracking domain skew.,active
+ordinary_world_knowledge_initial,dclm,true,Include the dominant broad web subset as the main scaling target.,active
+ordinary_world_knowledge_initial,open-web-math,false,Exclude math-heavy source unless the fact set requires mathematical claims.,active
+ordinary_world_knowledge_initial,pes2o,true,Include paper-derived factual prose while tracking domain skew.,active
+ordinary_world_knowledge_initial,starcoder,false,Exclude code-heavy source unless the fact set requires programming claims.,active
+ordinary_world_knowledge_initial,wiki,true,Include encyclopedia-style factual prose and use as the pilot subset.,active

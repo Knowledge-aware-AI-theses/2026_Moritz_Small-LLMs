@@ -1,0 +1,22 @@
+\begin{table}[htbp]
+\centering
+\small
+\begin{tabular}{llrrrr}
+\toprule
+Retrieval & controls & rho & ci\_low & ci\_high & N \\
+\midrule
+K-gram & raw (no controls) & -0.104 & -0.117 & -0.092 & 32617 \\
+K-gram & + query length & -0.010 & -0.022 & 0.001 & 32617 \\
+K-gram & + query \& sentence length & -0.003 & -0.015 & 0.008 & 32617 \\
+K-gram & + length + tripleCount & 0.055 & 0.039 & 0.069 & 20687 \\
+K-gram & + length + tripleCount + query coverage & 0.014 & 0.001 & 0.028 & 20687 \\
+TFIDF & raw (no controls) & -0.105 & -0.120 & -0.091 & 32293 \\
+TFIDF & + query length & -0.009 & -0.021 & 0.001 & 32293 \\
+TFIDF & + query \& sentence length & -0.001 & -0.014 & 0.009 & 32293 \\
+TFIDF & + length + tripleCount & 0.061 & 0.047 & 0.076 & 20446 \\
+TFIDF & + length + tripleCount + query coverage & 0.020 & 0.006 & 0.035 & 20446 \\
+\bottomrule
+\end{tabular}
+\caption{Partial Spearman correlation of retrieval score and entailment, controlling for query/sentence length, tripleCount and query coverage.}
+\label{tab:sparse_partial_corr}
+\end{table}

@@ -1,0 +1,22 @@
+\begin{table}[htbp]
+\centering
+\small
+\begin{tabular}{llrrrrrrr}
+\toprule
+corpus & model & n & Contradiction \% (Qwen) & Neutral \% (Qwen) & Entailment \% (Qwen) & Contradiction \% (Gemma) & Neutral \% (Gemma) & Entailment \% (Gemma) \\
+\midrule
+Wiki pilot & 1B & 82286 & 6.700 & 82.300 & 11.000 & 3.800 & 87.800 & 8.300 \\
+Wiki pilot & 7B & 31114 & 4.700 & 79.300 & 16.100 & 2.800 & 88.200 & 9.000 \\
+Wiki pilot & 13B & 41012 & 3.500 & 76.900 & 19.600 & 2.000 & 86.300 & 11.700 \\
+Wiki pilot & 32B & 49973 & 3.700 & 76.500 & 19.800 & 2.400 & 84.400 & 13.200 \\
+Wiki pilot & all & 204385 & 5.000 & 79.300 & 15.700 & 3.000 & 86.700 & 10.300 \\
+Whole corpus & 1B & 81432 & 6.800 & 83.500 & 9.700 & 3.200 & 90.300 & 6.400 \\
+Whole corpus & 7B & 30745 & 4.300 & 81.000 & 14.700 & 2.300 & 89.500 & 8.200 \\
+Whole corpus & 13B & 40294 & 3.300 & 77.800 & 19.000 & 1.600 & 86.300 & 12.100 \\
+Whole corpus & 32B & 49255 & 3.300 & 78.000 & 18.700 & 1.900 & 85.600 & 12.500 \\
+Whole corpus & all & 201726 & 4.900 & 80.600 & 14.500 & 2.500 & 88.300 & 9.300 \\
+\bottomrule
+\end{tabular}
+\caption{Share of NLI labels of the rank-1 match per corpus and query-model size (``all'': all sizes pooled). Both judges are evaluated on the same pairs, i.e. those parsed by both.}
+\label{tab:label_shares}
+\end{table}
